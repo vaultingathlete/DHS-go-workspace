@@ -2,7 +2,7 @@
 type: moc
 status: active
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-11-02
 lang: cs
 tags: [home]
 ---
@@ -77,7 +77,7 @@ Bakalářský seminář je v [[S5 - ZS 2027-28]], projekt v [[S6 - LS 2027-28]].
 ## Údržba
 
 - **Pátek:** vyprázdnit [[Inbox]], zavřít týden v [[Weekly review]].
-- **Před každou dávkovou úpravou:** potvrdit, že telefon i PC ukazují *Up to Date* (viz [[Setup]]).
+- **Před každou dávkovou úpravou:** nejdřív `git pull --rebase`, po skončení `git commit` a `git push` — jinak zůstane práce jen na jednom zařízení (viz [[Setup]] §7).
 - **Nic se nemaže.** Odepsané jde do `99 Trash`.
 
 <!--
