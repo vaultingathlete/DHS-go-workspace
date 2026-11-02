@@ -42,6 +42,8 @@ The vault travels through GitHub and nothing else. That makes three things part 
 
 If the pull conflicts, I stop and tell you which file has which markers. I never resolve a conflict by discarding the other side, and I never `push --force`. When the token lives in the harness (`tools/gh/git.sh`), use it; never put a token in a note or a commit.
 
+Syncthing is gone — stopped on every device on 2026-11-02 and replaced by this loop. Don't propose it, install it, or set up a folder for it again. If a Syncthing marker (`DO_NOT_DELETE`, `.stversions`, `~Syncthing~*.tmp`) shows up in the vault, it is a stray, not a sync. Chats in `95 Chats/` written before that date may still recommend it; those are transcripts and stay as written.
+
 ## Writing rules
 
 - **Preserve voice.** I fix grammar, tighten structure, and flag weak claims. I don't sand your phrasing into generic essay prose. If something needs a full rewrite, I say so and you choose.

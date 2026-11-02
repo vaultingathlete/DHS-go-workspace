@@ -90,15 +90,17 @@ tools/gh/git.sh push
 
 Long form, if the wrapper is gone: `git -c credential.helper=/workspace/obsidian-vault/tools/gh/git-cred.sh push`.
 
-Tracked: every note and every PDF. Ignored: `.obsidian/workspace.json` (pane layout — it changes on every click and would conflict hourly), `.obsidian/cache`, `.trash/`, the old Syncthing folders (`.stversions/`, `.stfolder.removed-*/`), and OS cruft. **`70 Attachments` is versioned on purpose** — a backup that skips the PDFs is not a backup, and 38 MB is nothing. Keep the repo private: it holds lecture material and a CV with phone and address.
+Tracked: every note and every PDF. Ignored: `.obsidian/workspace.json` (pane layout — it changes on every click and would conflict hourly), `.obsidian/cache`, `.trash/`, anything Syncthing leaves behind (`.stversions/`, `.stfolder/`, `.stignore`) if it ever reappears, and OS cruft. **`70 Attachments` is versioned on purpose** — a backup that skips the PDFs is not a backup, and 38 MB is nothing. Keep the repo private: it holds lecture material and a CV with phone and address.
 
 `pull.rebase` is set to `true` in this repo, so a pull replays your local commits on top of the remote instead of inventing a merge commit.
 
 ## 7. Moving the vault between devices — GitHub
 
-Syncthing is retired. It could not join this sandbox, and a vault I cannot reach is a vault I cannot work in. So **GitHub is the middleman**: every device keeps a clone, and changes travel as commits.
+Syncthing is retired — **stopped and removed on every device on 2026-11-02.** It could not join this sandbox, and a vault I cannot reach is a vault I cannot work in. So **GitHub is the middleman**: every device keeps a clone, and changes travel as commits.
 
-One transport at a time. A folder that Syncthing and git both touch is worse than either — Syncthing copies `.git` while git is writing it, and git then commits whatever conflict files Syncthing invented.
+There is no second transport any more. That matters because a folder Syncthing and git both touch is worse than either — Syncthing copies `.git` while git is writing it, and git then commits whatever conflict files Syncthing invented. Don't re-add a Syncthing folder pointed at this vault.
+
+What was left behind was cleaned up on the same day: the stale `.stfolder` and `.stfolder.removed-20261031-232242` markers and the `.stversions` version cache moved out of the vault to `retired-syncthing/` in the workspace. Nothing was deleted, but none of it is coming back — git history is the version history now. If you ever see a `DO_NOT_DELETE` file or an `~Syncthing~` temp file in here, it came from somewhere else.
 
 ### The loop
 

@@ -11,9 +11,12 @@
 # Obsidian Git keeps the GitHub token here in plain text — never commit it
 .obsidian/plugins/obsidian-git/data.json
 
-# Syncthing leftovers (local only; the sync itself is retired)
+# Syncthing leftovers — the sync is retired on every device (2026-11-02).
+# Kept as a tripwire in case an old folder marker reappears on a clone.
 .stversions/
+.stfolder/
 .stfolder.removed-*/
+.stignore
 
 # Obsidian's local trash
 .trash/
