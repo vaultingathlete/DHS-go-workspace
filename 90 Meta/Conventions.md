@@ -24,7 +24,7 @@ Short enough to actually follow. If a rule here stops making sense, change the r
 | `60 Email` | triage log and reply drafts | sent mail |
 | `70 Attachments` | PDFs, images, syllabi, data files | anything that is also a note |
 | `80 Career` | CV, targets, applications, interviews, internship | coursework |
-| `90 Meta` | conventions, templates, agent brief, setup | coursework |
+| `90 Meta` | conventions, templates, agent brief, setup, session state | coursework |
 | `95 Chats` | generated mirror of assistant conversations, readable on mobile | anything edited by hand — it is regenerated |
 | `99 Trash` | things being retired this month | permanent deletion |
 

@@ -67,6 +67,7 @@ Bakalářský seminář je v [[S5 - ZS 2027-28]], projekt v [[S6 - LS 2027-28]].
 - [[Chats]] — přepis konverzací, čitelný na telefonu
 - [[Conventions]] — pravidla vaultu
 - [[Agent brief]] — co od tebe potřebuju, než se dotknu souboru
+- [[Where we are]] — stav jedním oknem; přepisuje se na konci každé session
 
 ## Tento týden
 

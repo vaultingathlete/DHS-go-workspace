@@ -31,6 +31,16 @@ A realistic heavy month for coursework — 30 sessions, each with ~100K tokens o
 
 For comparison: a $20/month AI subscription is **$240/year**, or roughly a decade of this usage pattern.
 
+## Why the long chat is the thing to avoid
+
+A chat re-sends its whole history on every turn. Caching makes that prefix cheap — a 200K-token session costs fractions of a cent per turn once cached — so the money is not really the argument. The argument is what a long chat does to the work:
+
+- **Compaction is silent.** When the context fills, older turns are summarised or dropped. A decision you made in turn 5 ("don't track the PDFs", "the thesis topic is X") can vanish without a warning, and I'll confidently do the opposite.
+- **Irrelevant turns tax every answer.** An hour of arguing about Syncthing sits in front of the statistics question.
+- **The chat is not portable.** It lives in the harness, on one device's session. The vault lives in git.
+
+So: one task per chat, fresh chat when the topic changes, and a handoff note ([[Where we are]]) written before the last push. Two files to read at the start beats a thousand turns of history.
+
 ## The only real friction
 
 Top-ups have a minimum, and it may be larger than a month's usage. That's a cash-flow annoyance, not a spending problem. Check the current minimum before assuming you can add $1.

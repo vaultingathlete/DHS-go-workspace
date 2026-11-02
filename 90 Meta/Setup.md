@@ -62,6 +62,7 @@ Worth it? With six courses and one exam period, a manual table is honestly enoug
 
 - Point the session workspace at **this folder**, not at the desktop above it, so I can write notes without asking per file.
 - I can read public IS pages; I can't log into UIS. See [[Agent brief]].
+- **One chat per task, not one chat for the semester.** The phone gives one chat per project, so a chat that never ends is a chat that pays for every earlier turn on every new one. Open a fresh chat when the topic changes; it reads [[Agent brief]] and [[Where we are]] and is caught up in two files. When a session ends, ask for the handoff note to be updated before the last push — that is what makes the next chat cheap.
 
 ## 6. Backups
 

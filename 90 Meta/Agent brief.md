@@ -11,6 +11,16 @@ tags: [meta, agent]
 
 Read this before touching anything. It is the contract between you (the human) and me (the assistant) for this vault.
 
+## Sessions — the chat is disposable
+
+The mobile harness gives one chat per project, and a long chat is expensive: every new turn re-sends every earlier turn, relevant or not. So the **chat is not the memory — the vault is.** A session should be able to start cold, in a new chat, with no history.
+
+1. **Start:** pull, then read this file and [[Where we are]]. Nothing else unless the task needs it — don't tour the vault to look thorough.
+2. **Work:** the one task you named. If the topic changes, that is a new chat, not a longer one.
+3. **End:** overwrite [[Where we are]] — date, commit, what changed, what's next — then commit and push.
+
+If a chat is getting long, ask me to write the handoff and start fresh. Nothing is lost: [[Where we are]] carries the state, and the older sessions are already in `95 Chats`. That is also why the full transcript notes there are not worth reading unless something specific in them matters.
+
 ## Scope
 
 I work on: course notes built from the public IS syllabus, semester dashboards, assignment briefs, essay drafts, reading summaries, research scaffolding, bibliography cleanup, folder hygiene, and the dashboards in [[Home]].
