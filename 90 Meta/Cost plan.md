@@ -16,9 +16,9 @@ The rule for this vault: **no recurring subscriptions.** Everything below is eit
 | Obsidian | personal use | free |
 | Core plugins (Templates, Daily notes) | built in | free |
 | Dataview (optional) | community plugin | free |
-| Sync, PC ↔ Android | Syncthing | free |
-| Version history | Syncthing *Simple File Versioning* | free |
-| Backup | private GitHub repo + dated folder copies | free |
+| Sync, PC ↔ Android | git over GitHub, private repo | free |
+| Version history | git history on GitHub | free |
+| Backup | the same repo, plus dated folder copies | free |
 | Office files | LibreOffice, or school-provided M365 | free |
 | Model | DeepSeek Flash, pay-as-you-go | ~$1/month, see below |
 | Local model (optional) | 8B Q4 on the 3050 | $0 tokens |
@@ -44,7 +44,7 @@ Top-ups have a minimum, and it may be larger than a month's usage. That's a cash
 
 ## Do not buy
 
-- Obsidian Sync (~$2.50/month even with the 40% student discount) — Syncthing does the job.
+- Obsidian Sync (~$2.50/month even with the 40% student discount) — a private GitHub repo does the job, and it versions the PDFs too.
 - Cloud storage — the vault is a few megabytes of text.
 - A new GPU for this. The 3050 runs an 8B model, and the API costs less per year than a graphics card costs per hour of ownership.
 - Grammar tools by subscription. I do that pass for free.

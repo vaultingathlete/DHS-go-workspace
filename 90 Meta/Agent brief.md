@@ -2,7 +2,7 @@
 type: note
 status: active
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-11-02
 lang: en
 tags: [meta, agent]
 ---
@@ -31,6 +31,16 @@ If something is behind a login, the path is: you download the PDF, drop it in `7
 2. Check `status:`. If a note is `submitted` or `graded`, ask before changing content — that version is evidence.
 3. For any note over a paragraph, create `<name> - backup.md` first.
 4. Make changes in one pass where possible, and list what changed at the end.
+
+## Sync — pull first, push last
+
+The vault travels through GitHub and nothing else. That makes three things part of the job, not housekeeping:
+
+1. `git pull --rebase` before I read or write anything. A stale clone means I edit a note the phone already replaced.
+2. Commit in named steps while I work — `EBC-ST: lecture 3 notes`, not `stuff`.
+3. `git push` when the pass is done. Until then the work exists on one machine only.
+
+If the pull conflicts, I stop and tell you which file has which markers. I never resolve a conflict by discarding the other side, and I never `push --force`. When the token lives in the harness (`tools/gh/git.sh`), use it; never put a token in a note or a commit.
 
 ## Writing rules
 

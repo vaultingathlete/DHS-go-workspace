@@ -67,7 +67,9 @@ Worth it? With six courses and one exam period, a manual table is honestly enoug
 
 Sync is not backup. A sync system faithfully reproduces a bad edit on every device within seconds.
 
-- **Git.** `git init` in the vault root, commit before big edits. Plain text diffs beautifully and you can see exactly what I changed. `.gitignore` is already here.
+Git does both jobs here, and in the right order: the commit is the undo button, the push is the copy that leaves the machine.
+
+- **Commit before big edits.** Plain text diffs beautifully and you can see exactly what I changed. `.gitignore` is already here.
 - **Dated copies.** Before a large pass, copy the folder to `School Vault 2026-10-31`. Unfashionable, and it works when everything else is broken.
 
 ### Git remote — done, 2026-11-02
@@ -78,53 +80,71 @@ The vault is a git repo on branch `main`, pushed to the **private** repo [vaulti
 git clone https://github.com/vaultingathlete/school-vault.git "School Vault"
 ```
 
-Pushing needs a token — never commit one and never paste one into a note. In a session with the harness, the credential helper reads it from `~/.config/gh/hosts.yml`:
+Pushing needs a token — never commit one and never paste one into a note. In a session with the harness, the credential helper reads it from `~/.config/gh/hosts.yml`, and `tools/gh/git.sh` wraps that helper so you can type an ordinary command:
 
 ```bash
-git -c credential.helper=/workspace/obsidian-vault/tools/gh/git-cred.sh push
+tools/gh/git.sh status
+tools/gh/git.sh pull --rebase
+tools/gh/git.sh push
 ```
 
-Tracked: everything except `.stversions/`, `.stfolder.removed-*/` and `.obsidian/workspace-mobile.json`. **`70 Attachments` is versioned on purpose** — a backup that skips the PDFs is not a backup, and 38 MB is nothing. Keep the repo private: it holds lecture material and a CV with phone and address.
+Long form, if the wrapper is gone: `git -c credential.helper=/workspace/obsidian-vault/tools/gh/git-cred.sh push`.
 
-## 7. Sync (Android + Windows)
+Tracked: every note and every PDF. Ignored: `.obsidian/workspace.json` (pane layout — it changes on every click and would conflict hourly), `.obsidian/cache`, `.trash/`, the old Syncthing folders (`.stversions/`, `.stfolder.removed-*/`), and OS cruft. **`70 Attachments` is versioned on purpose** — a backup that skips the PDFs is not a backup, and 38 MB is nothing. Keep the repo private: it holds lecture material and a CV with phone and address.
 
-Two systems work; run exactly one. Never enable two on the same vault — that corrupts `.obsidian/` in ways that look like the app is broken.
+`pull.rebase` is set to `true` in this repo, so a pull replays your local commits on top of the remote instead of inventing a merge commit.
 
-### Syncthing — recommended, free, local
+## 7. Moving the vault between devices — GitHub
 
-**Windows**
+Syncthing is retired. It could not join this sandbox, and a vault I cannot reach is a vault I cannot work in. So **GitHub is the middleman**: every device keeps a clone, and changes travel as commits.
 
-1. Install Syncthing (or the Tray version) and open `http://127.0.0.1:8384`.
-2. **Add Folder** → path = this vault → Folder ID `school-vault` → *Sharing* → tick the phone once paired.
-3. Folder → **Options → File Versioning** → *Simple File Versioning* → keep **10** versions, cleanout **30** days. This is your undo button.
-4. Folder → **Advanced → Rescan Interval** → 60 seconds.
+One transport at a time. A folder that Syncthing and git both touch is worse than either — Syncthing copies `.git` while git is writing it, and git then commits whatever conflict files Syncthing invented.
 
-**Android**
+### The loop
 
-1. Install **Syncthing-Fork** (the original Android app is retired).
-2. Add the PC by device ID, accept the shared folder.
-3. Point it at a path Obsidian can read, e.g. `Documents/Obsidian/School Vault`.
-4. **Critical:** Android → Settings → Apps → Syncthing-Fork → Battery → **Unrestricted**. Otherwise sync sleeps with the screen off and you'll think it's broken.
-5. Enable *Run as foreground service* and *Start on boot*.
+1. **Pull** — always, before reading or writing. A stale clone means editing a note the other device already replaced.
+2. **Work.**
+3. **Commit, then push.** A commit is local; only the push exists anywhere else.
 
-**Verify before trusting it:** edit a note on the phone, wait for *Up to Date* on both sides, open it on the PC. If that works, it works.
+```bash
+cd "School Vault"
+tools/gh/git.sh pull --rebase     # in a harness session; plain `git` elsewhere
+# ... work ...
+git add -A
+git commit -m "EBC-ST: lecture 3 notes"
+tools/gh/git.sh push
+```
 
-The `.stignore` in the root excludes `workspace.json` and friends. Don't delete it — without it, every pane you drag manufactures a conflict file.
+Small, named commits. When a note goes wrong the commit is what you revert, and "EBC-ST: lecture 3" beats "stuff".
 
-### Conflict files, by name
+### The phone
 
-| System | Filename |
-|---|---|
-| Syncthing | `Note.sync-conflict-20261031-201500-ABCDEFG.md` |
-| Obsidian Sync | `Note (sync-conflict).md` |
-| OneDrive | `Note-DESKTOP-XXXX.md` |
-| Dropbox | `Note (conflicted copy).md` |
+Obsidian on Android has no terminal, so pick one:
 
-Resolution: open both, keep the good sentences, delete the loser.
+- **Obsidian Git** (community plugin) — turn off Restricted mode, install it, then *Clone an existing remote repo* with `https://github.com/vaultingathlete/school-vault.git`, branch `main`. The password is a token: make a **fine-grained** token limited to this one repo with *Contents: read and write*. The first clone drags 38 MB of PDFs, so use wi-fi.
+  - The plugin stores that token in plain text in `.obsidian/plugins/obsidian-git/data.json`. That path is in `.gitignore` — leave it there, or the token lands in the repo.
+  - Turn on *pull on startup*. Auto-commit every 10 minutes is a fair trade: an ugly history beats a morning of typing that only ever existed on one phone.
+- **Termux + real git** — `pkg install git`, clone, point Obsidian at the folder. More setup, none of the plugin's quirks.
+
+### Conflicts, now
+
+Git doesn't make `sync-conflict` files; it writes markers into the note itself:
+
+```
+<<<<<<< HEAD
+your line
+=======
+the phone's line
+>>>>>>> 1a2b3c4 (phone edit)
+```
+
+`git status` names the files. Both versions are inside; keep the good lines, delete the three marker lines, then `git add` the file and `git rebase --continue` — or `git commit`, if the pull merged instead of rebasing.
+
+**Never `git push --force`.** It is the one command that silently erases a week of the other device's work, and it will look like it worked.
 
 ### Before a batch edit by me
 
-1. Phone: confirm the folder says **Up to Date**.
-2. I make a backup.
-3. I work — you don't edit on the phone mid-pass.
-4. Both sides *Up to Date* again, then check the diff on the device I didn't touch.
+1. I pull first. If the pull conflicts, I stop and show you; I don't pick a winner.
+2. I commit in steps while I work, so the diff stays readable.
+3. I push when the pass is done. Until then you don't have it.
+4. Don't edit on the phone mid-pass — a phone commit during my run becomes a rebase conflict, and I'd rather finish and let you pull.

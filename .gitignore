@@ -1,6 +1,6 @@
 # Git ignore — School Vault
 #
-# Only relevant if you go the git route instead of Syncthing.
+# GitHub is the transport: this vault moves between devices by commit and push.
 # Notes are plain text and diff beautifully; binaries are the problem.
 
 # Obsidian UI state (changes constantly, conflicts always)
@@ -8,7 +8,10 @@
 .obsidian/workspace-mobile.json
 .obsidian/cache
 
-# Syncthing's local version store and its retired-marker leftovers
+# Obsidian Git keeps the GitHub token here in plain text — never commit it
+.obsidian/plugins/obsidian-git/data.json
+
+# Syncthing leftovers (local only; the sync itself is retired)
 .stversions/
 .stfolder.removed-*/
 
