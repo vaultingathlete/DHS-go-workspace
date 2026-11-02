@@ -2,7 +2,7 @@
 type: note
 status: active
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-11-02
 lang: en
 tags: [meta, setup]
 ---
@@ -69,6 +69,22 @@ Sync is not backup. A sync system faithfully reproduces a bad edit on every devi
 
 - **Git.** `git init` in the vault root, commit before big edits. Plain text diffs beautifully and you can see exactly what I changed. `.gitignore` is already here.
 - **Dated copies.** Before a large pass, copy the folder to `School Vault 2026-10-31`. Unfashionable, and it works when everything else is broken.
+
+### Git remote — done, 2026-11-02
+
+The vault is a git repo on branch `main`, pushed to the **private** repo [vaultingathlete/school-vault](https://github.com/vaultingathlete/school-vault). Clone it on a new machine with:
+
+```bash
+git clone https://github.com/vaultingathlete/school-vault.git "School Vault"
+```
+
+Pushing needs a token — never commit one and never paste one into a note. In a session with the harness, the credential helper reads it from `~/.config/gh/hosts.yml`:
+
+```bash
+git -c credential.helper=/workspace/obsidian-vault/tools/gh/git-cred.sh push
+```
+
+Tracked: everything except `.stversions/`, `.stfolder.removed-*/` and `.obsidian/workspace-mobile.json`. **`70 Attachments` is versioned on purpose** — a backup that skips the PDFs is not a backup, and 38 MB is nothing. Keep the repo private: it holds lecture material and a CV with phone and address.
 
 ## 7. Sync (Android + Windows)
 
