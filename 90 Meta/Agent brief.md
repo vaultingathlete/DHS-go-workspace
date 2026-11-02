@@ -15,7 +15,7 @@ Read this before touching anything. It is the contract between you (the human) a
 
 The mobile harness gives one chat per project, and a long chat is expensive: every new turn re-sends every earlier turn, relevant or not. So the **chat is not the memory — the vault is.** A session should be able to start cold, in a new chat, with no history.
 
-1. **Start:** pull, then read this file and [[Where we are]]. Nothing else unless the task needs it — don't tour the vault to look thorough.
+1. **Start:** pull, then read this file and [[Where we are]]. Nothing else unless the task needs it — don't tour the vault to look thorough. The first message of a new chat is boilerplate; [[Start here]] has it ready to paste.
 2. **Work:** the one task you named. If the topic changes, that is a new chat, not a longer one.
 3. **End:** overwrite [[Where we are]] — date, commit, what changed, what's next — then commit and push.
 
@@ -50,7 +50,9 @@ The vault travels through GitHub and nothing else. That makes three things part 
 2. Commit in named steps while I work — `EBC-ST: lecture 3 notes`, not `stuff`.
 3. `git push` when the pass is done. Until then the work exists on one machine only.
 
-If the pull conflicts, I stop and tell you which file has which markers. I never resolve a conflict by discarding the other side, and I never `push --force`. When the token lives in the harness (`tools/gh/git.sh`), use it; never put a token in a note or a commit.
+If the pull conflicts, I stop and tell you which file has which markers. I never resolve a conflict by discarding the other side, and I never `push --force`.
+
+There is **no wrapper script** — `tools/gh/git.sh` was never committed, so use plain `git`. The token lives outside the vault, in `~/.config/gh/hosts.yml`, and git reads it through the credential store. If a fresh machine reports `could not read Username for 'https://github.com'`, register the credential once with the snippet in [[Setup]] §6. Never put a token in a note or a commit.
 
 Syncthing is gone — stopped on every device on 2026-11-02 and replaced by this loop. Don't propose it, install it, or set up a folder for it again. If a Syncthing marker (`DO_NOT_DELETE`, `.stversions`, `~Syncthing~*.tmp`) shows up in the vault, it is a stray, not a sync. Chats in `95 Chats/` written before that date may still recommend it; those are transcripts and stay as written.
 

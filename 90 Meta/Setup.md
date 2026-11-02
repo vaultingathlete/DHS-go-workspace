@@ -81,19 +81,28 @@ The vault is a git repo on branch `main`, pushed to the **private** repo [vaulti
 git clone https://github.com/vaultingathlete/school-vault.git "School Vault"
 ```
 
-Pushing needs a token — never commit one and never paste one into a note. In a session with the harness, the credential helper reads it from `~/.config/gh/hosts.yml`, and `tools/gh/git.sh` wraps that helper so you can type an ordinary command:
+Pushing needs a token — never commit one and never paste one into a note. There is **no wrapper script** in this repo (`tools/gh/git.sh` was never committed), so use plain `git`; it takes the token from `~/.config/gh/hosts.yml` through the credential store:
 
 ```bash
-tools/gh/git.sh status
-tools/gh/git.sh pull --rebase
-tools/gh/git.sh push
+git status
+git pull --rebase
+git push
 ```
 
-Long form, if the wrapper is gone: `git -c credential.helper=/workspace/obsidian-vault/tools/gh/git-cred.sh push`.
+If a machine has no credentials yet it fails with `could not read Username for 'https://github.com'`. Register them once, from outside the vault — the token still never enters the vault:
+
+```bash
+TOKEN=$(grep -m1 'oauth_token:' ~/.config/gh/hosts.yml | sed 's/.*oauth_token:[[:space:]]*//')
+printf 'https://vaultingathlete:%s@github.com\n' "$TOKEN" > ~/.git-credentials
+chmod 600 ~/.git-credentials
+git config --global credential.helper store
+```
+
+In this workspace the repo root is `/workspace/try`, not `School Vault`.
 
 Tracked: every note and every PDF. Ignored: `.obsidian/workspace.json` (pane layout — it changes on every click and would conflict hourly), `.obsidian/cache`, `.trash/`, anything Syncthing leaves behind (`.stversions/`, `.stfolder/`, `.stignore`) if it ever reappears, and OS cruft. **`70 Attachments` is versioned on purpose** — a backup that skips the PDFs is not a backup, and 38 MB is nothing. Keep the repo private: it holds lecture material and a CV with phone and address.
 
-`pull.rebase` is set to `true` in this repo, so a pull replays your local commits on top of the remote instead of inventing a merge commit.
+`pull.rebase` is set to `true` in this clone, so a pull replays your local commits on top of the remote instead of inventing a merge commit. A fresh clone doesn't inherit that — run `git config pull.rebase true` once, or always type `git pull --rebase`.
 
 ## 7. Moving the vault between devices — GitHub
 
@@ -110,12 +119,12 @@ What was left behind was cleaned up on the same day: the stale `.stfolder` and `
 3. **Commit, then push.** A commit is local; only the push exists anywhere else.
 
 ```bash
-cd "School Vault"
-tools/gh/git.sh pull --rebase     # in a harness session; plain `git` elsewhere
+cd /workspace/try
+git pull --rebase                 # plain git; credentials come from ~/.git-credentials
 # ... work ...
 git add -A
 git commit -m "EBC-ST: lecture 3 notes"
-tools/gh/git.sh push
+git push
 ```
 
 Small, named commits. When a note goes wrong the commit is what you revert, and "EBC-ST: lecture 3" beats "stuff".
