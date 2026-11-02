@@ -1,0 +1,25 @@
+# Git ignore — School Vault
+#
+# Only relevant if you go the git route instead of Syncthing.
+# Notes are plain text and diff beautifully; binaries are the problem.
+
+# Obsidian UI state (changes constantly, conflicts always)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Syncthing's local version store and its retired-marker leftovers
+.stversions/
+.stfolder.removed-*/
+
+# Obsidian's local trash
+.trash/
+
+# OS cruft
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# Attachments: uncomment to keep PDFs and slide exports out of the repo.
+# Your notes will still reference them; they just won't be versioned.
+# 70 Attachments/

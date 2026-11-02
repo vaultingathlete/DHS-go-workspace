@@ -1,0 +1,93 @@
+---
+type: moc
+status: active
+created: 2026-10-31
+updated: 2026-10-31
+lang: cs
+tags: [home]
+---
+
+# Home
+
+**Bc. Ekonomika a management · PEF MENDELU · 3. semestr (ZS 2026/27)**
+
+Šest předmětů, šest zkoušek, nula zápočtů. Tenhle semestr váží víc než oba předchozí dohromady — a je to první semestr, kde se potkávají účetnictví, daně, statistika a makroekonomie v jednom období.
+
+## Nejbližší termíny
+
+| Datum | Co | Předmět |
+|---|---|---|
+| 2.–8. 11. | Reading week, autokorekční test v UIS | [[EBC-MA]] |
+| 9.–15. 11. | 1. zápočtová písemka | [[EBC-MA]] |
+| 16.–22. 11. | Zápočtový test (30 b, min. 15) | [[EBC-ST]] |
+| 7.–13. 12. | Zápočtový e-test, dobrovolný termín | [[EBC-FU]] |
+| 14.–20. 12. | Zápočtová písemka + e-test + závěrečný test OA | [[EBC-DS]] |
+| 14.–20. 12. | 2. zápočtová písemka | [[EBC-MA]] |
+| 18. a 21. 12. | Předtermíny zkoušky | [[EBC-FU]] |
+
+Celý semestr včetně týdenního rozvrhu: [[S3 - ZS 2026-27]].
+
+## Předměty — ZS 2026/27
+
+| Kód | Předmět | Kr. | Ukončení | Poznámka |
+|---|---|---|---|---|
+| [[EBC-ST]] | Statistika | 6 | zk | nejvíc bodovaných částí |
+| [[EBC-MA]] | Makroekonomie 1 | 6 | zk | 2 písemky + zkouška |
+| [[EBC-AZD]] | Automatické zpracování dat | 5 | zk | |
+| [[EBC-DS]] | Daňová soustava | 5 | zk | |
+| [[EBC-FU]] | Finanční účetnictví 1 | 5 | zk | |
+| [[EBA-OA]] | Obchodní angličtina | 3 | zk | |
+| | **celkem** | **30** | | |
+
+## Studium v číslech
+
+| | |
+|---|---|
+| Hotovo | 60 kr. — [[S1 - ZS 2025-26]], [[S2 - LS 2025-26]] |
+| Zapsáno teď | 30 kr. — [[S3 - ZS 2026-27]] |
+| Zbývá do 180 | 120 kr. — [[S4 - LS 2026-27]], [[S5 - ZS 2027-28]], [[S6 - LS 2027-28]] |
+
+Povinné předměty v plánu dají 154 kr., povinně volitelné min. 13 kr. → 167. Do 180 tedy zbývá 13 kr. nad rámec plánu (TV, další jazyky, volné předměty). Ověř v UIS, čím se doplňují — nenech to na poslední semestr.
+
+## Výzkum
+
+Bakalářský seminář je v [[S5 - ZS 2027-28]], projekt v [[S6 - LS 2027-28]]. Do té doby je výzkumná část vaultu prázdná schválně — ale témata se sbírají už teď, protože nejlepší téma je to, které tě napadlo při Statistice, ne to, které vymyslíš v září.
+
+→ [[Research]] · [[Topics]] · [[Literature matrix]]
+
+## Rychlé odkazy
+
+- [[Courses]] — všechny předměty, kredity, plán
+- [[Index souborů]] — materiály k přednáškám a cvičením
+- [[Career]] — hledání práce a povinná praxe
+- [[Writing]] — texty, které píšeš
+- [[References]] — zdroje a citace
+- [[Inbox]] — rychlý sběr, čistí se v pátek
+- [[Email triage]] — návrhy e-mailů, nikdy se neodesílají
+- [[Chats]] — přepis konverzací, čitelný na telefonu
+- [[Conventions]] — pravidla vaultu
+- [[Agent brief]] — co od tebe potřebuju, než se dotknu souboru
+
+## Tento týden
+
+- [ ] 
+- [ ] 
+- [ ] 
+
+## Údržba
+
+- **Pátek:** vyprázdnit [[Inbox]], zavřít týden v [[Weekly review]].
+- **Před každou dávkovou úpravou:** potvrdit, že telefon i PC ukazují *Up to Date* (viz [[Setup]]).
+- **Nic se nemaže.** Odepsané jde do `99 Trash`.
+
+<!--
+Dataview (volitelné). Nainstaluj komunitní plugin Dataview, pak tenhle blok odkomentuj
+a smaž ruční tabulku termínů výše.
+
+```dataview
+TABLE course AS "Předmět", due AS "Termín", status AS "Stav"
+FROM "20 Courses"
+WHERE type = "assignment" AND status != "graded"
+SORT due ASC
+```
+-->

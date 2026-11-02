@@ -1,0 +1,327 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="AwHD0ggQ9CJUyO_0a4Yn">
+    <mxGraphModel dx="2267" dy="752" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-1" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=16;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Prodej" vertex="1">
+          <mxGeometry height="120" width="160" x="345" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-2" parent="T6nT56PSgE6VFqxTQQEL-1" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=16;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+datum a cas&lt;/div&gt;&lt;div&gt;+celková částka&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-3" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=16;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Produkt" vertex="1">
+          <mxGeometry height="120" width="160" x="610" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-4" parent="T6nT56PSgE6VFqxTQQEL-3" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=16;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+nazev&lt;/div&gt;&lt;div&gt;+popis&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-7" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=16;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Zákazník" vertex="1">
+          <mxGeometry height="120" width="160" x="60" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-8" parent="T6nT56PSgE6VFqxTQQEL-7" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=16;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+jmeno&lt;/div&gt;&lt;div&gt;+přijmení&lt;/div&gt;&lt;div&gt;+kontakt&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-9" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-8" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="T6nT56PSgE6VFqxTQQEL-2" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="380" y="610" as="sourcePoint" />
+            <mxPoint x="480" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-18" connectable="0" parent="T6nT56PSgE6VFqxTQQEL-9" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Nakupuje" vertex="1">
+          <mxGeometry relative="1" x="-0.216" as="geometry">
+            <mxPoint x="1" y="-17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-10" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=15;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Položky prodeje" vertex="1">
+          <mxGeometry height="120" width="160" x="345" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-11" parent="T6nT56PSgE6VFqxTQQEL-10" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=15;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+množství&lt;/div&gt;&lt;div&gt;+jednotka&lt;/div&gt;&lt;div&gt;+cena_za jendotku&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-12" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-2" style="fontSize=12;html=1;endArrow=ERmany;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="T6nT56PSgE6VFqxTQQEL-10" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="380" y="610" as="sourcePoint" />
+            <mxPoint x="480" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-19" connectable="0" parent="T6nT56PSgE6VFqxTQQEL-12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Zahrnuje" vertex="1">
+          <mxGeometry relative="1" x="-0.0857" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-13" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-3" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="T6nT56PSgE6VFqxTQQEL-10" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="380" y="610" as="sourcePoint" />
+            <mxPoint x="480" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-20" connectable="0" parent="T6nT56PSgE6VFqxTQQEL-13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="je zahrnut" vertex="1">
+          <mxGeometry relative="1" x="-0.0857" y="1" as="geometry">
+            <mxPoint x="-4" y="-21" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-14" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Zamestnanec" vertex="1">
+          <mxGeometry height="110" width="160" x="610" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-15" parent="T6nT56PSgE6VFqxTQQEL-14" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+Jmeno&lt;/div&gt;&lt;div&gt;+prijmeni&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-16" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-14" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="T6nT56PSgE6VFqxTQQEL-1" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="380" y="610" as="sourcePoint" />
+            <mxPoint x="480" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-17" connectable="0" parent="T6nT56PSgE6VFqxTQQEL-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Realizuje" vertex="1">
+          <mxGeometry relative="1" x="0.219" y="2" as="geometry">
+            <mxPoint x="12" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-21" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Ceny" vertex="1">
+          <mxGeometry height="120" width="160" x="610" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-22" parent="T6nT56PSgE6VFqxTQQEL-21" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+cena&lt;/div&gt;&lt;div&gt;+platnost_od&lt;/div&gt;&lt;div&gt;+platnost_do&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-23" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-4" style="fontSize=12;html=1;endArrow=ERmany;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="T6nT56PSgE6VFqxTQQEL-21" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="380" y="610" as="sourcePoint" />
+            <mxPoint x="480" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-24" connectable="0" parent="T6nT56PSgE6VFqxTQQEL-23" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Má aktuální cenu" vertex="1">
+          <mxGeometry relative="1" x="-0.1667" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-25" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Student" vertex="1">
+          <mxGeometry height="120" width="160" x="-20" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-26" parent="T6nT56PSgE6VFqxTQQEL-25" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+jmeno&lt;/div&gt;&lt;div&gt;+prijmeni&lt;/div&gt;&lt;div&gt;+kontakt&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-27" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Predmet" vertex="1">
+          <mxGeometry height="120" width="160" x="380" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-28" parent="T6nT56PSgE6VFqxTQQEL-27" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+nazev&lt;/div&gt;&lt;div&gt;+sylabus&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-29" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Semestr" vertex="1">
+          <mxGeometry height="120" width="160" x="660" y="1200" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-30" parent="T6nT56PSgE6VFqxTQQEL-29" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+oznaceni&lt;/div&gt;&lt;div&gt;+zacatek&lt;/div&gt;&lt;div&gt;+konec&lt;/div&gt;&lt;div&gt;+akademický rok&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-31" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Vypsání" vertex="1">
+          <mxGeometry height="120" width="160" x="380" y="1380" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-32" parent="T6nT56PSgE6VFqxTQQEL-31" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-33" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-28" style="fontSize=12;html=1;endArrow=ERmany;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="T6nT56PSgE6VFqxTQQEL-31" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="380" y="1300" as="sourcePoint" />
+            <mxPoint x="480" y="1200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-34" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-30" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;entryX=0.994;entryY=0.408;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" target="T6nT56PSgE6VFqxTQQEL-31" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="640" y="1470" as="sourcePoint" />
+            <mxPoint x="710" y="1390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-35" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Zápis" vertex="1">
+          <mxGeometry height="120" width="160" x="-20" y="1380" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-36" parent="T6nT56PSgE6VFqxTQQEL-35" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+datum a čas" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-37" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-26" style="fontSize=12;html=1;endArrow=ERmany;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="T6nT56PSgE6VFqxTQQEL-35" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="380" y="1300" as="sourcePoint" />
+            <mxPoint x="480" y="1200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-38" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-29" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.008;entryY=0.119;entryDx=0;entryDy=0;entryPerimeter=0;" target="T6nT56PSgE6VFqxTQQEL-36" value="">
+          <mxGeometry height="100" relative="1" width="100" x="0.0186" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="1170" />
+              <mxPoint x="-40" y="1170" />
+              <mxPoint x="-40" y="1438.3" />
+            </Array>
+            <mxPoint x="380" y="1300" as="sourcePoint" />
+            <mxPoint x="-22.08" y="1493.94" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-39" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Rozvrhová akce" vertex="1">
+          <mxGeometry height="120" width="160" x="170" y="1380" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-40" parent="T6nT56PSgE6VFqxTQQEL-39" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+den týden&lt;/div&gt;&lt;div&gt;+čas&lt;/div&gt;&lt;div&gt;+délka&lt;/div&gt;&lt;div&gt;+sudý/lichý&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-43" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-32" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="T6nT56PSgE6VFqxTQQEL-40" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="320" y="1470" as="sourcePoint" />
+            <mxPoint x="420" y="1370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-44" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Učebna" vertex="1">
+          <mxGeometry height="120" width="160" x="380" y="1540" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-45" parent="T6nT56PSgE6VFqxTQQEL-44" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+označení" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-46" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-45" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="T6nT56PSgE6VFqxTQQEL-40" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="320" y="1570" as="sourcePoint" />
+            <mxPoint x="420" y="1470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-47" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Vyučující" vertex="1">
+          <mxGeometry height="120" width="160" x="-20" y="1540" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-48" parent="T6nT56PSgE6VFqxTQQEL-47" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+jmeno&lt;/div&gt;&lt;div&gt;+přijmení&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-49" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-48" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="T6nT56PSgE6VFqxTQQEL-40" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="320" y="1610" as="sourcePoint" />
+            <mxPoint x="420" y="1510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-50" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-36" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;exitX=0.999;exitY=0.178;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="320" y="1610" as="sourcePoint" />
+            <mxPoint x="169.84" y="1442.46" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-51" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="člen" vertex="1">
+          <mxGeometry height="120" width="160" y="1880" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-52" parent="T6nT56PSgE6VFqxTQQEL-51" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+jmeno&lt;/div&gt;&lt;div&gt;+prijmeni&lt;/div&gt;&lt;div&gt;+kontakt&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-53" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="účet" vertex="1">
+          <mxGeometry height="120" width="160" x="280" y="1880" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-54" parent="T6nT56PSgE6VFqxTQQEL-53" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+číslo účtu&lt;/div&gt;&lt;div&gt;+banka&lt;/div&gt;&lt;div&gt;+typ&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-55" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-52" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="320" y="2050" as="sourcePoint" />
+            <mxPoint x="280" y="1947.5" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-61" connectable="0" parent="T6nT56PSgE6VFqxTQQEL-55" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="vlastní" vertex="1">
+          <mxGeometry relative="1" x="-0.0592" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-56" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Přístup" vertex="1">
+          <mxGeometry height="120" width="160" y="1720" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-57" parent="T6nT56PSgE6VFqxTQQEL-56" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+opravnění&lt;/div&gt;&lt;div&gt;+od&lt;/div&gt;&lt;div&gt;+do&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-59" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-52" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;exitX=0;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="T6nT56PSgE6VFqxTQQEL-57" value="">
+          <mxGeometry height="100" relative="1" width="100" x="-0.0025" as="geometry">
+            <Array as="points">
+              <mxPoint x="-30" y="1930" />
+              <mxPoint x="-30" y="1787.5" />
+            </Array>
+            <mxPoint x="320" y="2050" as="sourcePoint" />
+            <mxPoint x="420" y="1950" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-60" connectable="0" parent="T6nT56PSgE6VFqxTQQEL-59" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="má přidělen" vertex="1">
+          <mxGeometry relative="1" x="-0.0028" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-62" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-51" style="fontSize=12;html=1;endArrow=ERmany;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="T6nT56PSgE6VFqxTQQEL-56" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="320" y="2050" as="sourcePoint" />
+            <mxPoint x="420" y="1950" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-63" connectable="0" parent="T6nT56PSgE6VFqxTQQEL-62" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="přiděluje" vertex="1">
+          <mxGeometry relative="1" x="-0.0207" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-64" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-53" style="edgeStyle=orthogonalEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="T6nT56PSgE6VFqxTQQEL-56" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="320" y="2050" as="sourcePoint" />
+            <mxPoint x="420" y="1950" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-65" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Transakce" vertex="1">
+          <mxGeometry height="120" width="160" x="280" y="2050" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-66" parent="T6nT56PSgE6VFqxTQQEL-65" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+částka&lt;/div&gt;&lt;div&gt;+datum a čas&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-67" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-53" style="fontSize=12;html=1;endArrow=ERmany;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="T6nT56PSgE6VFqxTQQEL-65" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="320" y="2110" as="sourcePoint" />
+            <mxPoint x="420" y="2010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-68" connectable="0" parent="T6nT56PSgE6VFqxTQQEL-67" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="zdroj" vertex="1">
+          <mxGeometry relative="1" x="-0.0731" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-70" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-53" style="fontSize=12;html=1;endArrow=ERmany;rounded=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" target="T6nT56PSgE6VFqxTQQEL-65" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="320" y="2110" as="sourcePoint" />
+            <mxPoint x="420" y="2010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-71" connectable="0" parent="T6nT56PSgE6VFqxTQQEL-70" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="cíl" vertex="1">
+          <mxGeometry relative="1" x="-0.1559" y="-1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-72" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Typ" vertex="1">
+          <mxGeometry height="120" width="160" x="490" y="2050" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-73" parent="T6nT56PSgE6VFqxTQQEL-72" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="+označení" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-74" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-73" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" target="T6nT56PSgE6VFqxTQQEL-66" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="320" y="2130" as="sourcePoint" />
+            <mxPoint x="420" y="2030" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-75" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Položka nakupu" vertex="1">
+          <mxGeometry height="120" width="160" y="2050" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-76" parent="T6nT56PSgE6VFqxTQQEL-75" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+název&lt;/div&gt;&lt;div&gt;+množství&lt;/div&gt;&lt;div&gt;+jedontka&lt;/div&gt;&lt;div&gt;+cena za jednotku&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-77" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-66" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;entryX=1;entryY=0.25;entryDx=0;entryDy=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" target="T6nT56PSgE6VFqxTQQEL-76" value="">
+          <mxGeometry height="100" relative="1" width="100" x="-0.8917" as="geometry">
+            <mxPoint x="320" y="2110" as="sourcePoint" />
+            <mxPoint x="420" y="2010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-78" parent="1" style="swimlane;childLayout=stackLayout;horizontal=1;startSize=50;horizontalStack=0;rounded=1;fontSize=14;fontStyle=0;strokeWidth=2;resizeParent=0;resizeLast=1;shadow=0;dashed=0;align=center;arcSize=4;whiteSpace=wrap;html=1;" value="Typ položky" vertex="1">
+          <mxGeometry height="120" width="160" x="-230" y="2050" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-79" parent="T6nT56PSgE6VFqxTQQEL-78" style="align=left;strokeColor=none;fillColor=none;spacingLeft=4;spacingRight=4;fontSize=12;verticalAlign=top;rotatable=0;part=1;html=1;whiteSpace=wrap;" value="&lt;div&gt;+nazev&lt;/div&gt;&lt;div&gt;+popis&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="T6nT56PSgE6VFqxTQQEL-80" edge="1" parent="1" source="T6nT56PSgE6VFqxTQQEL-79" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmany;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="T6nT56PSgE6VFqxTQQEL-76" value="">
+          <mxGeometry height="100" relative="1" width="100" as="geometry">
+            <mxPoint x="320" y="2110" as="sourcePoint" />
+            <mxPoint x="420" y="2010" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

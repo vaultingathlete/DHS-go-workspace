@@ -1,0 +1,125 @@
+---
+type: note
+status: active
+created: 2026-10-31
+updated: 2026-10-31
+lang: en
+tags: [meta]
+---
+
+# Conventions
+
+Short enough to actually follow. If a rule here stops making sense, change the rule — don't quietly break it.
+
+## Folders
+
+| Folder | Holds | Does not hold |
+|---|---|---|
+| `00 Inbox` | unsorted capture, one-line thoughts | anything older than a week |
+| `10 Semesters` | one note per semester: courses, points, exams, goals | course content |
+| `20 Courses` | one subfolder per course code: briefs, lecture notes, exam prep | the essay prose |
+| `30 Writing` | the prose you iterate on, mirroring course codes | assignment briefs |
+| `40 Research` | thesis pipeline: topics, literature, data, structure, supervisor | coursework |
+| `50 References` | one note per source, citation written once | course notes |
+| `60 Email` | triage log and reply drafts | sent mail |
+| `70 Attachments` | PDFs, images, syllabi, data files | anything that is also a note |
+| `80 Career` | CV, targets, applications, interviews, internship | coursework |
+| `90 Meta` | conventions, templates, agent brief, setup | coursework |
+| `95 Chats` | generated mirror of assistant conversations, readable on mobile | anything edited by hand — it is regenerated |
+| `99 Trash` | things being retired this month | permanent deletion |
+
+Two splits matter:
+
+- **`20 Courses` is the paperwork, `30 Writing` is the product.** The course note holds the syllabus, the points, the dates. The prose lives in `30 Writing/<CODE>/` and links back.
+- **`10 Semesters` is the plan, `20 Courses` is the work.** The semester note answers "what am I juggling and what's at stake". It links to courses; it never duplicates them.
+
+## Language
+
+- **Courses and semesters: Czech.** They are Czech-taught and graded in Czech; translating the headings costs you recall at the exam.
+- **Research: English.** Thesis literature is mostly English, and the pipeline notes are easier to reuse.
+- **Meta: English.** This file, [[Agent brief]], [[Setup]].
+- Everything carries `lang: cs` or `lang: en` so the mix stays intentional.
+
+## Attachments
+
+`70 Attachments/<KÓD>/` mirrors `20 Courses/<KÓD>/`. Flat, prefixed, sortable.
+
+| Prefix | Holds |
+|---|---|
+| `P01` | lecture slides |
+| `C01` | seminar / exercise sheets |
+| `A` | admin: syllabus, course rules, schedule |
+| `Sbírka`, `Vzorce` | practice collections |
+
+`DS - P03 - Daň z příjmů fyzických osob I.pdf` — the code first, so the name is still unambiguous when the file is opened outside its folder or linked from a note.
+
+Never `01.pdf`, `stáhnout (3).pdf`, `final_final.pdf`. A file whose name doesn't say what it is gets renamed on import, not later.
+
+`70 Attachments/_akce/` holds non-course stuff: career events, guest lectures, leaflets.
+
+## Filenames
+
+- Courses: the code exactly as the school writes it — `EBC-MA`, `EBA-OA`.
+- Semesters: `S3 - ZS 2026-27` (S1–S6; winter = ZS, summer = LS).
+- Lectures: `L03 - 2026-10-14 - Téma`
+- Assignments: `A01 - Krátký název`
+- Exam prep: `Z01 - Zkouška - Makroekonomie`
+- Readings: `Autor - Krátký název`
+- Email drafts: `2026-10-31 - Předmět`
+- Research notes: plain words, no date prefix unless the date is the point.
+
+No `final-final-v2`. If versions matter, a date does the job, and the old one goes to `99 Trash`.
+
+## Frontmatter
+
+Every note carries at least three:
+
+```yaml
+type: moc | semester | course | lecture | assignment | exam | reading | research | career | application | interview | note
+status: inbox | active | draft | submitted | graded | planned | archived | dormant
+created: 2026-10-31
+```
+
+Add when they apply:
+
+```yaml
+lang: cs            # cs | en
+semester: S3
+course: EBC-MA
+credits: 6
+completion: zk      # zk | záp | Bzk
+due: 2027-01-15
+```
+
+Dates are always ISO (`2026-10-31`), never `31. 10.` — so sorting works and nothing is ambiguous across locales.
+
+## Grades
+
+MENDELU grades A–F, with a 60 % threshold for E and most courses requiring a minimum on each component. Store the letter, not the percentage:
+
+```yaml
+grade: B
+```
+
+Percentages go in the course note if you want them; the letter is what the transcript says.
+
+## Links
+
+- Wikilinks by note name: `[[EBC-MA]]`, never a relative path.
+- Every course links from its semester and from [[Courses]]; every semester links from [[Home]].
+- A note nothing links to is a note you've lost.
+- Rename a note → update every referrer in the same pass. No exceptions.
+
+## Writing limits
+
+- One idea per note. Past ~800 words, it's probably two notes wearing a coat.
+- No note without a `type:`. Untyped notes are invisible to every dashboard you'll ever build.
+- Attachments get descriptive names, not `image-20261031-201122.png`.
+
+## House rules
+
+1. Nothing gets deleted. Retired files move to `99 Trash`.
+2. Before rewriting anything longer than a paragraph, a copy is made (`<name> - backup.md`).
+3. Email drafts go to `60 Email/Drafts/` and are never sent by an assistant.
+4. Your voice is preserved unless you ask for a rewrite. A grader should hear you, not a model.
+5. Syllabus facts are quoted or linked, never reconstructed from memory. If a page wasn't fetched, it says `neuvedeno`.
