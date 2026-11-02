@@ -66,6 +66,7 @@ Bakalářský seminář je v [[S5 - ZS 2027-28]], projekt v [[S6 - LS 2027-28]].
 - [[Email triage]] — návrhy e-mailů, nikdy se neodesílají
 - [[Chats]] — přepis konverzací, čitelný na telefonu
 - [[Conventions]] — pravidla vaultu
+- [[Start here]] — první zpráva do nového chatu; zkopíruj a doplň úkol
 - [[Agent brief]] — co od tebe potřebuju, než se dotknu souboru
 - [[Where we are]] — stav jedním oknem; přepisuje se na konci každé session
 

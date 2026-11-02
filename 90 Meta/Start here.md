@@ -1,0 +1,53 @@
+---
+type: note
+status: active
+created: 2026-11-02
+updated: 2026-11-02
+lang: en
+tags: [meta, start]
+---
+
+# Start here
+
+The first message of a new chat. Copy one block below into the harness, fill in the task, send it. The vault already holds the rest — [[Agent brief]] is the contract, [[Where we are]] is the state — so a cold session needs nothing from you but the task.
+
+## The one to use
+
+```
+Vault: vaultingathlete/school-vault in /workspace/try (clone in if empty; plain git, no wrapper).
+1. git pull --rebase — on conflict stop and show me the markers.
+2. Read 90 Meta/Agent brief.md, then 90 Meta/Where we are.md. Nothing else.
+3. Task: <one sentence>
+4. End: overwrite 90 Meta/Where we are.md, commit in named steps, push.
+```
+
+Line 3 is the only part that changes. For example:
+
+`Task: EBC-MA — build a prep note for the 9.–15. 11. written test from the syllabus and lecture PDFs.`
+
+## When the task isn't decided yet
+
+```
+school-vault in /workspace/try (clone if empty). git pull --rebase, read 90 Meta/Agent brief.md
+and 90 Meta/Where we are.md, stop there. Give me the top "Next" item and your first step;
+wait for my go-ahead before editing.
+```
+
+Cold, cheap, and it ends with a decision instead of a tour of the vault.
+
+## Laziest workable version
+
+```
+school-vault: pull, read 90 Meta/Agent brief.md + Where we are, then <task>. Push when done.
+```
+
+Three lines is the floor. "Pull" and "brief + Where we are" are the two things a cold agent cannot infer; without a task it will wander to look busy, which [[Agent brief]] §Sessions forbids.
+
+## Why the boilerplate exists
+
+Every turn re-sends the whole chat, so a long session is expensive and dragged down by old context. The vault is the memory instead: pull, read two notes, do one task, rewrite the state note, push. A new chat is cheaper than continuing an old one — and nothing is lost, because `95 Chats` already mirrors the transcripts.
+
+## Two traps this note prevents
+
+- ~~`tools/gh/git.sh pull`~~ — that script was never committed. Plain `git` works; the token lives in `~/.config/gh/hosts.yml` behind `~/.git-credentials`. Fix on the spot: [[Setup]] §6.
+- **A hard-coded commit hash** in [[Where we are]] goes stale the moment it is pushed — a note that describes state must be checkable, not remembered. Cross-check `git log --oneline -1` and `git status` instead.
