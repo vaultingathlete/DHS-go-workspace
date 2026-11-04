@@ -2,7 +2,7 @@
 type: career
 status: active
 created: 2026-10-31
-updated: 2026-11-01
+updated: 2026-11-04
 lang: cs
 tags: [career, cv]
 ---
@@ -12,6 +12,8 @@ tags: [career, cv]
 Jediná pravda o tom, co umím. Odsud se opisuje do každé verze — nikdy neopravuj CV v aplikaci, jen tady.
 
 > 1. 11. 2026 — obsah přepsán z `80 Career/Petr_Kalat_CV.docx (1).pdf` (původní verze ze strojírenské éry). Ponecháno vše, co šlo doložit; sporné body označeny `<!-- -->`.
+>
+> 4. 11. 2026 — přidána verze na míru pro Školu Populo (lektor, Brno): [[CV - Populo]].
 
 ## Czech version
 
@@ -92,7 +94,8 @@ File: `CV - Petr Kalat - EN.pdf`
 | Verze | Pro koho | Soubor | Datum |
 |---|---|---|---|
 | CZ základ | všeobecná | | |
-| CZ audit/daně | Big4, BDO | | | |
+| CZ audit/daně | Big4, BDO | | |
+| CZ Populo (lektor) | Škola Populo, Brno | [[CV - Populo]] | 2026-11-04 |
 | EN | mezinárodní firmy | | |
 
 → [[Career]] · [[Applications]]
