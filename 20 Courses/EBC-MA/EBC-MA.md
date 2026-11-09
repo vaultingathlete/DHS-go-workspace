@@ -10,7 +10,7 @@ completion: zk
 garant: Petr Rozmahel
 lang: cs
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-11-09
 tags: [course]
 ---
 
@@ -80,7 +80,7 @@ Vytvářej přes šablonu [[Lecture]], název `L01 - 2026-09-xx - Téma`.
 
 ## Cvičení a úkoly
 
-- [ ] 
+- [ ] Reading week: [[Reading week - co umět]] — co z něj padne na 1. písemku a co až na seminář v 11. týdnu
 
 ## Okruhy
 
