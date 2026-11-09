@@ -52,7 +52,7 @@ Text je **endogenní pojetí nabídky peněz** — přesně ta druhá větev, kt
 | 3. Mzdy v málo placených službách | Počítače tu práci neudělaly, ale **uvolnily do ní lidi** ze zrušených středních míst → roste nabídka práce, mzda klesá. Poptávka se nemění. |
 | 4. Čím se AI liší | Počítač: spolehlivý na pravidla, neschopný tacitního. AI naopak („jazzman"): učí se z příkladů, zvládá expertní úsudek, ale nevěří se jí fakta a čísla. Proto může úsudek **dodat širšímu okruhu lidí** — NP, Copilot, ChatGPT, call centra — a polarizaci zvrátit. |
 
-**Most na přednášku:** článek sám W/P = MPL neříká. Spojení je tohle: [[MA - P05 - Hospodářská politika.pdf]] — firma najímá práci do bodu, kde se reálná mzda rovná meznímu produktu práce. Expertíza je to, co MPL zvyšuje; proto za ni firma zaplatí víc. Vlastní interpretace, ne citát.
+**Most na přednášku:** článek sám W/P = MPL neříká. Spojení je tohle: [[MA - P05 - Trh práce a nezaměstnanost.pdf]] — firma najímá práci do bodu, kde se reálná mzda rovná meznímu produktu práce. Expertíza je to, co MPL zvyšuje; proto za ni firma zaplatí víc. Vlastní interpretace, ne citát.
 
 ## Co umět bez papíru
 
@@ -75,6 +75,6 @@ Text je **endogenní pojetí nabídky peněz** — přesně ta druhá větev, kt
 
 - [[MA - A - Reading week.pdf]] — zadání, oba odkazy, všech 9 otázek
 - [[MA - P04 - Peníze a inflace.pdf]] — money agregáty, tvorba peněz, multiplikátor
-- [[MA - P05 - Hospodářská politika.pdf]] — trh práce, W/P = MPL, nezaměstnanost
+- [[MA - P05 - Trh práce a nezaměstnanost.pdf]] — trh práce, W/P = MPL, nezaměstnanost
 - [[MA - C02 - Měření HDP a národního důchodu.pdf]] · [[MA - C03 - Rovnováha v modelu AS-AD.pdf]] · [[MA - C04 - Ekonomický růst a hospodářské cykly.pdf]] · [[MA - C05 - Trh peněz.pdf]]
 - [[Reading week plan]] — denní plán na ten týden

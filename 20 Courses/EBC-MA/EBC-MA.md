@@ -100,6 +100,8 @@ Dvanáct témat, přesně podle přednášek. Co neumíš vysvětlit bez poznám
 - [ ] 11. Phillipsova křivka
 - [ ] 12. Aplikované případové studie
 
+Každý okruh rozepsaný — jádro, vzorce, past: [[Přehled témat - Makroekonomie 1]].
+
 Zkouška testuje hlavně teorii, interpretaci grafů a hodnot a porozumění souvislostem — ne počítání jako na cvičeních.
 
 ## Literatura
@@ -118,9 +120,9 @@ Vše v `70 Attachments/EBC-MA/`.
 **Přednášky**
 - [[MA - P01 - Úvod, měření výkonu ekonomiky.pdf]]
 - [[MA - P02 - Model AS-AD.pdf]]
-- [[MA - P03 - AS-AD, rovnováha, růst a cykly.pdf]]
+- [[MA - P03 - Růst a hospodářské cykly.pdf]]
 - [[MA - P04 - Peníze a inflace.pdf]]
-- [[MA - P05 - Hospodářská politika.pdf]]
+- [[MA - P05 - Trh práce a nezaměstnanost.pdf]]
 
 **Cvičení** (C01 je organizační, materiál k němu není)
 - [[MA - C02 - Měření HDP a národního důchodu.pdf]]
@@ -134,6 +136,7 @@ Vše v `70 Attachments/EBC-MA/`.
 - [[MA - A - Reading week.pdf]]
 
 **Vlastní**
+- [[Přehled témat - Makroekonomie 1]] — všech 12 okruhů: jádro, vzorce, past (mapa kurzu)
 - [[Vzorce - Makroekonomie 1]] — všechny vzorce kurzu: vzorec, co znamená, past
 - [[Písemka 1 - patnáctiminutový drill]] — 15minutový drill k 1. písemce
 - [[Reading week - co umět]] — co z reading weeku padne na písemku a co až na seminář

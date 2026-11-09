@@ -15,6 +15,8 @@ Jeden list na celý kurz: **vzorec → co znamená → na co si dát pozor.** Po
 
 Záměrně jeden dlouhý list, ne série not — je to referenční tabulka, ne próza. Značení se může lišit od přednášky; kdyžtak si ho sjednoť tady a dál používej tohle.
 
+**Pozor na dvě záměny v značení.** Přednáška píše výstup `Q` (ne `Y`) a produkční funkci `Q* = T · f(K, L, A)`, kde `T` je technologie a `A` **přírodní zdroje**. Tady je `A` = technologie. Obsah je stejný, symboly ne — na písemce používej to, co je v zadání.
+
 ## Symboly
 
 | Symbol | Význam |
@@ -197,6 +199,6 @@ Tři metody musejí dát totéž: výdajová (`C+I+G+NX`), důchodová (mzdy + r
 
 - [[EBC-MA]] — sylabus, okruhy, bodování
 - [[MA - C02 - Měření HDP a národního důchodu.pdf]] · [[MA - C03 - Rovnováha v modelu AS-AD.pdf]] · [[MA - C04 - Ekonomický růst a hospodářské cykly.pdf]] · [[MA - C05 - Trh peněz.pdf]] · [[MA - C06 - Trh práce a nezaměstnanost.pdf]]
-- [[MA - P01 - Úvod, měření výkonu ekonomiky.pdf]] · [[MA - P02 - Model AS-AD.pdf]] · [[MA - P03 - AS-AD, rovnováha, růst a cykly.pdf]] · [[MA - P04 - Peníze a inflace.pdf]] · [[MA - P05 - Hospodářská politika.pdf]]
+- [[MA - P01 - Úvod, měření výkonu ekonomiky.pdf]] · [[MA - P02 - Model AS-AD.pdf]] · [[MA - P03 - Růst a hospodářské cykly.pdf]] · [[MA - P04 - Peníze a inflace.pdf]] · [[MA - P05 - Trh práce a nezaměstnanost.pdf]]
 - [[Písemka 1 - patnáctiminutový drill]] — stejná látka, ale jen C02–C05 a na 15 minut
 - [[Reading week - co umět]] — co z reading weeku ano a co ne

@@ -96,5 +96,5 @@ Tohle je seznam na posledních 15 minut: vzorec, past, jeden příklad. Ne vysv�
 
 - [[MA - A - Požadavky na ukončení.pdf]] — váhy a termíny
 - [[MA - C02 - Měření HDP a národního důchodu.pdf]] · [[MA - C03 - Rovnováha v modelu AS-AD.pdf]] · [[MA - C04 - Ekonomický růst a hospodářské cykly.pdf]] · [[MA - C05 - Trh peněz.pdf]]
-- [[MA - P04 - Peníze a inflace.pdf]] · [[MA - P05 - Hospodářská politika.pdf]]
+- [[MA - P04 - Peníze a inflace.pdf]] · [[MA - P05 - Trh práce a nezaměstnanost.pdf]]
 - [[Reading week - co umět]] — co z reading weeku ano a co ne
