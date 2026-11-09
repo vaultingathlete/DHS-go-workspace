@@ -2,7 +2,7 @@
 type: note
 status: active
 created: 2026-11-02
-updated: 2026-11-04
+updated: 2026-11-09
 lang: en
 tags: [meta, state]
 ---
@@ -11,7 +11,7 @@ tags: [meta, state]
 
 One screen, overwritten at the end of every session. A new chat reads [[Agent brief]], then this, then stops reading. That is the entire memory — everything else is in the vault, and the vault is the thing that survives. [[Start here]] holds the paste-ready first message.
 
-**Rewritten:** 2026-11-04 · `main` pushed · working tree clean — verify with `git log --oneline -1`: the top commit is this note's own rewrite, and the three `Career:` commits below it are this pass.
+**Rewritten:** 2026-11-09 · `main` pushed · working tree clean — verify with `git log --oneline -1`: the top commit is this note's own rewrite, and the two `EBC-MA:` / `S3:` commits below it are this pass.
 
 ## Settled — don't reopen
 
@@ -20,30 +20,37 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 - `70 Attachments` is versioned on purpose. 38 MB of PDFs is a backup; excluding them is not.
 - Semester is **S3 ZS 2026-27**: six courses, 30 credits, no zápočet, all six end in `zk`.
 - Vault is plain markdown. No Obsidian Sync, no subscriptions — see [[Cost plan]].
+- **Reading week (2.–8. 11.) is over.** Week 8 started Monday 9. 11.; the `Trh práce` lecture is Wed 11. 11.
+- **MA tests happen in the seminar you're enrolled in**, i.e. **Monday 15.00, Q44, Náplava** — not on the lecture date. Both the semester note and the plan said `11. 11.` and were corrected this pass.
 
 ## Done this pass
 
-- **CV for Škola Populo.** New note [[CV - Populo]] — lektor doučování, Brno, one page, Czech. Built from [[CV]]: education first (maturita is the only hard requirement), a table of subjects he can honestly teach, and the three jobs that show people work (Popeyes, Roadsurfer, Compass). CNC, warehouse and machine-setting cuts are listed with the reason.
-- **Assumption:** "work in Populo" was read as **lektor**, not the central team. Central team sits in Olomouc and is full-time; make the second version only if he asks.
-- [[CV]] now links the variant and lists it under Verze; `CV - backup.md` keeps the pre-edit copy. Fixed a stray fifth column in the Verze table while there.
-- No application was sent or logged — this pass only produced the text.
+- **New note [[Reading week - co umět]].** Answers "what should I know from reading week" — and splits it correctly: the autocorrection test feeds the **9. 11. written test**, the two articles feed the **seminar in week 11**, and the articles are *not* test material (the zápočet tests examples from the seminars, per [[MA - A - Požadavky na ukončení.pdf]]).
+- Content of that note: the two-way distinction as a table; both readings mapped to the nine questions from [[MA - A - Reading week.pdf]] with where in the text each answer sits; the `W/P = MPL` bridge from [[MA - P05 - Hospodářská politika.pdf]] flagged as **our interpretation, not the article's**; and an "umět bez papíru" checklist covering C02–C05.
+- Both sources were fetched and read in full (ČNB čnBlog, Noema), so the answers are grounded in the actual text, not inferred from the question wording.
+- [[EBC-MA]] links the note under Cvičení a úkoly; [[Reading week plan]] links it too.
+- **Date fix:** `11. 11.` → Monday seminar `9. 11.` in [[Reading week plan]] and in [[S3 - ZS 2026-27]] → Průběžné hodnocení.
+- Flag left in the note: the reading-week PDF says the texts are discussed in **week 11**, but the harmonogram puts *Monetární politika* there — Reading 1 (money) fits, Reading 2 (labour) fits week 9. Unresolved on purpose; ask the teacher.
 
 ## Open
 
-- **PDF not exported.** There is no PDF tool in this environment. The text is ready; export to `CV - Petr Kalat.pdf` (rules in [[CV]]).
-- **Pick 2–3 subjects.** [[CV - Populo]] offers six; he should cut to the ones he actually wants to teach before sending, so it doesn't read as "anything".
+- **Unread autocorrection result.** The UIS test is diagnostic and self-scoring; whatever it showed was not recorded here. If it exposed gaps, add them to [[Reading week - co umět]].
+- **Week-11 seminar text prep** — the nine questions are summarised, not answered. He answers them himself; that is the assignment.
+- **PDF not exported** for [[CV - Populo]]. No PDF tool in this environment; text is ready.
+- **Pick 2–3 subjects** in [[CV - Populo]] before sending.
 - LinkedIn profile still missing — [[CV]] → Co ještě chybí.
 - Phone clone: status unknown from here; steps in [[Setup]] §7.
-- **13 credits above the plan:** `Ověř v UIS`. Not urgent, but don't leave it to S6.
+- **13 credits above the plan:** `Ověř v UIS`.
 - Nothing half-finished in the files. No uncommitted work, no note mid-rewrite.
 
 ## Next
 
 For you, nearest first (from [[Home]]):
 
-1. 2.–8. 11. — reading week, EBC-MA autocorrection test in UIS.
-2. 9.–15. 11. — EBC-MA first written test.
-3. 16.–22. 11. — EBC-ST zápočtový test (30 b, min. 15).
+1. **Mon 9. 11., 15.00, Q44** — EBC-MA 1. zápočtová písemka (examples from C02–C05; the two articles don't come up).
+2. 16.–22. 11. — EBC-ST zápočtový test (30 b, min. 15), sign up in UIS.
+3. 30. 11.–6. 12. — seminar discussion of the two reading-week texts (verify the week with the teacher).
+4. 16. 12. — EBC-MA 2. zápočtová písemka.
 
 For the next session:
 
