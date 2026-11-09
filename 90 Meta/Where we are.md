@@ -11,7 +11,7 @@ tags: [meta, state]
 
 One screen, overwritten at the end of every session. A new chat reads [[Agent brief]], then this, then stops reading. That is the entire memory — everything else is in the vault, and the vault is the thing that survives. [[Start here]] holds the paste-ready first message.
 
-**Rewritten:** 2026-11-09 (second pass, 14:45) · `main` pushed · the top `EBC-MA:` commit is the 15-minute drill written for the 15.00 test; above it, `Meta:` is this note.
+**Rewritten:** 2026-11-09 (third pass, 14:50) · `main` pushed · the top `EBC-MA:` commit is the full formula sheet; above it, `Meta:` is this note.
 
 ## Settled — don't reopen
 
@@ -24,6 +24,13 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 - **MA tests happen in the seminar you're enrolled in**, i.e. **Monday 15.00, Q44, Náplava** — not on the lecture date. Both the semester note and the plan said `11. 11.` and were corrected this pass.
 
 ## Done this pass
+
+- **New note [[Vzorce - Makroekonomie 1]]** — the whole course in one reference table, topic by topic (measurement, AS-AD and multipliers, fiscal, money/banks/inflation, labour/Phillips/Okun, growth, open economy, Taylor). Every row is *formula → meaning → trap*, plus a "co se plete nejvíc" list and seven quick numeric checks.
+- Written **12 minutes before the 15.00 test**, so the chat reply put the highest-yield formulas first and told him not to read the note now; the note is for the 2nd test and the e-test.
+- **Caveat, same as last pass:** no `pdftotext` and no Python in this environment, so the sheet is standard macro for the syllabus topics, not a transcription of the slides. Notation may differ on the lecture — the note says so at the top.
+- Linked from [[EBC-MA]] → Materiály → Vlastní.
+
+## Earlier pass (2026-11-09, 14:45 — 20 minutes before the test)
 
 - **New note [[Písemka 1 - patnáctiminutový drill]]** — written 20 minutes before the 15.00 test, so it is a cram sheet, not a chapter: formulas for GDP/real/deflator, AS-AD shifts and gaps, `MB = C + R`, `m = (1+cr)/(cr+rr)`, money-market equilibrium, `%ΔM + %Δv ≈ %ΔP + %ΔY`, plus the five traps that decide points (import nets out, transfers aren't `G`, second-hand only the commission, `MB ≠ C + D`, supply shock moves Y and P opposite ways).
 - Grounded in the C02–C05 checklist in [[Reading week - co umět]]; linked from [[EBC-MA]] → Cvičení a úkoly.
@@ -54,7 +61,7 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 
 For you, nearest first (from [[Home]]):
 
-1. **Today, 15.00, Q44** — EBC-MA 1. zápočtová písemka. Cram sheet: [[Písemka 1 - patnáctiminutový drill]]. After it: note what actually came up, it feeds the 2. písemka.
+1. **Today, 15.00, Q44** — EBC-MA 1. zápočtová písemka. Cram sheet: [[Písemka 1 - patnáctiminutový drill]]. After it: note what actually came up, it feeds the 2. písemka. Formula reference for everything else: [[Vzorce - Makroekonomie 1]].
 2. 16.–22. 11. — EBC-ST zápočtový test (30 b, min. 15), sign up in UIS. **This is the next prep target** — say the word and it gets the same treatment.
 3. 30. 11.–6. 12. — seminar discussion of the two reading-week texts (verify the week with the teacher).
 4. 16. 12. — EBC-MA 2. zápočtová písemka.
