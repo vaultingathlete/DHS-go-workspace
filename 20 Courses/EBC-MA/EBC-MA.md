@@ -133,6 +133,11 @@ Vše v `70 Attachments/EBC-MA/`.
 - [[MA - A - Požadavky na ukončení.pdf]] — přesná pravidla zápočtu a zkoušky
 - [[MA - A - Reading week.pdf]]
 
+**Vlastní**
+- [[Vzorce - Makroekonomie 1]] — všechny vzorce kurzu: vzorec, co znamená, past
+- [[Písemka 1 - patnáctiminutový drill]] — 15minutový drill k 1. písemce
+- [[Reading week - co umět]] — co z reading weeku padne na písemku a co až na seminář
+
 ## Poznámky
 
 <!-- Co mi dělalo problém, co mi to konečně vysvětlilo. -->
