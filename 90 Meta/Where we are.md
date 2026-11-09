@@ -11,7 +11,7 @@ tags: [meta, state]
 
 One screen, overwritten at the end of every session. A new chat reads [[Agent brief]], then this, then stops reading. That is the entire memory — everything else is in the vault, and the vault is the thing that survives. [[Start here]] holds the paste-ready first message.
 
-**Rewritten:** 2026-11-09 · `main` pushed · working tree clean — verify with `git log --oneline -1`: the top commit is this note's own rewrite, and the two `EBC-MA:` / `S3:` commits below it are this pass.
+**Rewritten:** 2026-11-09 (second pass, 14:45) · `main` pushed · the top `EBC-MA:` commit is the 15-minute drill written for the 15.00 test; above it, `Meta:` is this note.
 
 ## Settled — don't reopen
 
@@ -24,6 +24,13 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 - **MA tests happen in the seminar you're enrolled in**, i.e. **Monday 15.00, Q44, Náplava** — not on the lecture date. Both the semester note and the plan said `11. 11.` and were corrected this pass.
 
 ## Done this pass
+
+- **New note [[Písemka 1 - patnáctiminutový drill]]** — written 20 minutes before the 15.00 test, so it is a cram sheet, not a chapter: formulas for GDP/real/deflator, AS-AD shifts and gaps, `MB = C + R`, `m = (1+cr)/(cr+rr)`, money-market equilibrium, `%ΔM + %Δv ≈ %ΔP + %ΔY`, plus the five traps that decide points (import nets out, transfers aren't `G`, second-hand only the commission, `MB ≠ C + D`, supply shock moves Y and P opposite ways).
+- Grounded in the C02–C05 checklist in [[Reading week - co umět]]; linked from [[EBC-MA]] → Cvičení a úkoly.
+- **Caveat recorded honestly:** the seminar PDFs have no extractable text in this environment (no `pdftotext`), so the sheet is standard macro for those four topics, not a transcription of the actual exercise sheets. The formulas are the ones in [[MA - P04 - Peníze a inflace.pdf]]; if the seminar used different notation, the note is where it will show.
+- No test content was invented and no citation was fabricated; the sources are the PDFs already linked.
+
+## Earlier pass (2026-11-09, morning)
 
 - **New note [[Reading week - co umět]].** Answers "what should I know from reading week" — and splits it correctly: the autocorrection test feeds the **9. 11. written test**, the two articles feed the **seminar in week 11**, and the articles are *not* test material (the zápočet tests examples from the seminars, per [[MA - A - Požadavky na ukončení.pdf]]).
 - Content of that note: the two-way distinction as a table; both readings mapped to the nine questions from [[MA - A - Reading week.pdf]] with where in the text each answer sits; the `W/P = MPL` bridge from [[MA - P05 - Hospodářská politika.pdf]] flagged as **our interpretation, not the article's**; and an "umět bez papíru" checklist covering C02–C05.
@@ -47,8 +54,8 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 
 For you, nearest first (from [[Home]]):
 
-1. **Mon 9. 11., 15.00, Q44** — EBC-MA 1. zápočtová písemka (examples from C02–C05; the two articles don't come up).
-2. 16.–22. 11. — EBC-ST zápočtový test (30 b, min. 15), sign up in UIS.
+1. **Today, 15.00, Q44** — EBC-MA 1. zápočtová písemka. Cram sheet: [[Písemka 1 - patnáctiminutový drill]]. After it: note what actually came up, it feeds the 2. písemka.
+2. 16.–22. 11. — EBC-ST zápočtový test (30 b, min. 15), sign up in UIS. **This is the next prep target** — say the word and it gets the same treatment.
 3. 30. 11.–6. 12. — seminar discussion of the two reading-week texts (verify the week with the teacher).
 4. 16. 12. — EBC-MA 2. zápočtová písemka.
 

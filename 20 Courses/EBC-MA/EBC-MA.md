@@ -81,6 +81,7 @@ Vytvářej přes šablonu [[Lecture]], název `L01 - 2026-09-xx - Téma`.
 ## Cvičení a úkoly
 
 - [ ] Reading week: [[Reading week - co umět]] — co z něj padne na 1. písemku a co až na seminář v 11. týdnu
+- [ ] 1. písemka 9. 11.: [[Písemka 1 - patnáctiminutový drill]] — vzorce, pasti, pět věcí na poslední minuty
 
 ## Okruhy
 
