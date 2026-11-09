@@ -2,14 +2,14 @@
 type: note
 status: active
 created: 2026-11-01
-updated: 2026-11-01
+updated: 2026-11-09
 lang: cs
 tags: [plan, reading-week]
 ---
 
 # Reading week — 2.–8. 11. 2026
 
-Jeden úkol: **[[EBC-MA]]** (písemka 11. 11.) a **[[EBC-ST]]** (test 16.–22. 11.). Daňová soustava, Finanční účetnictví, AZD a OA mají hodnocení až v prosinci — tenhle týden na ně nesaháme.
+Jeden úkol: **[[EBC-MA]]** (písemka v pondělním semináři 9. 11.) a **[[EBC-ST]]** (test 16.–22. 11.). Co z makra přesně umět: [[Reading week - co umět]]. Daňová soustava, Finanční účetnictví, AZD a OA mají hodnocení až v prosinci — tenhle týden na ně nesaháme.
 
 ## Pravidla
 
