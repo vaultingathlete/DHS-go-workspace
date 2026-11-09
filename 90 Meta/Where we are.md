@@ -11,7 +11,7 @@ tags: [meta, state]
 
 One screen, overwritten at the end of every session. A new chat reads [[Agent brief]], then this, then stops reading. That is the entire memory — everything else is in the vault, and the vault is the thing that survives. [[Start here]] holds the paste-ready first message.
 
-**Rewritten:** 2026-11-09 (third pass, 14:50) · `main` pushed · the top `EBC-MA:` commit is the full formula sheet; above it, `Meta:` is this note.
+**Rewritten:** 2026-11-09 (fourth pass, 15:10) · `main` pushed · the top `EBC-MA:` commit is the topic overview; above it `Meta:` is this note.
 
 ## Settled — don't reopen
 
@@ -21,36 +21,34 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 - Semester is **S3 ZS 2026-27**: six courses, 30 credits, no zápočet, all six end in `zk`.
 - Vault is plain markdown. No Obsidian Sync, no subscriptions — see [[Cost plan]].
 - **Reading week (2.–8. 11.) is over.** Week 8 started Monday 9. 11.; the `Trh práce` lecture is Wed 11. 11.
-- **MA tests happen in the seminar you're enrolled in**, i.e. **Monday 15.00, Q44, Náplava** — not on the lecture date. Both the semester note and the plan said `11. 11.` and were corrected this pass.
+- **MA tests happen in the seminar you're enrolled in**, i.e. **Monday 15.00, Q44, Náplava** — not on the lecture date. Both the semester note and the plan said `11. 11.` and were corrected.
+- **PDF text is extractable in this environment.** There is no `pdftotext` and no Python, but `node` is here: `90 Meta/tools/pdftext.js` inflates the streams, expands objstms, and decodes via `/ToUnicode` or the embedded TrueType cmap. Usage: `node "90 Meta/tools/pdftext.js" <file.pdf>`. It is not a faithful transcription (reading order, dropped first letters, broken tables) but it is enough to read slides. **The earlier "no extractable text" caveats were wrong** — the two 2026-11-09 passes below wrote from general macro when the slides were one command away.
 
 ## Done this pass
 
-- **New note [[Vzorce - Makroekonomie 1]]** — the whole course in one reference table, topic by topic (measurement, AS-AD and multipliers, fiscal, money/banks/inflation, labour/Phillips/Okun, growth, open economy, Taylor). Every row is *formula → meaning → trap*, plus a "co se plete nejvíc" list and seven quick numeric checks.
-- Written **12 minutes before the 15.00 test**, so the chat reply put the highest-yield formulas first and told him not to read the note now; the note is for the 2nd test and the e-test.
-- **Caveat, same as last pass:** no `pdftotext` and no Python in this environment, so the sheet is standard macro for the syllabus topics, not a transcription of the slides. Notation may differ on the lecture — the note says so at the top.
-- Linked from [[EBC-MA]] → Materiály → Vlastní.
+- **New note [[Přehled témat - Makroekonomie 1]]** — the whole course in one map: 12 okruhů, each with *jádro → vzorce → past*, plus a quick formula index and a "what the exam looks like" block.
+  - Okruhy 1–6 are transcribed from P01–P05 and C02–C06 (actual extracted text, not memory). Okruhy 7–12 are marked ⚠️: those lectures have not happened yet (week 9 is labour), so they are standard macro mapped onto the syllabus — honest, and the note says so.
+  - Symbol trap recorded: the lecture writes `Q* = T · f(K, L, A)` with `T` = technology, `A` = natural resources; [[Vzorce - Makroekonomie 1]] uses `Y` and `A` = technology. Same content, different letters.
+- **Two lecture PDFs were misnamed and are renamed** (deck title ≠ filename):
+  - `P03 - AS-AD, rovnováha, růst a cykly` → `P03 - Růst a hospodářské cykly` (the deck is Přednáška 3 on growth and cycles).
+  - `P05 - Hospodářská politika` → `P05 - Trh práce a nezaměstnanost` (the deck is Přednáška 5 on the labour market; it contains no fiscal or monetary policy at all, one mention of `fiskální`).
+  - All 6 referrers updated: [[EBC-MA]], [[Vzorce - Makroekonomie 1]], [[Písemka 1 - patnáctiminutový drill]], [[Reading week - co umět]].
+- **`90 Meta/tools/pdftext.js` saved** so the next session doesn't rediscover the extraction dead end.
+- [[EBC-MA]] links the new note from *Materiály → Vlastní* and from *Okruhy*.
 
-## Earlier pass (2026-11-09, 14:45 — 20 minutes before the test)
+## Earlier passes (2026-11-09)
 
-- **New note [[Písemka 1 - patnáctiminutový drill]]** — written 20 minutes before the 15.00 test, so it is a cram sheet, not a chapter: formulas for GDP/real/deflator, AS-AD shifts and gaps, `MB = C + R`, `m = (1+cr)/(cr+rr)`, money-market equilibrium, `%ΔM + %Δv ≈ %ΔP + %ΔY`, plus the five traps that decide points (import nets out, transfers aren't `G`, second-hand only the commission, `MB ≠ C + D`, supply shock moves Y and P opposite ways).
-- Grounded in the C02–C05 checklist in [[Reading week - co umět]]; linked from [[EBC-MA]] → Cvičení a úkoly.
-- **Caveat recorded honestly:** the seminar PDFs have no extractable text in this environment (no `pdftotext`), so the sheet is standard macro for those four topics, not a transcription of the actual exercise sheets. The formulas are the ones in [[MA - P04 - Peníze a inflace.pdf]]; if the seminar used different notation, the note is where it will show.
-- No test content was invented and no citation was fabricated; the sources are the PDFs already linked.
-
-## Earlier pass (2026-11-09, morning)
-
-- **New note [[Reading week - co umět]].** Answers "what should I know from reading week" — and splits it correctly: the autocorrection test feeds the **9. 11. written test**, the two articles feed the **seminar in week 11**, and the articles are *not* test material (the zápočet tests examples from the seminars, per [[MA - A - Požadavky na ukončení.pdf]]).
-- Content of that note: the two-way distinction as a table; both readings mapped to the nine questions from [[MA - A - Reading week.pdf]] with where in the text each answer sits; the `W/P = MPL` bridge from [[MA - P05 - Hospodářská politika.pdf]] flagged as **our interpretation, not the article's**; and an "umět bez papíru" checklist covering C02–C05.
-- Both sources were fetched and read in full (ČNB čnBlog, Noema), so the answers are grounded in the actual text, not inferred from the question wording.
-- [[EBC-MA]] links the note under Cvičení a úkoly; [[Reading week plan]] links it too.
-- **Date fix:** `11. 11.` → Monday seminar `9. 11.` in [[Reading week plan]] and in [[S3 - ZS 2026-27]] → Průběžné hodnocení.
-- Flag left in the note: the reading-week PDF says the texts are discussed in **week 11**, but the harmonogram puts *Monetární politika* there — Reading 1 (money) fits, Reading 2 (labour) fits week 9. Unresolved on purpose; ask the teacher.
+- **14:50 — [[Vzorce - Makroekonomie 1]]**: whole course as formula → meaning → trap, with a "co se plete nejvíc" list and numeric checks. Written minutes before the 15.00 test, so the chat told him not to read it then.
+- **14:45 — [[Písemka 1 - patnáctiminutový drill]]**: cram sheet for C02–C05, five point-deciding traps.
+- **Morning — [[Reading week - co umět]]**: split what reading week feeds (autocorrection test → the 9. 11. written test; the two articles → seminar in week 11), both readings mapped to the nine questions, `W/P = MPL` bridge flagged as our interpretation. Date fix `11. 11.` → `9. 11.` in [[Reading week plan]] and [[S3 - ZS 2026-27]].
+- **2026-11-09 earlier still:** sync fix (`tools/gh/git.sh` removed from the brief, credential recovery documented and tested), [[Start here]] created, this note unpinned from a stale hash.
 
 ## Open
 
-- **Unread autocorrection result.** The UIS test is diagnostic and self-scoring; whatever it showed was not recorded here. If it exposed gaps, add them to [[Reading week - co umět]].
-- **Week-11 seminar text prep** — the nine questions are summarised, not answered. He answers them himself; that is the assignment.
-- **PDF not exported** for [[CV - Populo]]. No PDF tool in this environment; text is ready.
+- **How the 1st test actually went is not recorded.** He was in the seminar at 15.00 on 9. 11. Ask — what came up feeds the 2nd test (16. 12.).
+- **Okruhy 7–12 in the overview are ⚠️ placeholders.** After the lectures in weeks 10–14, replace them with what was actually said (the extraction tool makes that cheap).
+- **Week-11 seminar text prep** — nine questions summarised, not answered. He answers them; that is the assignment.
+- **PDF not exported** for [[CV - Populo]]. No PDF tool here; text is ready.
 - **Pick 2–3 subjects** in [[CV - Populo]] before sending.
 - LinkedIn profile still missing — [[CV]] → Co ještě chybí.
 - Phone clone: status unknown from here; steps in [[Setup]] §7.
@@ -61,10 +59,9 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 
 For you, nearest first (from [[Home]]):
 
-1. **Today, 15.00, Q44** — EBC-MA 1. zápočtová písemka. Cram sheet: [[Písemka 1 - patnáctiminutový drill]]. After it: note what actually came up, it feeds the 2. písemka. Formula reference for everything else: [[Vzorce - Makroekonomie 1]].
-2. 16.–22. 11. — EBC-ST zápočtový test (30 b, min. 15), sign up in UIS. **This is the next prep target** — say the word and it gets the same treatment.
-3. 30. 11.–6. 12. — seminar discussion of the two reading-week texts (verify the week with the teacher).
-4. 16. 12. — EBC-MA 2. zápočtová písemka.
+1. **16.–22. 11. — EBC-ST zápočtový test** (30 b, min. 15), sign up in UIS. This is the next prep target — same treatment as MA: read the PDFs, build the sheet, no guessing.
+2. 30. 11.–6. 12. — seminar discussion of the two reading-week texts (verify the week with the teacher).
+3. 16. 12. — EBC-MA 2. zápočtová písemka; it should cover okruhy 6–12, so [[Přehled témat - Makroekonomie 1]] is the starting point.
 
 For the next session:
 
