@@ -2,7 +2,7 @@
 type: moc
 status: active
 created: 2026-10-31
-updated: 2026-11-02
+updated: 2026-11-10
 lang: cs
 tags: [home]
 ---
@@ -19,10 +19,12 @@ tags: [home]
 |---|---|---|
 | 2.–8. 11. | Reading week, autokorekční test v UIS | [[EBC-MA]] |
 | 9.–15. 11. | 1. zápočtová písemka | [[EBC-MA]] |
+| 9. 11. | Průběžný test (40 b, min. 20) — neúčast, čeká opravný | [[EBC-AZD]] |
 | 16.–22. 11. | Zápočtový test (30 b, min. 15) | [[EBC-ST]] |
 | 7.–13. 12. | Zápočtový e-test, dobrovolný termín | [[EBC-FU]] |
 | 14.–20. 12. | Zápočtová písemka + e-test + závěrečný test OA | [[EBC-DS]] |
 | 14.–20. 12. | 2. zápočtová písemka | [[EBC-MA]] |
+| 14.–20. 12. | Projekt — odevzdání (20 b, min. 10) | [[EBC-AZD]] |
 | 18. a 21. 12. | Předtermíny zkoušky | [[EBC-FU]] |
 
 Celý semestr včetně týdenního rozvrhu: [[S3 - ZS 2026-27]].
