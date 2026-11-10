@@ -11,7 +11,7 @@ tags: [meta, state]
 
 One screen, overwritten at the end of every session. A new chat reads [[Agent brief]], then this, then stops reading. That is the entire memory — everything else is in the vault, and the vault is the thing that survives. [[Start here]] holds the paste-ready first message.
 
-**Rewritten:** 2026-11-09 (fourth pass, 15:10) · `main` pushed · the top `EBC-MA:` commit is the topic overview; above it `Meta:` is this note.
+**Rewritten:** 2026-11-10 (fifth pass, 11:45) · `main` pushed · the top `Meta:` commit is this note; below it `S3:` is the week-counter fix.
 
 ## Settled — don't reopen
 
@@ -24,7 +24,17 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 - **MA tests happen in the seminar you're enrolled in**, i.e. **Monday 15.00, Q44, Náplava** — not on the lecture date. Both the semester note and the plan said `11. 11.` and were corrected.
 - **PDF text is extractable in this environment.** There is no `pdftotext` and no Python, but `node` is here: `90 Meta/tools/pdftext.js` inflates the streams, expands objstms, and decodes via `/ToUnicode` or the embedded TrueType cmap. Usage: `node "90 Meta/tools/pdftext.js" <file.pdf>`. It is not a faithful transcription (reading order, dropped first letters, broken tables) but it is enough to read slides. **The earlier "no extractable text" caveats were wrong** — the two 2026-11-09 passes below wrote from general macro when the slides were one command away.
 
-## Done this pass
+## Done this pass (2026-11-10, 5th)
+
+Question only, no new notes: *„čekají mne tento týden testy?"*
+
+- **Answer: this week (week 8, 9.–15. 11.) has no test left.** The only one was the EBC-MA 1. zápočtová písemka — Monday 9. 11., 15.00, Q44 — and that date passed yesterday. The rest of the week is teaching: ST lecture Tue 10.00, ST seminar Tue 15.00 (bodové a intervalové odhady, Gretl kvantily), MA lecture Wed 10.00 (trh práce), plus the DS/FU/OA blocks.
+- **The real test is next week:** EBC-ST zápočtový test, week 9 (16.–22. 11.), 30 b, min. 15 b, written in the studovna on a term registered in UIS. 17. 11. is a state holiday, so that week is short. Taken from the ST harmonogram PDF, not memory: `9. týden (16.11.–22.11.) … zápočtový test ve studovně – na termín zapsat přes uis`.
+- **The one thing that can quietly go wrong this week is the UIS registration.** The official *Informace k zápočtovému testu* says every sitting, regular or retake, requires signing up in advance.
+- **Fixed a stale line** in [[S3 - ZS 2026-27]]: the intro still read `Dnes jsme v 6. týdnu` (written in week 6, never updated). Now week 8 with the date, so a fresh session is not told the wrong week. The MA 1st-test row is marked `termín proběhl 9. 11.` — the date passed, not "passed".
+- Nothing else touched. No new note: ST prep already has a dated day-by-day plan in [[Z01 - Zápočtový test]] for exactly this week, so a second copy would only drift.
+
+## Earlier pass (2026-11-09, 4th)
 
 - **New note [[Přehled témat - Makroekonomie 1]]** — the whole course in one map: 12 okruhů, each with *jádro → vzorce → past*, plus a quick formula index and a "what the exam looks like" block.
   - Okruhy 1–6 are transcribed from P01–P05 and C02–C06 (actual extracted text, not memory). Okruhy 7–12 are marked ⚠️: those lectures have not happened yet (week 9 is labour), so they are standard macro mapped onto the syllabus — honest, and the note says so.
@@ -36,7 +46,7 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 - **`90 Meta/tools/pdftext.js` saved** so the next session doesn't rediscover the extraction dead end.
 - [[EBC-MA]] links the new note from *Materiály → Vlastní* and from *Okruhy*.
 
-## Earlier passes (2026-11-09)
+## Earlier passes (2026-11-09, 1st–3rd)
 
 - **14:50 — [[Vzorce - Makroekonomie 1]]**: whole course as formula → meaning → trap, with a "co se plete nejvíc" list and numeric checks. Written minutes before the 15.00 test, so the chat told him not to read it then.
 - **14:45 — [[Písemka 1 - patnáctiminutový drill]]**: cram sheet for C02–C05, five point-deciding traps.
@@ -53,6 +63,7 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 - LinkedIn profile still missing — [[CV]] → Co ještě chybí.
 - Phone clone: status unknown from here; steps in [[Setup]] §7.
 - **13 credits above the plan:** `Ověř v UIS`.
+- **EBC-AZD průběžný test (40 b, min. 20) has no date anywhere** in the vault or its attachments — only "neznámý". It appears in no week table, so it may be announced in class only. Check UIS; it is the one graded item that could land unannounced in this half of the semester.
 - Nothing half-finished in the files. No uncommitted work, no note mid-rewrite.
 
 ## Next
