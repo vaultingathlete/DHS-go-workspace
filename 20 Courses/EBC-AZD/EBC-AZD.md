@@ -10,7 +10,7 @@ completion: zk
 garant: Pavel Turčínek
 lang: cs
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-11-10
 tags: [course]
 ---
 
@@ -47,9 +47,10 @@ Bloky 3 a 6 jsou nejtěžší a nejvíc váží. Blok 5 je krátký, ale je to t
 | Závěrečný test | 40 b | 20 b |
 | Projekt | 20 b | 10 b |
 
-**Minimum platí u každé části zvlášť.** Mít 55 bodů celkem a 15 z projektu znamená F — součet tě nezachrání.
+**Minimum platí u každé části zvlášť.** Mít 55 bodů celkem a 15 z projektu znamená F — součet tě nezachrání. Celkem je potřeba alespoň 60 b (ze slidu P01; sylabus to má přes stupnici, E = 60–67).
 
-- Termíny: 1 řádný + 2 opravné u závěrečného testu, 1 opravný u průběžného.
+- Termíny: 1 řádný + 2 opravné u závěrečného testu, **1 opravný u průběžného** (sylabus).
+- **Rozpor:** slide P01 píše „na každý test 1 řádný a 2 opravné termíny" — tedy i u průběžného dva. Ověřit u Třináctého (cvičící) nebo Turčínka (garant).
 - Součástí zkoušky může být ústní přezkoušení.
 - Bonusové body za aktivitu.
 - Podvodné jednání = F + disciplinární podnět.
@@ -63,6 +64,18 @@ Bloky 3 a 6 jsou nejtěžší a nejvíc váží. Blok 5 je krátký, ale je to t
 | 60–67 | E |
 | < 60, nebo nesplněné minimum | F |
 
+## Termíny
+
+Ze slidu [[AZD - P01 - Data a informace.pdf]] (vygenerován 28. 9. 2026) — sylabus sám žádná data neuvádí:
+
+| Část | Kdy | Poznámka |
+|---|---|---|
+| Průběžný test — 40 b, Data a databáze | **Po 9. 11. 2026, 11.00, Q08** | 6. týden výuky; opravný termín v UIS |
+| Projekt — 20 b, Python + AI | **13. týden — 14.–20. 12. 2026** | odevzdání |
+| Závěrečný test — 40 b, Algoritmizace | zkouškové období (leden 2027) | 1 řádný + 2 opravné |
+
+**Proč 9. 11., a ne oficiální 6. týden semestru (26. 10.):** výuka AZD začala až 28. 9. 2026 — P01 je vygenerovaný 28. 9. ve 13.41, tedy před první přednáškou; P04 vznikl 18. 10. před přednáškou 19. 10. Slide píše „Test 1 (týden 6, cvičení)" a míní 6. týden výuky: 28. 9., 5. 10., 12. 10., 19. 10., 26. 10., **9. 11.** (reading week se přeskočil). Oficiální 6. týden semestru je přitom 26. 10. — odtud dřívější „termín neznámý". **Přesný termín i opravný termín potvrdí UIS; do té doby to ber jako pravděpodobné, ne jisté.**
+
 ## Přednášky
 
 Šablona [[Lecture]].
@@ -71,12 +84,12 @@ Bloky 3 a 6 jsou nejtěžší a nejvíc váží. Blok 5 je krátký, ale je to t
 
 ## Projekt
 
-- [ ] Zadání: 
-- [ ] Odevzdání: 
+- [ ] Zadání: 20 b, Python + AI (min. 10 b)
+- [ ] Odevzdání: 13. týden — 14.–20. 12. 2026
 
 ## Okruhy
 
-Šest bloků podle sylabu. Termíny průběžného testu a projektu nejsou v dostupných podkladech — doplň z UIS.
+Šest bloků podle sylabu. Průběžný test = Data a databáze, závěrečný = Algoritmizace (slidy P01); termíny viz výše.
 
 - [ ] 1. Data a informace
 - [ ] 2. Nástroje umělé inteligence
