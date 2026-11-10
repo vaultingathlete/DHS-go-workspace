@@ -2,7 +2,7 @@
 type: note
 status: active
 created: 2026-11-02
-updated: 2026-11-09
+updated: 2026-11-10
 lang: en
 tags: [meta, state]
 ---
@@ -11,7 +11,7 @@ tags: [meta, state]
 
 One screen, overwritten at the end of every session. A new chat reads [[Agent brief]], then this, then stops reading. That is the entire memory — everything else is in the vault, and the vault is the thing that survives. [[Start here]] holds the paste-ready first message.
 
-**Rewritten:** 2026-11-10 (fifth pass, 11:45) · `main` pushed · the top `Meta:` commit is this note; below it `S3:` is the week-counter fix.
+**Rewritten:** 2026-11-10 (sixth pass, 12:05) · `main` pushed · top `Meta:` commit is this note; below it the `EBC-AZD`/`S3` fixes for the missed midterm.
 
 ## Settled — don't reopen
 
@@ -24,7 +24,17 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 - **MA tests happen in the seminar you're enrolled in**, i.e. **Monday 15.00, Q44, Náplava** — not on the lecture date. Both the semester note and the plan said `11. 11.` and were corrected.
 - **PDF text is extractable in this environment.** There is no `pdftotext` and no Python, but `node` is here: `90 Meta/tools/pdftext.js` inflates the streams, expands objstms, and decodes via `/ToUnicode` or the embedded TrueType cmap. Usage: `node "90 Meta/tools/pdftext.js" <file.pdf>`. It is not a faithful transcription (reading order, dropped first letters, broken tables) but it is enough to read slides. **The earlier "no extractable text" caveats were wrong** — the two 2026-11-09 passes below wrote from general macro when the slides were one command away.
 
-## Done this pass (2026-11-10, 5th)
+## Done this pass (2026-11-10, 6th)
+
+Question: *„pravděpodobně jsem měl včera psát test z AZD, ale zapomněl jsem — jaké to má následky?"*
+
+- **The vault was wrong: the AZD dates were in the vault all along.** The course note said "termíny neznámé", but `AZD - P01` (first lecture deck, generated 28. 9. 2026) states Test 1 = week 6, cvičení, 40 b, topic *Data a databáze*; project due week 13; Test 2 in the exam period, 40 b; minima 20/20/10 and ≥60 total.
+- **The test was Monday 9. 11., 11.00, Q08 — yesterday.** The teacher's "week 6" is the 6th week of *teaching*: AZD started 28. 9. (P01 generated 13:41 that day, before the 17.00 lecture; P04 generated 18.–19. 10. for the 19. 10. lecture), so the 6th class after reading week is 9. 11. Official semester week 6 was 26. 10. — that is why the date looked "unknown". **UIS still has to confirm the exact and the corrective term.**
+- **Consequence, now written into [[EBC-AZD]] and [[S3 - ZS 2026-27]]:** 0/40 is not an automatic F — there is 1 corrective term (syllabus) — but the 20/40 minimum is a hard gate: without it the course is F whatever the project and final test say. Project + final max 60, all worthless if the midterm minimum fails.
+- **Contradiction recorded:** syllabus = 1 corrective term for the midterm; slide P01 = "1 regular + 2 corrective for every test". Ask Třináctý/Turčínek.
+- Updated [[EBC-AZD]] (new *Termíny* section, project date, minimum sum), [[S3 - ZS 2026-27]] (deadlines, assessment table, exam line, AZD week note), [[Home]] (deadline rows).
+
+## Earlier pass (2026-11-10, 5th)
 
 Question only, no new notes: *„čekají mne tento týden testy?"*
 
@@ -63,14 +73,15 @@ Question only, no new notes: *„čekají mne tento týden testy?"*
 - LinkedIn profile still missing — [[CV]] → Co ještě chybí.
 - Phone clone: status unknown from here; steps in [[Setup]] §7.
 - **13 credits above the plan:** `Ověř v UIS`.
-- **EBC-AZD průběžný test (40 b, min. 20) has no date anywhere** in the vault or its attachments — only "neznámý". It appears in no week table, so it may be announced in class only. Check UIS; it is the one graded item that could land unannounced in this half of the semester.
+- **AZD průběžný test: missed on 9. 11.** He was not at the 11.00 seminar. Waiting on: UIS term (regular/corrective), whether Třináctý allows using the corrective sitting, and whether the "2 corrective" slide or the "1 corrective" syllabus applies. The project (20 b, due 14.–20. 12.) is the part fully in his control.
 - Nothing half-finished in the files. No uncommitted work, no note mid-rewrite.
 
 ## Next
 
 For you, nearest first (from [[Home]]):
 
-1. **16.–22. 11. — EBC-ST zápočtový test** (30 b, min. 15), sign up in UIS. This is the next prep target — same treatment as MA: read the PDFs, build the sheet, no guessing.
+1. **AZD — corrective midterm term** (date in UIS; ask Třináctý today). 40 b, min. 20; without it the course is F.
+2. **16.–22. 11. — EBC-ST zápočtový test** (30 b, min. 15), sign up in UIS. This is the next prep target — same treatment as MA: read the PDFs, build the sheet, no guessing.
 2. 30. 11.–6. 12. — seminar discussion of the two reading-week texts (verify the week with the teacher).
 3. 16. 12. — EBC-MA 2. zápočtová písemka; it should cover okruhy 6–12, so [[Přehled témat - Makroekonomie 1]] is the starting point.
 
