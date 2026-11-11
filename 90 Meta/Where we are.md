@@ -2,7 +2,7 @@
 type: note
 status: active
 created: 2026-11-02
-updated: 2026-11-10
+updated: 2026-11-11
 lang: en
 tags: [meta, state]
 ---
@@ -11,7 +11,7 @@ tags: [meta, state]
 
 One screen, overwritten at the end of every session. A new chat reads [[Agent brief]], then this, then stops reading. That is the entire memory — everything else is in the vault, and the vault is the thing that survives. [[Start here]] holds the paste-ready first message.
 
-**Rewritten:** 2026-11-10 (sixth pass, 12:05) · `main` pushed · top `Meta:` commit is this note; below it the `EBC-AZD`/`S3` fixes for the missed midterm.
+**Rewritten:** 2026-11-11 (seventh pass, 11:40) · `main` pushed · top `Meta:` commit is this note; below it the `Zdroje` note and its two course links.
 
 ## Settled — don't reopen
 
@@ -24,7 +24,21 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 - **MA tests happen in the seminar you're enrolled in**, i.e. **Monday 15.00, Q44, Náplava** — not on the lecture date. Both the semester note and the plan said `11. 11.` and were corrected.
 - **PDF text is extractable in this environment.** There is no `pdftotext` and no Python, but `node` is here: `90 Meta/tools/pdftext.js` inflates the streams, expands objstms, and decodes via `/ToUnicode` or the embedded TrueType cmap. Usage: `node "90 Meta/tools/pdftext.js" <file.pdf>`. It is not a faithful transcription (reading order, dropped first letters, broken tables) but it is enough to read slides. **The earlier "no extractable text" caveats were wrong** — the two 2026-11-09 passes below wrote from general macro when the slides were one command away.
 
-## Done this pass (2026-11-10, 6th)
+## Done this pass (2026-11-11, 7th)
+
+Question: *„find me videos or podcasts to listen to that contain information I'll need for my exams"*
+
+- **New note [[Zdroje - videa a podcasty]]** — Czech audio/video mapped onto the two real exams: EBC-ST (16.–22. 11., 30 b) and EBC-MA 2nd test (16. 12.). Linked from both course notes.
+- **The find that matters:** **FIS VŠE, předmět 4ST201 Statistika** (Ing. Tomáš Karel) — a complete Czech university statistics course, 23 videos in 4 parts, free. The lecturer and the 4-part structure are stated in the video descriptions, not guessed. It maps almost 1:1 onto the ST point breakdown: 1.4–1.5 descriptive, 2.5 conditional probability, 2.6 discrete, 2.7 continuous, 3.1–3.2 estimation.
+- **ekofun** (@ekofun) supplies the short 2–7 min macro videos (multiplikátor, IS-LM, trh peněz, J křivka) — useful before a lecture, not instead of it.
+- **Two traps found and recorded:**
+  - **`ekofun.cz` is no longer an education site** — the domain now serves a Mostbet casino landing page. The YouTube channel is intact; the domain must not be opened. This is the kind of thing a fresh session would link blindly.
+  - **`cnb.cz.net` is a fake domain** that surfaced in search results. Official audio is `cnb.cz` → ČNBvlog + the Spotify show linked from it.
+- **Honest gaps stated in the note:** no Czech video exists for *přípustná chyba* (3 b) — it is one rearrangement of the interval formula; and the Gretl videos that exist are econometrics/regression, not `Nástroje → Statistické tabulky`, so that path still has to come from the seminar.
+- **Caveat written into the note:** every link, author and length was verified 2026-11-11 via YouTube oEmbed (nothing dead), but **the videos were not watched** — the mapping is by title and description. Say so; do not oversell.
+- Recorded in the note: VŠE writes the quantile `z`, Mendel writes `u` — same thing, different letter (the same symbol trap as `Y`/`Q`, `A`/`T`).
+
+## Earlier pass (2026-11-10, 6th)
 
 Question: *„pravděpodobně jsem měl včera psát test z AZD, ale zapomněl jsem — jaké to má následky?"*
 
@@ -74,6 +88,7 @@ Question only, no new notes: *„čekají mne tento týden testy?"*
 - Phone clone: status unknown from here; steps in [[Setup]] §7.
 - **13 credits above the plan:** `Ověř v UIS`.
 - **AZD průběžný test: missed on 9. 11.** He was not at the 11.00 seminar. Waiting on: UIS term (regular/corrective), whether Třináctý allows using the corrective sitting, and whether the "2 corrective" slide or the "1 corrective" syllabus applies. The project (20 b, due 14.–20. 12.) is the part fully in his control.
+- **[[Zdroje - videa a podcasty]] is unwatched.** Links, authors and lengths are verified; the content mapping is by title/description. After the ST test, keep the two or three videos that actually helped and delete the rest — a link list nobody prunes becomes clutter.
 - Nothing half-finished in the files. No uncommitted work, no note mid-rewrite.
 
 ## Next
@@ -82,8 +97,8 @@ For you, nearest first (from [[Home]]):
 
 1. **AZD — corrective midterm term** (date in UIS; ask Třináctý today). 40 b, min. 20; without it the course is F.
 2. **16.–22. 11. — EBC-ST zápočtový test** (30 b, min. 15), sign up in UIS. This is the next prep target — same treatment as MA: read the PDFs, build the sheet, no guessing.
-2. 30. 11.–6. 12. — seminar discussion of the two reading-week texts (verify the week with the teacher).
-3. 16. 12. — EBC-MA 2. zápočtová písemka; it should cover okruhy 6–12, so [[Přehled témat - Makroekonomie 1]] is the starting point.
+3. 30. 11.–6. 12. — seminar discussion of the two reading-week texts (verify the week with the teacher).
+4. 16. 12. — EBC-MA 2. zápočtová písemka; it should cover okruhy 6–12, so [[Přehled témat - Makroekonomie 1]] is the starting point.
 
 For the next session:
 
