@@ -141,6 +141,9 @@ Vše v `70 Attachments/EBC-MA/`.
 - [[Písemka 1 - patnáctiminutový drill]] — 15minutový drill k 1. písemce
 - [[Reading week - co umět]] — co z reading weeku padne na písemku a co až na seminář
 
+**Videa a podcasty**
+- [[Zdroje - videa a podcasty]] — makro po tématech (ekofun, Khanova škola) a ČNB na intuici k monetární politice
+
 ## Poznámky
 
 <!-- Co mi dělalo problém, co mi to konečně vysvětlilo. -->

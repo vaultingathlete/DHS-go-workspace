@@ -143,6 +143,9 @@ Vše v `70 Attachments/EBC-ST/`. Přednášky 8–12 zatím nejsou k dispozici �
 - [[ST - Cvičebnice - Statistika pro ekonomické profesní programy.pdf]]
 - [[ST - Vzorce.pdf]] — povolený vzorcový list
 
+**Videa**
+- [[Zdroje - videa a podcasty]] — celý kurz 4ST201 z FIS VŠE po blocích testu, s délkami
+
 **Podklady**
 - [[ST - A - Harmonogram semestru.pdf]] — co se kdy učí, týden po týdnu
 - [[ST - A - Podmínky předmětu.pdf]]
