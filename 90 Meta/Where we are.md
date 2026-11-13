@@ -2,7 +2,7 @@
 type: note
 status: active
 created: 2026-11-02
-updated: 2026-11-11
+updated: 2026-11-13
 lang: en
 tags: [meta, state]
 ---
@@ -11,12 +11,12 @@ tags: [meta, state]
 
 One screen, overwritten at the end of every session. A new chat reads [[Agent brief]], then this, then stops reading. That is the entire memory — everything else is in the vault, and the vault is the thing that survives. [[Start here]] holds the paste-ready first message.
 
-**Rewritten:** 2026-11-11 (seventh pass, 11:40) · `main` pushed · top `Meta:` commit is this note; below it the `Zdroje` note and its two course links.
+**Rewritten:** 2026-11-13 (eighth pass) · `main` pushed · top `Meta:` commit is this note; below it the hub fix in [[Setup]], [[Start here]] and [[Agent brief]].
 
 ## Settled — don't reopen
 
 - Sync is **git over the private repo** `vaultingathlete/school-vault`. Syncthing is retired on every device; no second transport.
-- **Plain `git`, no wrapper.** `tools/gh/git.sh` does not exist and never did; the token lives in `~/.config/gh/hosts.yml` and git reads it via `~/.git-credentials`. Recovery snippet is in [[Setup]] §6.
+- **Plain `git`, no wrapper.** `tools/gh/git.sh` does not exist and never did; on the hub the token sits in `.config-gh/hosts.yml` beside the clone and git reads it through a repo-local helper ([[Setup]] §8); a machine with a system `gh` still uses `~/.config/gh/hosts.yml` + `~/.git-credentials`. Recovery snippet is in [[Setup]] §6.
 - `70 Attachments` is versioned on purpose. 38 MB of PDFs is a backup; excluding them is not.
 - Semester is **S3 ZS 2026-27**: six courses, 30 credits, no zápočet, all six end in `zk`.
 - Vault is plain markdown. No Obsidian Sync, no subscriptions — see [[Cost plan]].
@@ -24,7 +24,16 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 - **MA tests happen in the seminar you're enrolled in**, i.e. **Monday 15.00, Q44, Náplava** — not on the lecture date. Both the semester note and the plan said `11. 11.` and were corrected.
 - **PDF text is extractable in this environment.** There is no `pdftotext` and no Python, but `node` is here: `90 Meta/tools/pdftext.js` inflates the streams, expands objstms, and decodes via `/ToUnicode` or the embedded TrueType cmap. Usage: `node "90 Meta/tools/pdftext.js" <file.pdf>`. It is not a faithful transcription (reading order, dropped first letters, broken tables) but it is enough to read slides. **The earlier "no extractable text" caveats were wrong** — the two 2026-11-09 passes below wrote from general macro when the slides were one command away.
 
-## Done this pass (2026-11-11, 7th)
+## Done this pass (2026-11-13, 8th)
+
+Question: *„fix the mismatch with this machine being the main hub in mind"* — meta only, no study content touched.
+
+- **This Linux box is now the hub**, documented in [[Setup]] §8: clone at `/home/me/Documents/deepseek-harness/default-workspace/school-vault`, `gh` installed into `.tools/` because there is no root (`sudo` blocked by `no_new_privs`; no `apt`, no `snap`), token in `.config-gh/hosts.yml` beside the clone, and a repo-local `credential.helper` (`.tools/gh-credential.sh`) so plain `git pull` / `git push` work without `~/.config/gh`.
+- **Stale machine references fixed** in [[Start here]] (`/workspace/try` → the hub path, both boilerplate blocks) and in the token paragraph of [[Agent brief]] §Sync. The old `~/.config/gh` + `~/.git-credentials` route is kept as the "other machine" case; the phone's Obsidian Git token is untouched.
+- **Verified before writing:** `git pull --rebase` (already up to date), clean tree, `git push --dry-run` accepted, token scopes `repo` + `read:org`.
+- **Not touched:** course notes, PDFs, deadlines. [[EBC-ST]] test (16.–22. 11.) is still the next prep target; the AZD corrective term still waits on UIS.
+
+## Earlier pass (2026-11-11, 7th)
 
 Question: *„find me videos or podcasts to listen to that contain information I'll need for my exams"*
 
