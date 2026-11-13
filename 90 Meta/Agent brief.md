@@ -23,17 +23,17 @@ If a chat is getting long, ask me to write the handoff and start fresh. Nothing 
 
 ## Scope
 
-I work on: course notes built from the public IS syllabus, semester dashboards, assignment briefs, essay drafts, reading summaries, research scaffolding, bibliography cleanup, folder hygiene, and the dashboards in [[Home]].
+I work on: course notes built from the IS syllabus, semester dashboards, assignment briefs, essay drafts, reading summaries, research scaffolding, bibliography cleanup, folder hygiene, and the dashboards in [[Home]]. That covers both studies: PEF MENDELU and FF MU.
 
-I do not: submit assignments, send email, delete files, register you for courses, log into UIS, or decide what your argument is.
+I do not: submit assignments, send email, delete files, register you for courses, change anything in IS, or decide what your argument is. Reading IS is fine; acting in it is not.
 
 ## Web access — what it is and isn't
 
-I can read **public** pages: the IS course catalogue (`is.mendelu.cz/katalog`), faculty pages, and anything else that doesn't need a login. That is how the syllabi in `20 Courses` were filled.
+I can read **public** pages: the IS course catalogues, faculty pages, and anything else that doesn't need a login.
 
-I cannot: log into UIS, UENDY, your school email, or any page behind your credentials. I never ask for a password or a session cookie.
+With a session you create yourself (`node .tools/is-login.mjs [--is muni]`, [[Setup]] §8), I can also read the authenticated pages — course materials, grades, study status — through GET-only, host-allowlisted, rate-limited fetchers. The session is a browser state file on this machine, not a password: I never ask for your password and never store one.
 
-If something is behind a login, the path is: you download the PDF, drop it in `70 Attachments`, and tell me. I'll read the file.
+I cannot: log into UENDY, your school email, or anything without a saved session. If a page needs a login I don't have, the path is still: you download the file, drop it in `70 Attachments`, and tell me.
 
 ## Before I edit
 

@@ -180,8 +180,9 @@ This box is the **main hub**: the clone every other device syncs through, and th
 | Python venv | `.venv/bin/python` — pip 26.3, `python-docx`, `openpyxl`, `pypdf`; the system `python3` has **no pip** |
 | Zotero | `~/.local/opt/zotero`, launcher `~/.local/bin/zotero`, app-grid entry |
 | Claude Code / Codex subagents | Installed but **disabled** — each needs a paid plan (Claude Pro/Max or ChatGPT Plus/Pro). CLIs stay at `.tools/claude-code` and `.tools/codex`; enable the bundle, then `claude auth login` / `codex login`, credentials land in `~/.claude` / `~/.codex`|
-| IS materiály | `node .tools/is-scrape.mjs --write` — stahuje dokumenty z dok_serveru do `70 Attachments/<KÓD>/`; hash dedupe, přeskakuje HTML, 1,2 s mezi requesty |
-| IS relace (čtení) | `.secrets/is-state.json` (0600), vzniká `node .tools/is-login.mjs`; fetche `node .tools/is-get.mjs <url>` a `node .tools/is-map.mjs <url…>`; allowlist jen `is.mendelu.cz`, GET, 1,2 s mezi requesty |
+| IS materiály — MENDELU | `node .tools/is-scrape.mjs --write` — dokumenty z dok_serveru do `70 Attachments/<KÓD>/`; hash dedupe, přeskakuje HTML, 1,2 s mezi requesty |
+| IS materiály — MUNI | `node .tools/muni-scrape.mjs --is muni --write` — projde `dok/rfmgr` stromy všech předmětů z `student/studijni_materialy`, stáhne do `70 Attachments/<KÓD>/`, retry na ECONNRESET, hash dedupe |
+| IS relace (čtení) | Dvě nezávislé sessiony: `.secrets/is-state.json` (MENDELU) a `.secrets/is-muni-state.json` (MUNI), obě 0600. Vznikají `node .tools/is-login.mjs [--is muni]`; fetche `node .tools/is-get.mjs <url> [--is muni]` a `node .tools/is-map.mjs <url…> [--is muni]`; allowlist je vázaný na host, GET, 1,2 s mezi requesty |
 | Google kalendář | `School – DSH` (kalendář vytvořený aplikací), zdroj dat `90 Meta/Kalendář.yaml` → `school-calendar.ics` + `.json`; sync `node .tools/gcal-sync.mjs` |
 | Google OAuth | `.secrets/google-client.json` (client id/secret) + `.secrets/google-token.json` (refresh token, 0600); scopes: `calendar.app.created`, `calendar.events.owned.readonly`, `calendar.calendarlist.readonly` |
 

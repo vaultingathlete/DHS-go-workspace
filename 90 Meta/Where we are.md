@@ -11,18 +11,31 @@ tags: [meta, state]
 
 One screen, overwritten at the end of every session. A new chat reads [[Agent brief]], then this, then stops reading. That is the entire memory — everything else is in the vault, and the vault is the thing that survives. [[Start here]] holds the paste-ready first message.
 
-**Rewritten:** 2026-11-13 (ninth pass) · `main` pushed · top `Meta:` commit is this note; below it the tooling pass in [[Setup]] §8.
+**Rewritten:** 2026-11-13 (eleventh pass) · `main` pushed · top `MUNI:` commit is this pass; below it the tooling and calendar passes.
 
 ## Settled — don't reopen
 
 - Sync is **git over the private repo** `vaultingathlete/school-vault`. Syncthing is retired on every device; no second transport.
 - **Plain `git`, no wrapper.** `tools/gh/git.sh` does not exist and never did; on the hub the token sits in `.config-gh/hosts.yml` beside the clone and git reads it through a repo-local helper ([[Setup]] §8); a machine with a system `gh` still uses `~/.config/gh/hosts.yml` + `~/.git-credentials`. Recovery snippet is in [[Setup]] §6.
-- `70 Attachments` is versioned on purpose. ~98 MB after the IS scrape (2026-11-13); excluding them is not.
+- `70 Attachments` is versioned on purpose. ~265 MB after the MUNI scrape (2026-11-13): 174 MUNI files in five course folders, plus the MENDELU material. One 123 MB lecture MP3 stays outside git in `.tools/cache/muni/media/` because GitHub rejects files over 100 MB.
+- **Two IS systems, two sessions.** MENDELU (`is.mendelu.cz`, `.secrets/is-state.json`) and MUNI (`is.muni.cz`, `.secrets/is-muni-state.json`) are separate logins; the default for every `is-*` script is still MENDELU, `--is muni` switches.
 - Semester is **S3 ZS 2026-27**: six courses, 30 credits, no zápočet, all six end in `zk`.
 - Vault is plain markdown. No Obsidian Sync, no subscriptions — see [[Cost plan]].
 - **Reading week (2.–8. 11.) is over.** Week 8 started Monday 9. 11.; the `Trh práce` lecture is Wed 11. 11.
 - **MA tests happen in the seminar you're enrolled in**, i.e. **Monday 15.00, Q44, Náplava** — not on the lecture date. Both the semester note and the plan said `11. 11.` and were corrected.
 - **PDF text is extractable faithfully on the hub.** `pdftotext -layout <file.pdf> -` (poppler 26.01, installed system-wide) reads a deck in milliseconds and keeps tables; `pdfinfo` and `pdftoppm` are there too, and `soffice --headless -env:UserInstallation=file://<writable dir> --convert-to pdf` turns docx/pptx into PDF. `90 Meta/tools/pdftext.js` stays only as a fallback for a machine without poppler — its output drops letters and breaks tables. Two gotchas: Czech diacritics come out **NFD** (`ř` = `r` + combining caron), so normalize before `grep` with `python3 -c 'import sys,unicodedata;print(unicodedata.normalize("NFC",sys.stdin.read()))'`; and the system `python3` has no pip — the venv in [[Setup]] §8 does. **The earlier "no pdftotext / no Python" claims were true of the old mobile sandbox, not of this machine** — the two 2026-11-09 passes below wrote from general macro when the slides were one command away.
+
+## Done this pass (2026-11-13, 11th)
+
+Question: *„i want to scrape is.muni.cz for my other studies as well"*
+
+- **The other study found:** FF MU `B-INME_` / `FBINMEkJ`, kombinované studium, 1. semestr, podzim 2026, UČO 601059. Five courses, **26 credits**, zero earned, no fees. This is the second current study beside PEF MENDELU.
+- **Tooling is now two-host:** `.tools/is-systems.mjs` holds both profiles; `is-login.mjs`, `is-get.mjs` and `is-map.mjs` accept `--is muni`; the MUNI session is `.secrets/is-muni-state.json` (0600). The MENDELU path and default are unchanged.
+- **New `muni-scrape.mjs`:** reads `student/studijni_materialy`, follows the `dok/rfmgr` tree for every course (including `um`, `op`, `ode`, `odp`), downloads to `70 Attachments/<KÓD>/`, hash-dedupes, retries ECONNRESET. Run: `node .tools/muni-scrape.mjs --is muni --write`.
+- **Result:** 239 download links → **174 files, 171 MB** in five folders; 80 duplicate links skipped. The 123 MB `prednaska07.mp3` was moved to `.tools/cache/muni/media/TIM_BK_001/` and audio/video is now in `.gitignore` — it would have broken the push.
+- **New notes:** [[MU S1 - ZS 2026-27]], five course notes and five material indexes under `20 Courses/`; [[Courses]] and [[Home]] link the second study.
+- **Terms:** as of 13. 11. 2026 **no exam terms are posted** — *Konec semestru* is empty. TIM_BK_003 has two assignments (rešerše 2–3 NS, téma proseminární práce) but only „stanovený termín“, no date. The dates were not invented; they are an open item.
+- **Not touched:** MENDELU courses, PDFs and deadlines. The EBC-ST test (16.–22. 11.) is still the next prep target.
 
 ## Done this pass (2026-11-13, 10th)
 
@@ -108,6 +121,10 @@ Question only, no new notes: *„čekají mne tento týden testy?"*
 
 ## Open
 
+- **MUNI exam terms are not posted yet (13. 11.).** *Konec semestru* is empty; the IS help says terms appear at least two weeks before the exam period. Re-check in December and fill [[MU S1 - ZS 2026-27]].
+- **TIM_BK_003 has two undated assignments** — rešerše (2–3 NS, min. 3 sources) and the proseminární-work topic with literature. Ask Pardovičová for the dates; they are not in IS.
+- **MUNI grades are 0/26** — no assessment recorded yet. Refresh `moje_znamky` after the first test.
+- **174 MUNI files are unreviewed.** Some are scans/images (SUSK_04 86 MB) and `.video5` stubs; do not rename them blindly. The 123 MB audio is outside git, on the hub only.
 - **How the 1st test actually went is not recorded.** He was in the seminar at 15.00 on 9. 11. Ask — what came up feeds the 2nd test (16. 12.).
 - **Okruhy 7–12 in the overview are ⚠️ placeholders.** After the lectures in weeks 10–14, replace them with what was actually said (the extraction tool makes that cheap).
 - **Week-11 seminar text prep** — nine questions summarised, not answered. He answers them; that is the assignment.
@@ -128,6 +145,7 @@ For you, nearest first (from [[Home]]):
 2. **16.–22. 11. — EBC-ST zápočtový test** (30 b, min. 15), sign up in UIS. This is the next prep target — same treatment as MA: read the PDFs, build the sheet, no guessing.
 3. 30. 11.–6. 12. — seminar discussion of the two reading-week texts (verify the week with the teacher).
 4. 16. 12. — EBC-MA 2. zápočtová písemka; it should cover okruhy 6–12, so [[Přehled témat - Makroekonomie 1]] is the starting point.
+5. **MUNI:** v prosinci zkontrolovat zkouškové termíny a termíny úkolů v TIM_BK_003; materiály už jsou v `70 Attachments/`.
 
 For the next session:
 
