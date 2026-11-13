@@ -11,7 +11,7 @@ tags: [meta, state]
 
 One screen, overwritten at the end of every session. A new chat reads [[Agent brief]], then this, then stops reading. That is the entire memory — everything else is in the vault, and the vault is the thing that survives. [[Start here]] holds the paste-ready first message.
 
-**Rewritten:** 2026-11-13 (eighth pass) · `main` pushed · top `Meta:` commit is this note; below it the hub fix in [[Setup]], [[Start here]] and [[Agent brief]].
+**Rewritten:** 2026-11-13 (ninth pass) · `main` pushed · top `Meta:` commit is this note; below it the tooling pass in [[Setup]] §8.
 
 ## Settled — don't reopen
 
@@ -22,9 +22,19 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 - Vault is plain markdown. No Obsidian Sync, no subscriptions — see [[Cost plan]].
 - **Reading week (2.–8. 11.) is over.** Week 8 started Monday 9. 11.; the `Trh práce` lecture is Wed 11. 11.
 - **MA tests happen in the seminar you're enrolled in**, i.e. **Monday 15.00, Q44, Náplava** — not on the lecture date. Both the semester note and the plan said `11. 11.` and were corrected.
-- **PDF text is extractable in this environment.** There is no `pdftotext` and no Python, but `node` is here: `90 Meta/tools/pdftext.js` inflates the streams, expands objstms, and decodes via `/ToUnicode` or the embedded TrueType cmap. Usage: `node "90 Meta/tools/pdftext.js" <file.pdf>`. It is not a faithful transcription (reading order, dropped first letters, broken tables) but it is enough to read slides. **The earlier "no extractable text" caveats were wrong** — the two 2026-11-09 passes below wrote from general macro when the slides were one command away.
+- **PDF text is extractable faithfully on the hub.** `pdftotext -layout <file.pdf> -` (poppler 26.01, installed system-wide) reads a deck in milliseconds and keeps tables; `pdfinfo` and `pdftoppm` are there too, and `soffice --headless -env:UserInstallation=file://<writable dir> --convert-to pdf` turns docx/pptx into PDF. `90 Meta/tools/pdftext.js` stays only as a fallback for a machine without poppler — its output drops letters and breaks tables. Two gotchas: Czech diacritics come out **NFD** (`ř` = `r` + combining caron), so normalize before `grep` with `python3 -c 'import sys,unicodedata;print(unicodedata.normalize("NFC",sys.stdin.read()))'`; and the system `python3` has no pip — the venv in [[Setup]] §8 does. **The earlier "no pdftotext / no Python" claims were true of the old mobile sandbox, not of this machine** — the two 2026-11-09 passes below wrote from general macro when the slides were one command away.
 
-## Done this pass (2026-11-13, 8th)
+## Done this pass (2026-11-13, 9th)
+
+Question: *„lets do all of the suggestions in order from 1 to 8"* — tooling only, no study content touched.
+
+- **Harness:** enabled `session-search` (agents can search earlier sessions), `session-titles`, and persistent terminals. Installed the **Claude Code** and **Codex** subagent backends. Plugin installs were blocked because `pnpm` does not exist on this box — fixed by installing pnpm 12.18.0 into `.tools/` and setting `plugin-manager.pnpmCommand` in the web profile patch.
+- **Machine:** `pandoc 3.14` at `.tools/bin/pandoc` (Markdown ↔ DOCX), a `.venv/` with pip 26.3 + `python-docx`, `openpyxl`, `pypdf` (system python3 ships no pip), and **Zotero** in the app grid (`~/.local/opt/zotero`).
+- **Correction:** the PDF-extraction bullet under *Settled* said this machine had no `pdftotext` — it does. Fixed there, with the NFD gotcha and the workable LibreOffice invocation.
+- **Still open:** Claude Code and Codex are installed but **not authenticated**; a human login is required before those subagents answer.
+- **Not touched:** courses, PDFs, deadlines. [[EBC-ST]] test (16.–22. 11.) is still the next prep target.
+
+## Earlier pass (2026-11-13, 8th)
 
 Question: *„fix the mismatch with this machine being the main hub in mind"* — meta only, no study content touched.
 
