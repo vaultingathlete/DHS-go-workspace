@@ -114,7 +114,7 @@ Pět bloků, ale zkouší se hlavně to, co je na konci.
 
 ## Materiály
 
-Vše v `70 Attachments/EBC-ST/`. Přednášky 8–12 zatím nejsou k dispozici — semestr běží.
+Vše v `70 Attachments/EBC-ST/`. Přednášky 8 (testování hypotéz) a 10 (testování, pokračování) už staženy 13. 11.; 9, 11 a 12 ještě nevyšly — semestr běží.
 
 **Přednášky**
 - [[ST - P01 - Statistické zkoumání, popisná statistika.pdf]]

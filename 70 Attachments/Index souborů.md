@@ -15,13 +15,13 @@ Materiály k výuce. `unsorted/` bylo roztříděno 31. 10. 2026 — 90 souborů
 
 | Předmět | Souborů | Pokrytí |
 |---|---|---|
-| EBC-ST | 26 | P01–P07, C01–C07, sbírky, vzorce · P08–P12 ještě nevyšly |
-| EBC-DS | 14 | P01–P07 + příklady · P08–P12 (DPH, selektivní daně, teorie) ještě nevyšly |
-| EBC-MA | 12 | P01–P05, C02–C06 |
-| EBC-AZD | 12 | P01–P04, C01–C05 |
-| EBC-FU | 8 | P01–P08, sloučené po blocích |
-| EBA-OA | 3 | sylabus, hodnocení, prezentace |
-| `_akce` | 3 | BDO a PwC — mimo výuku |
+| EBC-ST | 32 | P01–P08, P10, C01–C09, sbírky, vzorce · P09, P11, P12 ještě nevyšly |
+| EBC-DS | 20 | P01–P08 + příklady a zadání cvičení · P09–P12 (DPH, selektivní daně, teorie) ještě nevyšly |
+| EBC-MA | 19 | P01–P06, C01–C03, C08, tutoriály, zadání úkolu |
+| EBC-AZD | 15 | P01–P05, P07, C01–C05, případová studie |
+| EBC-FU | 8 | P01–P08, sloučené po blocích · akce (EY, BDO, PwC) v `_akce` |
+| EBA-OA | 13 | sylabus, hodnocení, prezentace, reading week (Grochal), cvičení 1–3 |
+| `_akce` | 4 | BDO, PwC, EY — mimo výuku |
 
 Odkazy na jednotlivé soubory jsou v notách předmětů v `20 Courses`, sekce **Materiály**.
 
@@ -45,6 +45,10 @@ U Daňové soustavy čísla odpovídají oficiálnímu programu přednášek (13
 | BDO — 1000 tváří daňového poradce | 14. 10. 2026, 15:00 | design lab, budova F10 |
 | BDO — AI novinky v účtu a daních | 25. 11. 2026, 15:00 | design lab, budova F10 |
 | PwC — Auditní akademie | středy od 15:00 | budova Q, učebna 28 |
+
+## Doplněno z IS (2026-11-13)
+
+Staženo přes `node .tools/is-scrape.mjs --write` z dok_serveru: 36 souborů, duplicity přeskočeny podle SHA-256, HTML stránky přeskočeny. Názvy sjednoceny do `<KÓD> - <typ> - <téma>`; kde se číslování IS rozchází s obsahem, zůstalo číslo z IS (platí pravidlo výše). Dvě BDO přednášky a PwC leaflet už v `_akce` byly — smazány jako duplicity, EY workshop přesunut.
 
 ## Otevřené věci
 
