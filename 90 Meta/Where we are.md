@@ -17,14 +17,23 @@ One screen, overwritten at the end of every session. A new chat reads [[Agent br
 
 - Sync is **git over the private repo** `vaultingathlete/school-vault`. Syncthing is retired on every device; no second transport.
 - **Plain `git`, no wrapper.** `tools/gh/git.sh` does not exist and never did; on the hub the token sits in `.config-gh/hosts.yml` beside the clone and git reads it through a repo-local helper ([[Setup]] §8); a machine with a system `gh` still uses `~/.config/gh/hosts.yml` + `~/.git-credentials`. Recovery snippet is in [[Setup]] §6.
-- `70 Attachments` is versioned on purpose. 38 MB of PDFs is a backup; excluding them is not.
+- `70 Attachments` is versioned on purpose. ~98 MB after the IS scrape (2026-11-13); excluding them is not.
 - Semester is **S3 ZS 2026-27**: six courses, 30 credits, no zápočet, all six end in `zk`.
 - Vault is plain markdown. No Obsidian Sync, no subscriptions — see [[Cost plan]].
 - **Reading week (2.–8. 11.) is over.** Week 8 started Monday 9. 11.; the `Trh práce` lecture is Wed 11. 11.
 - **MA tests happen in the seminar you're enrolled in**, i.e. **Monday 15.00, Q44, Náplava** — not on the lecture date. Both the semester note and the plan said `11. 11.` and were corrected.
 - **PDF text is extractable faithfully on the hub.** `pdftotext -layout <file.pdf> -` (poppler 26.01, installed system-wide) reads a deck in milliseconds and keeps tables; `pdfinfo` and `pdftoppm` are there too, and `soffice --headless -env:UserInstallation=file://<writable dir> --convert-to pdf` turns docx/pptx into PDF. `90 Meta/tools/pdftext.js` stays only as a fallback for a machine without poppler — its output drops letters and breaks tables. Two gotchas: Czech diacritics come out **NFD** (`ř` = `r` + combining caron), so normalize before `grep` with `python3 -c 'import sys,unicodedata;print(unicodedata.normalize("NFC",sys.stdin.read()))'`; and the system `python3` has no pip — the venv in [[Setup]] §8 does. **The earlier "no pdftotext / no Python" claims were true of the old mobile sandbox, not of this machine** — the two 2026-11-09 passes below wrote from general macro when the slides were one command away.
 
-## Done this pass (2026-11-13, 9th)
+## Done this pass (2026-11-13, 10th)
+
+Otázka: *„scrape all of the files from the courses … and add them“* + kalendář.
+
+- **IS relace:** přihlášení přes `node .tools/is-login.mjs` (session v `.secrets/is-state.json`, 0600). Čtení jen `is.mendelu.cz`, GET, 1,2 s mezi requesty. Ověřeno: `/auth/` vrací 200 a jméno studenta, takže relace funguje.
+- **Materiály z dok_serveru:** `node .tools/is-scrape.mjs --write` prošel kořeny šesti předmětů a jejich podsložky (přednášky, cvičení, zadání). Přidáno **36 souborů** do `70 Attachments/<KÓD>/`, šest commitů. Hash dedupe přeskočil 92 duplicit; 57 „download-*“ souborů byly HTML stránky prohlížeče, ne dokumenty — smazány a skript je teď přeskakuje podle `Content-Type`.
+- **Kalendář:** zdroj `90 Meta/Kalendář.yaml` → `school-calendar.ics` (telefon, bez přihlášení) a Google sync do nového kalendáře `School – DSH` (12 událostí). Osobní kalendář jen pro čtení (scope), zápis jen do tohoto jednoho.
+- **Co zůstalo:** ST test 18. 11. 08:20 potvrzen; příprava nezačala. Claude/Codex subagenti vypnutí (free plán).
+
+## Earlier pass (2026-11-13, 9th)
 
 Question: *„lets do all of the suggestions in order from 1 to 8"* — tooling only, no study content touched.
 
