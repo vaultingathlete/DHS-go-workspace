@@ -179,7 +179,7 @@ This box is the **main hub**: the clone every other device syncs through, and th
 | `pandoc` 3.14 | `.tools/bin/pandoc` — Markdown ↔ DOCX/PPTX, `--citeproc` |
 | Python venv | `.venv/bin/python` — pip 26.3, `python-docx`, `openpyxl`, `pypdf`; the system `python3` has **no pip** |
 | Zotero | `~/.local/opt/zotero`, launcher `~/.local/bin/zotero`, app-grid entry |
-| Claude Code / Codex subagents | DSH bundles enabled; CLIs at `.tools/claude-code` and `.tools/codex`; credentials go to `~/.claude` and `~/.codex` |
+| Claude Code / Codex subagents | Installed but **disabled** — each needs a paid plan (Claude Pro/Max or ChatGPT Plus/Pro). CLIs stay at `.tools/claude-code` and `.tools/codex`; enable the bundle, then `claude auth login` / `codex login`, credentials land in `~/.claude` / `~/.codex`|
 
 **Reading PDFs:** use `pdftotext -layout` (poppler 26.01), not the old JS inflater — and normalize to NFC before searching Czech text, because the output is decomposed. `soffice --headless -env:UserInstallation=file://<writable dir> --convert-to pdf` handles docx/pptx; the `-env:` flag is required because the sandbox's `$HOME` is read-only for it.
 
