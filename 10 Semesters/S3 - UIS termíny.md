@@ -32,7 +32,12 @@ Staženo přihlášenou relací z IS: **Register for examinations**, `terminy_se
 | 11. 12. 2026 (pá) | 10:05 | Studovna PEF | 0/40 | 40 |
 | 11. 12. 2026 (pá) | 11:10 | Studovna PEF | 0/40 | 40 |
 
-**Co to znamená:** v týdnu 16.–22. 11. je volné už jen **18. 11. 07:15 (20 míst)** a **18. 11. 08:20 (1 místo)**. Ostatní listopadové termíny jsou plné. Prosincové termíny (4. a 11. 12.) jsou celé volné.
+**Co to znamená:** listopadový termín je **vyřešený** — moje přihláška je na **18. 11. 2026 08:20** ve Studovně PEF (potvrzeno studentem 13. 11.; IS na stránce termínů osobní přihlášku nezobrazuje, čísla výše jsou globální obsazenost). Zbývá příprava, ne hledání místa. Ostatní listopadové termíny jsou plné; prosincové (4. a 11. 12.) jsou celé volné jako oprava.
+
+## Kolize k ověření
+
+- **16. 12. 2026** má v IS vypsanou zkoušku EBC-ST 07:30 **a** zároveň je to datum 2. zápočtové písemky EBC-MA. Pokud by se brala zkouška ST 16. 12. dopoledne, koliduje to s MA testem — lepší volit 17. 12., 21. 12. nebo 22. 12.
+- EBC-FU zápočtový e-test 8. 12. a 11. 12. — s ST se nepřekrývá.
 
 ## EBC-ST — zkouška (písemná + ústní)
 
