@@ -47,7 +47,8 @@ Question: *„EBC-ST zápočtový test — 18. 11. 2026, 08:20, Studovna PEF, 30
 - **ST prep starts from a cold 4.5 days.** The plan's minimum version is the fallback; the 16 b normal+intervals block is the pass line.
 - **AZD průběžný test was missed on 9. 11.** Waiting on the UIS corrective term (regular/corrective), whether Třináctý allows it, and whether the „2 corrective“ slide or the „1 corrective“ syllabus applies. The project (20 b, 14.–20. 12.) is fully in his control.
 - **MA 1st test result is not recorded.** Ask what came up; it feeds the 2nd test on 16. 12. [[Přehled témat - Makroekonomie 1]] is the starting point for okruhy 6–12.
-- **MUNI exam terms are not posted (13. 11.).** *Konec semestru* is empty; re-check in December and fill [[MU S1 - ZS 2026-27]]. TIM_BK_003 has two undated assignments — ask Pardovičová.
+- **MUNI assignments are dated now.** SUSK_01: **návrh titulu recenze do 15. 11.**, finální text do **2. 1. 2027** (5 000 znaků ±10 %, cizojazyčná kniha). TIM_BK_003: **rešerše do 17. 11.** (2–3 NS, min. 3 zdroje, PDF), téma proseminární práce do **20. 12.** Dates come from the course materials, not from the syllabus page.
+- **MUNI exam terms are not posted (13. 11.).** *Konec semestru* is empty; re-check in December and fill [[MU S1 - ZS 2026-27]].
 - **Seminar reading-week discussion:** window 30. 11.–6. 12.; exact week to verify with the teacher. The nine questions are summarised, not answered.
 - **13 credits above the plan** — `Ověř v UIS`.
 - **`Z01 - Zápočtový test - backup.md`** is the pre-rewrite plan; keep it until the new one is used, then it can go to `99 Trash`.
@@ -60,7 +61,7 @@ For you, nearest first:
 2. **AZD — corrective midterm term** (UIS; ask Třináctý). 40 b, min. 20; without it the course is F.
 3. **16. 12. — EBC-MA 2. zápočtová písemka**; okruhy 6–12, start from [[Přehled témat - Makroekonomie 1]].
 4. **30. 11.–6. 12.** — seminar discussion of the two reading-week texts; verify the week.
-5. **MUNI:** in December check exam terms and TIM_BK_003 assignment dates; materials are already in `70 Attachments/`.
+5. **MUNI:** do **15. 11.** vložit návrh titulu recenze (SUSK_01); do **17. 11.** odevzdat rešerši (TIM_BK_003). Do 20. 12. téma práce, do 2. 1. finální recenze. Zkouškové termíny zkontrolovat v prosinci.
 
 For the next session:
 

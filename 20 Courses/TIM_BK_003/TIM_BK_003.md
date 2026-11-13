@@ -23,7 +23,13 @@ tags: [muni, course]
 Cieľom kurzu je zoznámiť začínajúcich študentov teórie interaktívnych médií s kontextom umenia nových médií, stručným prehľadom jeho histórie, teoretických východísk a súčasným stavom. Taktiež ich oboznámiť s dôležitými osobnosťami (umelci, teoretici) umenia nových médií a prostredníctvom aktuálnych tém digitálneho umenia a jeho praktických aspektov (výstavy, festivaly, inštitúcie) podať študentom úvodný vhľad do tejto problematiky na domácej i zahraničnej scéne. Súčasťou kurzu bude taktiež stručný úvod do odborného a akademického písania, pozostávajúci z informácií o vyhľadávaní relevantných zdrojov, citovaní a základných odborných žánroch. Kurz bude prepájať teóriu a prax diskurzu umenia interaktívnych médií a okrem prednášok cieli u študentov (spoločnou diskusiou) rozvíjať možnosti kritického myslenia a schopnosti reflexie súčasného stavu odboru.
 
 ## Požadavky na ukončení
-K získaniu zápočtu je nutné: a) aktívna účasť na seminároch b) odovzdanie rešerše výskumnej témy do odevzdávárny predmetu v stanovenom termíne. Rozsah rešerše 2-3 normostrany (vrátane použitých zdrojov) 1NS = 1800 zn. c) odovzdanie témy proseminárnej práce do odevzdávárny predmetu v stanovenom termíne (vrátane návrhu použitej literatúry) d) splniť podmienky dochádzky (účasť na výuke min. 75%)
+K získaniu zápočtu je nutné:
+
+1. **Aktívna účasť** na seminároch, dochádzka min. **75 %**.
+2. **Rešerše výskumnej témy — do 17. 11. 2026**, do odevzdávárne „1. Úkol - Rešerše“. Rozsah **2–3 normostrany** (1 NS = 1800 znakov, vrátane zdrojov), **min. 3 zdroje**, komentár k téme a výberu zdrojov, **PDF**.
+3. **Téma proseminárnej práce — do 20. 12. 2026**, vrátane návrhu použitej literatúry.
+
+Zdroje: [sylabus](<../../70 Attachments/TIM_BK_003/ProseminarI_sylabus_PS_kombi2026.docx.pdf>) · [zadání rešerše](<../../70 Attachments/TIM_BK_003/Reserse.pdf>).
 
 ## Témata
 1) Obsah predmetu, orientácia v IS, komunikačné a výukové metódy počas semestra (sylabus, študijné materiály, odevzdávárny), požiadavky na ukončenie. Relevantné zdroje, vyhľadávanie informácií, citačná norma, bibliografia, zoznam zdrojov. 2) Umenie nových médií: história, úvod, základný prehľad žánrov, život a dielo vybraných umelcov*kýň z domácej aj zahraničnej scény. 3) Teória a filozofia nových médií (kľúčové tézy). Umenie nových médií v praxi - súčasné témy, výstavy, festivaly, školy 4) Diskusia o vznikajúcich témach proseminárnej práce, konzultácie.

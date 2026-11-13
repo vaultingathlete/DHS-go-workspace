@@ -22,6 +22,8 @@ tags: [home]
 | 2.–8. 11. | Reading week, autokorekční test v UIS | [[EBC-MA]] |
 | 9.–15. 11. | 1. zápočtová písemka | [[EBC-MA]] |
 | 9. 11. | Průběžný test (40 b, min. 20) — neúčast, čeká opravný | [[EBC-AZD]] |
+| **15. 11.** | Návrh titulu recenze do ISu | [[SUSK_01]] |
+| **17. 11.** | Rešerše — odevzdání PDF (min. 3 zdroje) | [[TIM_BK_003]] |
 | 16.–22. 11. | Zápočtový test (30 b, min. 15) | [[EBC-ST]] |
 | 7.–13. 12. | Zápočtový e-test, dobrovolný termín | [[EBC-FU]] |
 | 14.–20. 12. | Zápočtová písemka + e-test + závěrečný test OA | [[EBC-DS]] |

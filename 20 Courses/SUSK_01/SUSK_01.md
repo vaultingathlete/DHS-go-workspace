@@ -23,7 +23,16 @@ tags: [muni, course]
 Cílem předmětu je představit základní pojmy, koncepty, autory a literaturu věd o umění a kultuře, a vytvořit tak terminologický a znalostní základ, který bude dále rozvíjen při studiu dalších předmětů pojednávajících o dílčích tématech z oblasti věd o umění a kultuře.
 
 ## Požadavky na ukončení
-Test a průběžně vypracované úkoly.
+Zápočet = **recenze cizojazyčné odborné knihy** (EN/DE/FR) z teorie a dějin umění + test.
+
+**Recenze:**
+- **5 000 znaků včetně mezer** (tolerance ±10 %, tj. 4 500–5 500).
+- Povinná struktura: bibliografické záhlaví dle ČSN ISO 690 → kontextualizace → teze a argumentace → kritická evaluace na základě komparace.
+- **Návrh titulu do ISu: do 15. 11. 2026.**
+- **Odevzdání finálního textu: do 2. 1. 2027.**
+- Není to výtah ani oslava; bez hodnocení se zápočet neuděluje.
+
+Zdroj: poslední strana [UUS_07 — Co je umělecká kritika](<../../70 Attachments/SUSK_01/UUS_07_Co_je_umelecka_kritika.pdf>).
 
 ## Témata
 1. Uměnovědná studia 2. Estetický soud 3. Estetická funkce 4. Co je umění? 5. Co je umělecké dílo? 6. Umělecké dílo jako znak 7. Umělecká kritika 8. Co je vkus? 9. Co je kultura? 10. Masová kultura 11. Populární kultura 12. Postmoderní kultura
