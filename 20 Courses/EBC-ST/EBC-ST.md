@@ -10,7 +10,7 @@ completion: zk
 garant: Veronika Blašková
 lang: cs
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-11-13
 tags: [course]
 ---
 
@@ -49,7 +49,7 @@ Body 1–3 jsou opakování matematiky v novém kabátě. Body 4–5 jsou to, co
 
 Podle [[ST - A - Podmínky předmětu.pdf]] a [[ST - A - Informace k zápočtovému testu.pdf]] pro ZS 2026/27.
 
-**Zápočtový test** — 9. týden (16.–22. 11.), přihlášení v UIS
+**Zápočtový test** — **18. 11. 2026, 08:20, Studovna PEF** (přihlášeno v UIS)
 - Max. 30 b, minimum 50 % (15 b).
 - Opravné termíny ve 11.–13. týdnu, 2 pokusy. Ve zkouškovém období už opravit nelze.
 - Složení: popisná statistika 5 b · podmíněná pravděpodobnost 3 b · diskrétní NV 3 b · spojitá NV 3 b · normální rozdělení 4 + 5 b · intervalový odhad 4 b · přípustná chyba 3 b.
@@ -73,7 +73,7 @@ Podle [[ST - A - Podmínky předmětu.pdf]] a [[ST - A - Informace k zápočtov�
 
 Povolené pomůcky: kalkulačka, oficiální vzorcový list (nepozměněný) a Gretl. Vlastní vzorce ani vlastní papíry ne. Statistické tabulky se nerozdávají — kvantily se hledají v Gretlu.
 
-**Plán do testu a rozpis bodů:** [[Z01 - Zápočtový test]] · **kde začít:** [[Z01 - Diagnostika]]
+**Plán do testu a rozpis bodů:** [[Z01 - Zápočtový test]] · **kde začít:** [[Z01 - Diagnostika]] · **rozhodovací strom a vzorce:** [[Z01 - Rozhodovací strom a vzorce]]
 
 ## Přednášky
 
@@ -84,7 +84,7 @@ Vytvářej přes šablonu [[Lecture]].
 ## Cvičení a úkoly
 
 - [ ] Individuální praktický úkol — termín: 
-- [ ] Zápočtový test — 16.–22. 11. (řádný), opravné 30. 11.–20. 12. · [[Z01 - Zápočtový test]]
+- [ ] Zápočtový test — 18. 11. 2026 08:20 (řádný), opravné 30. 11.–20. 12. · [[Z01 - Zápočtový test]]
 
 ## Okruhy
 
@@ -114,15 +114,18 @@ Pět bloků, ale zkouší se hlavně to, co je na konci.
 
 ## Materiály
 
-Vše v `70 Attachments/EBC-ST/`. Přednášky 8 (testování hypotéz) a 10 (testování, pokračování) už staženy 13. 11.; 9, 11 a 12 ještě nevyšly — semestr běží.
+Vše v `70 Attachments/EBC-ST/`. P03 (Bodové odhady, kombinovaná forma), P08, P10 a C09 jsou stažené 13. 11.; samostatné decky pro 9., 11. a 12. týden nejsou — P10 je shrnuje. Pozor: dva soubory mají prefix P03 — `Pravděpodobnost` a `Bodové odhady`.
 
 **Přednášky**
 - [[ST - P01 - Statistické zkoumání, popisná statistika.pdf]]
 - [[ST - P02 - Popisná statistika II.pdf]]
 - [[ST - P03 - Pravděpodobnost.pdf]]
+- [[ST - P03 - Bodové odhady.pdf]] — bodové a intervalové odhady + úvod do testování (kombinovaná forma)
 - [[ST - P04 - Diskrétní náhodná veličina.pdf]]
 - [[ST - P05-06 - Spojitá NV, normální rozdělení.pdf]]
 - [[ST - P07 - Reading week - bodové a intervalové odhady.pdf]]
+- [[ST - P08 - Testování statistických hypotéz.pdf]] — testy rozdělení, dobrá shoda, kontingence
+- [[ST - P10 - Testování hypotéz (10.-12. týden).pdf]] — parametrické testy, ANOVA, neparametrické
 
 **Cvičení**
 - [[ST - C01 - Editace dat a Gretl.pdf]] · [[ST - C01 - Data.xlsx]]
@@ -132,6 +135,7 @@ Vše v `70 Attachments/EBC-ST/`. Přednášky 8 (testování hypotéz) a 10 (tes
 - [[ST - C05 - Spojitá náhodná veličina.pdf]]
 - [[ST - C06 - Normální rozdělení.pdf]]
 - [[ST - C07 - Reading week - normální rozdělení.pdf]]
+- [[ST - C09 - Test dobré shody.pdf]] — dobrá shoda, kontingence, 6 příkladů
 
 **Procvičování**
 - [[ST - Sbírka - Popisná statistika.pdf]]
