@@ -11,7 +11,7 @@ tags: [meta, state]
 
 One screen, overwritten at the end of every session. A new chat reads [[Agent brief]], then this, then stops reading. That is the entire memory — everything else is in the vault, and the vault is the thing that survives. [[Start here]] holds the paste-ready first message.
 
-**Rewritten:** 2026-11-13 (eleventh pass) · `main` pushed · top `MUNI:` commit is this pass; below it the tooling and calendar passes.
+**Rewritten:** 2026-11-13 (eleventh pass) · `main` pushed · top `Meta:` commit is this note; below it the MUNI content pass and the tooling/calendar passes.
 
 ## Settled — don't reopen
 
