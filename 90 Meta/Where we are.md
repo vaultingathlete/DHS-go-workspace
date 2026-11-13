@@ -31,7 +31,7 @@ Otázka: *„scrape all of the files from the courses … and add them“* + kal
 - **IS relace:** přihlášení přes `node .tools/is-login.mjs` (session v `.secrets/is-state.json`, 0600). Čtení jen `is.mendelu.cz`, GET, 1,2 s mezi requesty. Ověřeno: `/auth/` vrací 200 a jméno studenta, takže relace funguje.
 - **Materiály z dok_serveru:** `node .tools/is-scrape.mjs --write` prošel kořeny šesti předmětů a jejich podsložky (přednášky, cvičení, zadání). Přidáno **36 souborů** do `70 Attachments/<KÓD>/`, šest commitů. Hash dedupe přeskočil 92 duplicit; 57 „download-*“ souborů byly HTML stránky prohlížeče, ne dokumenty — smazány a skript je teď přeskakuje podle `Content-Type`.
 - **Kalendář:** zdroj `90 Meta/Kalendář.yaml` → `school-calendar.ics` (telefon, bez přihlášení) a Google sync do nového kalendáře `School – DSH` (12 událostí). Osobní kalendář jen pro čtení (scope), zápis jen do tohoto jednoho.
-- **Kalendář rozšířen:** `School – DSH` má 53 událostí — všech 23 termínů ST a 24 termínů FU z UIS (s obsazeností), potvrzený 18. 11. 08:20 označen „PŘIHLÁŠENO“, plus okna DS/AZD/OA, MA písemka a seminář. Kolize 16. 12. (ST zkouška vs MA písemka) je v popisu události.
+- **Kalendář:** `School – DSH` má 7 událostí — **jen přihlášené termíny** (ST zápočtový test 18. 11. 08:20) a deadline okna (MA písemka 16. 12., seminář, DS, AZD, OA, FU e-test). Ostatní termíny z UIS zůstávají jen jako přehled v [[S3 - UIS termíny]]; do kalendáře se nepřidávají, dokud na ně není přihláška.
 - **Co zůstalo:** ST test 18. 11. 08:20 potvrzen; příprava nezačala. Claude/Codex subagenti vypnutí (free plán).
 
 ## Earlier pass (2026-11-13, 9th)
