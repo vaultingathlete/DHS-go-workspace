@@ -1,0 +1,801 @@
+ÚVOD DO UMĚNOVĚDNÝCH STUDIÍ
+Téma 7: Co je umělecká kritika?
+Axiologie, institucionální provoz a proměny kritického soudu od Salonů k digitálním sítím
+Společný propedeutický základ pro programy: SUS & TIM · Filozofická fakulta Masarykovy univerzity
+Přednášející: doc. PhDr. Mikuláš Bek, Ph.D.
+VÝSTUPY Z UČENÍ DLE BLOOMOVY TAXONOMIE
+Co budete po dnešní přednášce znát, chápat a umět?
+1. Znalosti & Teorie
+• Popsat historický vývoj umělecké
+kritiky od 18. století (Gottschedovy
+týdeníky, Diderotovy Salóny, vznik
+veřejné sféry).
+• Vymezit epistemologický rozdíl mezi
+vědou o umění a uměleckou kritikou
+(Václav Černý, Petr Wittlich).
+• Porovnat klíčové postavy české a
+středoevropské tradice: F. X. Šaldu,
+Arna Nováka, Václava Černého a
+Karla Krause.
+2. Sociologie & Média
+• Vysvětlit roli kritika jako gatekeepera
+v uměleckém poli (Bourdieu) a ve
+světě umění (Becker).
+• Analyzovat transformaci kritiky po
+nástupu webu 2.0, agregátorů a
+sociálních sítí (pro TIM).
+• Zhodnotit historický posun od
+privilegovaného kritika ke kurátorovi a
+participativnímu publiku.
+3. Aplikace & Zápočet
+• Aplikovat pětikrokový model kritické
+analýzy na konkrétní umělecké dílo.
+• Koncipovat a napsat vlastní
+akademickou recenzi cizojazyčné
+odborné publikace v rozsahu 5000
+znaků dle stanovených kritérií v IS
+MU.
+AKTIVIZAČNÍ DISKUSE DO PLÉNA
+K zamyšlení: Kdo dnes určuje hodnotu uměleckého díla?
+„Kdo dnes určuje hodnotu uměleckého díla: vzdělaný kritik s erudicí, dav na sociálních sítích, nebo doporučovací
+algoritmus?“
+Tradiční kánon (Kritik)
+• Šalda, Karl Kraus, Greenberg, Václav
+Černý, Arne Novák.
+• Hodnocení garantováno humanitním
+vzděláním, hlubokým vhledem do
+tradice a etickým či vědeckým ručením.
+• Model: Vychovatel vkusu, strážce
+jazyka a norem.
+Demokratizace & Prosumpce
+• ČSFD, Letterboxd, Goodreads,
+BookTok, Metacritic User Score.
+• Každý divák je recenzentem;
+hodnocení vzniká jako agregovaný
+průměr subjektivních dojmů.
+• Model: Kolektivní participace i riziko
+review bombingu.
+Algoritmický aparát
+• Spotify Discover Weekly, Netflix
+Engine, TikTok For You.
+• Vkus není kultivován soudem, nýbrž
+predikován matematickými modely
+chování.
+• Model: Kritika nahrazena optimalizací
+na udržení pozornosti (pro TIM).
+POJMOVÁ ARCHEOLOGIE A ETYMOLOGIE
+Od řeckého „krinó“ ke třem rovinám kritického myšlení
+Etymologický základ v antice
+• Řecké sloveso κρίνω (krinó): rozlišuji, posuzuji, volím, třídím,
+vyšetřuji, soudem rozhoduji.
+• Kritikos (κριτικός): ten, kdo je schopen posuzovat a vynášet
+rozvážný soud.
+• Kriterion (κριτήριον): měřítko, prostředek či pravidlo posuzování.
+• Podstata: Kritika v původním smyslu není negativní hanobení, nýbrž
+akt rozumového rozlišování podstatného od nepodstatného.
+Tři významové okruhy v humanitních vědách
+1. Filozofická kritika (Immanuel Kant)
+Zkoumání předpokladů, hranic a možností lidského rozumu a poznání
+(Kritika čistého rozumu, Kritika soudnosti).
+2. Filologická a historická kritika pramenů
+Ověřování pravosti, integrity, datace a spolehlivosti textových či
+hmotných dokumentů.
+3. Umělecká kritika
+Posuzování a výklad konkrétních současných uměleckých děl z
+hlediska jejich estetické, umělecké a společenské hodnoty.
+METODOLOGICKÁ DEMARKACE VE VĚDÁCH O UMĚNÍ
+Dva různé režimy diskursu: Vědecký odstup versus angažovaný soud
+Věda o umění (Historie umění, muzikologie)
+• Časový horizont: Orientace na minulost a uzavřený
+historický materiál.
+• Cíl zkoumání: Diachronní rekonstrukce faktů, geneze
+stylů a kauzální souvislosti.
+• Metodologický postoj: Vědecký odstup (Wertfreiheit dle
+Webera), neosobní analytický aparát, verifikovatelnost.
+• Výsledek: Deskripce, systematizace, historické prameny
+a teoretické syntézy.
+Umělecká kritika (Literární, výtvarná,
+hudební)
+• Časový horizont: Orientace na živou, neukončenou
+přítomnost a budoucnost tvorby.
+• Cíl zkoumání: Axiologické posouzení kvality, odhalení
+inovace vs. epigonství, interpretace smyslu.
+• Metodologický postoj: Angažovanost, osobní ručení
+kritika, esejistický styl, estetická senzibilita.
+• Výsledek: Hodnotící soud, usměrnění vkusu, příprava
+materiálu pro budoucí dějiny.
+Václav Černý (1968): „Kritik musí mít vědecké školení a metodu, avšak kritika vědou není a být nemůže: kritik měří příliš
+krátkým metrem své přítomnosti.“
+SYSTÉMOVÁ TEORIE UMĚLECKÉ KOMUNIKACE
+Čtyři provázané funkce kritiky v kulturním provozu
+1. Axiologická
+Posuzuje estetickou úroveň
+díla na základě kritérií a
+norem.
+Provádí selekci v
+nadprodukci trhu; odděluje
+tvůrčí čin od kýče a šablony.
+2. Interpretační
+Hermeneutický výklad
+vnitřní stavby a
+symbolických kódů.
+Neřeší banálně 'co chtěl
+autor říct', ale významy,
+které generuje samo dílo.
+3. Orientační
+Navigační aparát pro
+publikum ve výstavním,
+knižním a filmovém
+provozu.
+Zprostředkovává nová
+média, směry a autorské
+hlasy.
+4. Formativní
+Šaldovský dialog s tvůrcem i
+publikem; kultivace
+veřejného vkusu.
+Katalyzátor umění –
+formuluje nároky a
+spoluvytváří duchovní
+epochu.
+INSTITUCIONÁLNÍ DĚJINY KRITIKY I
+Vznik autonomního provozu a zrod kritiky jako profese
+Podmínky vzniku v 18. století
+• Sekularizace a pád mecenátu: Ústup církve a dvora z
+role výhradních zadavatelů; nástup anonymního trhu a
+měšťanského publika.
+• Instituce veřejné výstavy: Pařížské Salons (od 1737 v
+Salon Carré v Louvru) a první veřejné abonentní
+koncerty.
+• Rozvoj periodického tisku: Časopisy, fejetony a literární
+listy umožňující rychlou distribuci a pluralitu názorů.
+Jürgen Habermas: Měšťanská veřejnost
+(1962)
+• Strukturální přeměna veřejnosti (Strukturwandel der
+Öffentlichkeit).
+• Vznik měšťanské veřejné sféry (Öffentlichkeit): prostor
+kaváren, salonů a tisku, kde se soukromé osoby scházejí
+jako publikum.
+• Úsudek je formulován skrze racionální debatu, nikoliv
+panovnickým dekretem.
+• Kritik se rodí jako mluvčí tohoto fóra: překládá smyslový
+zážitek do verbálního diskurzu.
+HISTORICKÉ POSTAVY A PARADIGMATA: OSVÍCENSKÉ NĚMECKO
+Johann Christoph Gottsched: Racionální pravidla, týdeníky a vkus
+1. Lipský profesor a
+teoretik
+• J. Ch. Gottsched
+(1700–1766): Profesor v
+Lipsku, vůdčí autorita
+raného osvícenství
+(Frühaufklärung).
+• Reforma jazyka a jeviště:
+Usiloval o sjednocení
+spisovné němčiny a
+pozvednutí národního
+divadla.
+• Vyhnání Hanswursta:
+Společně s F. C.
+Neuberovou vyhnal z jeviště
+improvizovanou vulgární
+frašku ve prospěch
+racionální činohry.
+2. Versuch einer
+critischen Dichtkunst
+• Kodex normativní poetiky
+(1730): Zavedení pevných
+pravidel poesie (Regelpoetik)
+podle francouzského
+klasicismu (Boileau,
+Aristotelés).
+• Pravidlo rozumu a nápodoby:
+Umění je nápodobou přírody
+(mimésis) sloužící morálnímu
+ponaučení měšťana.
+• Kritik jako soudce norem:
+Zkoumá dodržení pravidel
+žánru a metra. Pozdější odpor
+Lessinga otevřel cestu poetice
+génia.
+3. Morální týdeníky
+jako médium
+• Fenomén moralische
+Wochenschriften: Žánr
+inspirovaný britskými listy
+The Tatler a The Spectator
+(Addison, Steele).
+• Gottschedovy tituly: Die
+Vernünftigen Tadlerinnen
+(1725–1726, zacíleno i na
+ženy) a Der Biedermann
+(1727–1729).
+• Kritik jako měšťanský
+vychovatel a mravní
+průvodce čtenářů v rodící se
+veřejné sféře.
+Titulní list (1730)
+HISTORICKÉ POSTAVY A PARADIGMATA: FRANCOUZSKÁ LINIE
+Od osvícenské ekfrasis k vášnivé moderní kritice
+Denis Diderot (1713–1784)
+Salony 1759–1781
+• Formát: Důvěrné referáty pro rukopisný časopis
+Correspondance littéraire Friedricha Melchiora Grimma
+určený evropským panovnickým dvorům.
+• Metoda: Mistrovská ekfrasis – sugestivní slovesné
+zpřítomnění obrazu čtenáři, který dílo nemohl sám vidět.
+• Kritérium: Osvícenský vkus, mravní apel a pravdivost
+výrazu (obdiv k Chardinovi a Greuzovi, odmítnutí
+prostopášného rokoka Bouchera).
+• „Nejprve mě dojmi, rozechvěj mou duši, a teprve potom
+lahoď mému zraku.“
+Charles Baudelaire (1821–1867)
+Salon 1845 a 1846
+• Formát: Veřejné manifestační autorské brožury.
+• Metoda: Ostrý útok na měšťáckou průměrnost a
+akademismus; obhajoba romantismu a modernismu
+(Eugène Delacroix).
+• Radikální moderní krédo kritika (Salon 1846):
+• „Kritika musí být stranická, vášnivá, politická – to jest
+psaná z takového hlediska, jež otevírá nejširší obzory,
+avšak bezvýhradně přijatého.“
+METODOLOGIE KRITICKÉHO SOUDU
+Čtyři klasické způsoby, jak kritika přistupuje k dílu
+1. Normativní
+Dogmatická kritika:
+posuzuje shodu díla s
+předem daným pravidlem či
+kánonem.
+Gottschedova Regelpoetik,
+akademismus, socialistický
+realismus.
+Riziko: dogmatismus a
+slepota k inovaci.
+2. Biografická
+C. A. Sainte-Beuve: dílo
+jako přímý výraz osobnosti
+a povahy tvůrce.
+Zkoumá deníky,
+korespondenci, rodinné
+zázemí a psychická
+traumata.
+Riziko: biografický
+redukcionismus.
+3. Sociologická
+H. Taine: determinace trojicí
+vlivů – rasa (dědičnost),
+prostředí (milieu) a
+historická chvíle (moment).
+Dílo jako symptom doby a
+třídy.
+Riziko: mechanický
+determinismus.
+4. Imanentní
+Strukturalismus a New
+Criticism (close reading).
+Odmítá vnější psychologii;
+zkoumá vnitřní zákonitosti
+artefaktu, znakový systém a
+sémantická napětí formy.
+DĚJINY ČESKÉHO KRITICKÉHO MYŠLENÍ I
+Rok 1845: Rozchod estetického kriteria s vlasteneckým utilitarismem
+Kauza Tylův Poslední Čech (1845)
+• Havlíček v České včele nemilosrdně odmítá
+sentimentální novelu J. K. Tyla.
+• Společenský skandál: V době národního obrození bylo
+zvykem chválit jakoukoliv českou knihu pouze proto, že
+byla napsána česky.
+• Havlíčkovo odhalení vlasteneckého diletantismu: dobrý
+úmysl a národní horlivost nemohou omluvit uměleckou
+slabost a frázovitost.
+• „Vlastenectví nesmí být živností ani omluvou pro špatné
+rýmy.“
+Kapitola o kritice (1846 – Zásady kritika)
+(Karel Havlíček Borovský, 1821–1856, Pražské noviny / Česká
+včela, 1846)
+• Kritika jako veřejná služba: Kritik není nepřítelem autora,
+nýbrž ochráncem publika a národní kultury před podvodem
+a průměrností.
+• Rovnost před kritikou: Autor vstupem na veřejný trh dává
+své dílo všem v plen a musí snést přísný soud bez ohledu
+na své zásluhy.
+• Emancipace estetického soudu: Umělecká kritika se v
+českých zemích poprvé odděluje od politické propagandy a
+lokálního patriotismu.
+VELKÁ TRIÁDA ČESKÉHO KRITICKÉHO MYŠLENÍ (1/3)
+F. X. Šalda: Kritika nikoli jako metoda, nýbrž jako tvůrčí čin a duchovní řád
+Profil a institucionální stopa
+● František Xaver Šalda (1867–1937): Vůdčí duch
+generace České moderny, kritik, esejista, dramatik
+a od 1919 profesor moderních literatur na UK.
+● Kritický debut: Syntetismus v novém umění (1892)
+– programová obhajoba symbolismu proti plochému
+novinářskému realismu J. Herbena.
+● Založení kritické eseje: Soubory Boje o zítřek
+(1905) a Duše a dílo (1913) ustavily esej jako
+svébytný umělecký tvar.
+● Šaldův zápisník (1928–1937): Unikátní časopis
+psaný celých 9 let jediným autorem; nekompromisní
+tribuna svobodného ducha.
+Koncepce: Kritika pathosem a inspirací
+(1905)
+(F. X. Šalda, Boje o zítřek, 1905)
+• Odmítnutí vědeckého formalismu: Šalda odmítá tezi, že
+kritika vzniká mechanickou aplikací naučené metody:
+„Namluvili vzdělaným hlupcům, že všecko záleží na metodě a
+metoda že tvoří kritika. A zatím jest pravdou opak: kritická
+osobnost tvoří si metodu a ne jednu, ale řadu jich...“
+• Kritik jako umělec slova: Kritika je uměleckou tvorbou,
+která vyžaduje stejnou vnitřní intuici, imaginaci a básnický
+jazyk jako literatura sama.
+• Hledání „celého člověka“ za uměleckým tvarem.
+VELKÁ TRIÁDA ČESKÉHO KRITICKÉHO MYŠLENÍ (2/3)
+Arne Novák: Vědecká metoda, soudcovská odpovědnost a brněnský étos
+1. Bohemista a rektor MU
+● Arne Novák (1880–1939):
+Přední český literární historik a
+kritik, syn Terézy Novákové.
+● Masarykova univerzita: V
+roce 1920 jmenován prvním
+řádným profesorem české
+literatury na MU; děkan FF
+MU.
+● Rektor v osudové hodině
+(1938–1939): Morální autorita
+bránící svobodu akademické
+obce během mnichovské krize
+a počátku okupace.
+● Přehledné dějiny literatury
+české (s J. V. Novákem).
+2. Vážný úkon činnosti
+naukové
+● Spis Kritika literární (1916 /
+1925): Základní metodologická
+práce českého humanitního
+myšlení.
+● Odmítnutí impresionismu:
+„Kritisovati... není libovolným
+projevem chvilkového dojmu,
+osobního zaujetí neb
+nahodilého rozmaru, nýbrž
+vážným úkonem činnosti
+naukové.“
+● Aplikovaná věda: Kritika
+zkoumá dílo pomocí exaktního
+pojmového a historického
+aparátu.
+3. Historie versus kritika
+• Historik i kritik vykládají i soudí,
+avšak s opačným těžištěm:
+• Literární historik: Těžištěm je
+genetický výklad v čase; soud je
+pouhým pracovním prostředkem
+výběru.
+• Literární kritik: Těžištěm je aktuální
+hodnotící soud a jeho odůvodnění;
+historický výklad je přípravou k ortelu.
+• Taxonomie metod: dogmatická,
+biografická, sociologická,
+literárněhistorická, filologická.
+VELKÁ TRIÁDA ČESKÉHO KRITICKÉHO MYŠLENÍ (3/3)
+Václav Černý: Kritika jako etický akt, zápas o svobodu a ručení osobností
+Co je kritika (1968) a spor se strukturou
+• Vymezení proti Arne Novákovi: Černý odmítá tezi, že
+kritika je vědou. Kritik musí mít vědecké školení, avšak
+soudí 'krátkým metrem své přítomnosti' a riskuje omyl pro
+živý kontakt s tvorbou.
+• Spor se strukturalismem Jana Mukařovského:
+• Uznává strukturalismus jako popisnou metodu, ale
+odmítá jeho technicismus tvoření.
+• Chladný rozbor znaků a kódů eliminuje tvůrčí osobnost,
+etický rozměr a není schopen dospět k tomu
+podstatnému: k hodnotícímu soudu.
+Kritik jako ručitel duchovní integrity
+• Problém kritiky je etický, nikoliv teoretický: Kritik musí
+garantovat svůj ortel osobně celým svým životem –
+soudit nekompromisně 'padni komu padni'.
+• Zápas s totalitami:
+• Vydavatel Kritického měsíčníku (1938–1942,
+1945–1948) – maják svobody v době ohrožení.
+• Vězněn nacisty i stalinistickým režimem; po roce 1968
+vyhnán z Univerzity Karlovy.
+• Zakladatel a mluvčí Charty 77, organizátor Edice Petlice
+a autor monumentálních Pamětí.
+EXKURZ: STŘEDOEVROPSKÁ KULTURNÍ KRITIKA (1/2)
+Karl Kraus: Od rodného Jičína k vídeňské tribuně Die Fackel
+Z Jičína do Vídně: Instituce jednoho
+muže
+● Karl Kraus (1874–1936): Rakouský
+spisovatel, satirik a nejvlivnější kulturní a
+mediální kritik.
+● Revue Die Fackel (1899–1936):
+○ Založena 1899; v rané fázi
+přispívali A. Loos, A. Schönberg,
+O. Kokoschka, E.
+Lasker-Schülerová, F. Wedekind.
+○ Od r. 1911 psal časopis 25 let
+zcela sám (předobraz Šaldova
+zápisníku).
+● Divadlo jednoho herce: Přes 700
+veřejných přednášek a dramatických
+recitací.
+Jazyková hygiena a boj proti
+barbarství
+● Boj s fejetonismem: Kraus spatřoval v
+novinářském klišé a senzačním stylu zkázu
+myšlení. Jazyková hygiena byla obranou
+lidství.
+● Poslední dnové lidstva (1918/1922):
+Knižní drama o 200 scénách z autentických
+článků a dekrétů obžalovává tisk z
+rozpoutání války.
+● Třetí Valpuržina noc (1933): Diagnóza
+nacistické totality („O Hitlerovi mě nic
+nenapadá.“).
+● Básnická obnova: Překlady Shakespeara.
+EXKURZ: STŘEDOEVROPSKÁ KULTURNÍ KRITIKA (2/2)
+Paradox kritického soudu: Aforismy Karla Krause
+1. Radikální jednostrannost
+• Odmítnutí bezzubé nestrannosti:
+„Co se mě naprosili, abych byl
+spravedlivý a díval se na věc ze
+všech stran. Udělal jsem to doufaje,
+že se věc možná zlepší... Ale došel
+jsem ke stejnému výsledku. A tak
+jsem přestal na tom, že jsem se na
+věc díval z jedné strany, čímž jsem si
+ušetřil hodně námahy a zklamání...“
+• Kritik není nestranný účetní; jeho
+soud musí být vyhraněný, ostrý a
+přiznaně zaujatý (paralela k
+Baudelairovi).
+2. Umění jako chaos
+• Proti měšťáckému dekorativismu:
+• „Umění uvádí život v nepořádek.
+Básníci lidstva zjednávají stále znovu
+chaos.“
+• „Umění je to, čím se svět stává, ne
+co svět je.“
+• „Běda době, v níž umění nevnuká
+Zemi nejistotu...“
+• Úkolem umění není konejšit a
+dekorovat obývák, nýbrž
+existenciálně znejisťovat zabydlený
+svět.
+3. Hrdá nezávislost
+• Odmítnutí popularity a lichocení
+čtenářům:
+• „Nemám už spolupracovníky. Řevnil
+jsem na ně. Odpuzovali mi čtenáře, o
+které chci sám přijít.“
+• Radikální etický elitismus: skutečný
+kritik se nesmí podbízet masovému
+vkusu ani nadbíhat komerci.
+• Ztráta konformních čtenářů je pro
+Krause důkazem ryzí neúplatnosti.
+KRITIKA V JEDNOTLIVÝCH UMĚNÍCH: HUDBA
+Od vídeňského formalismu k ideologickému diktátu 50. let
+1. Eduard Hanslick
+(1825–1904)
+• O hudebním krásnu (Vom
+Musikalisch-Schönen, 1854): zrod
+moderní hudební estetiky.
+• Boj proti estetice citů: hudba
+nezobrazuje básnické náměty ani
+konkrétní afekty.
+• „Obsahem hudby jsou znějící
+pohybující se formy (tönend bewegte
+Formen).“
+• Kritika má posuzovat čistě tónovou
+architekturu, kontrapunkt a logiku
+formy.
+2. Otakar Hostinský
+(1847–1910)
+• Zakladatel české hudební estetiky
+na UK, obhájce Bedřicha Smetany.
+• Český wagnerismus: obhajoba
+dramatické pravdivosti, programní
+hudby a Gesamtkunstwerku.
+• Polemika s Hanslickovým
+absolutním formalismem; hledání
+syntézy hudby a myšlenky.
+3. Antonín Sychra
+(1918–1969)
+• Stranická hudební kritika –
+spolutvůrce nové hudby: likvidace
+autonomie kritiky.
+• Kritik jako ideologický dozorce KSČ
+trestající „formalismus“ a západní
+modernu.
+• Prosazování socialistického
+realismu, budovatelské písně a
+schematické lidovosti.
+KRITIKA V JEDNOTLIVÝCH UMĚNÍCH: VÝTVARNÉ UMĚNÍ
+Programová avantgardní kritika versus hledání lidského údělu
+Karel Teige (1900–1951)
+(Devětsil a konstruktivismus)
+• Kritik jako ideolog směru: Teige nevystupuje jako
+nestranný arbitr, nýbrž jako generální teoretik
+meziválečné avantgardy.
+• Konec štafelajového obrazu: Požadavek zániku
+tradičního závěsného plátna a jeho rozpuštění v
+architektuře, typografii a novém životním slohu mas.
+• Topika úpadku a pokroku: Kdo netvoří moderně, je
+označen za zpátečníka.
+• Konstruktivismus a poetismus jako organizace života.
+Jindřich Chalupecký (1910–1990)
+(Skupina 42 a Galerie Václava Špály)
+• Svět, v němž žijeme (1940): Programový manifest
+odmítající avantgardní utopismus ve prospěch syrové
+městské reality a každodenního údělu človeka.
+• Kritik jako objevitel: Schopnost rozpoznat klíčové
+osobnosti poválečného českého umění (Jiří Kolář,
+Mikuláš Medek, Vladimír Boudník, Eva Kmentová).
+• Vedení Galerie Václava Špály (1965–1970).
+• Cena Jindřicha Chalupeckého (1990).
+SOCIOLOGIE UMĚLECKÉHO PROVOZU I
+Howard S. Becker: Umění jako kolektivní činnost a síť aktérů
+1. Svět umění (Art Worlds,
+1982)
+• Umělecké dílo není plodem
+osamělého génia, nýbrž výsledkem
+kooperace rozsáhlé sítě aktérů.
+• Dělba práce: tvůrci, výrobci pláten a
+nástrojů, technici, tiskaři, galeristé,
+programátoři a publikum koordinují
+své jednání.
+• Bez podpůrného personálu by
+žádné dílo nemohlo vzniknout ani být
+vnímáno.
+2. Udržování estetických
+konvencí
+• Konvence jako sdílená pravidla:
+formáty pláten, ladění nástrojů, délka
+skladeb a zvyklosti vystavování.
+• Konvence umožňují hladkou
+spolupráci a usnadňují vnímání díla
+publikem.
+• Každá radikální inovace tyto
+konvence narušuje a vyžaduje
+přenastavení sítě.
+3. Role kritika jako
+justifikátora
+• Teoretici a kritici vytvářejí a udržují
+pojmové konvence světa umění.
+• Poskytují racionální ospravedlnění
+(justification), proč má být určitá nová
+forma přijata jako legitimní umění.
+• Kritik je nezbytným
+spolupracovníkem v Beckerově
+kooperativní síti.
+SOCIOLOGIE UMĚLECKÉHO PROVOZU II
+Pierre Bourdieu: Umělecké pole a boj o monopol na posvěcování
+Umělecké pole a symbolický kapitál
+• Umělecké pole (champ artistique): Autonomní sociální
+prostor mocenského zápasu o to, kdo má právo
+definovat, co je skutečné umění.
+• Symbolický kapitál: Prestiž, autorita a uznání, jež nelze
+bezprostředně koupit, ale které udělují legitimitu.
+• Kritik jako gatekeeper (strážce brány):
+• Kritik a teoretik fungují jako institucionální filtry udělující
+dílům posvěcení (consécration).
+• Svým textem proměňují bezcenné plátno či text v
+posvěcený kulturní statek.
+Dialektika ekonomického a symbolického
+zisku
+• Pravidla umění (Les Règles de l'art, 1992):
+• Autonomní pól čistého umění se řídí pravidlem
+obrácené ekonomiky (l'économie à l'envers) – „vítězí ten,
+kdo prohrává na komerčním trhu“.
+• Okamžitý masový komerční úspěch bývá v poli vnímán
+jako diskvalifikace a podezření z komerce.
+• Nezávislost kritika je přímo závislá na jeho schopnosti
+ignorovat komerční tlaky.
+INSTITUCIONÁLNÍ PROMĚNY SOUČASNOSTI
+Kurátorský obrat: Kdo převzal roli hlavního vykladače umění?
+Tradiční umělecký kritik (18.–20. století)
+• Pozice: Vnější nezávislý posuzovatel stojící mimo
+instituci galerie či divadla.
+• Médium: Tištěný text – novinová recenze, časopisecká
+stať, teoretická monografie.
+• Role: Posuzuje již hotové dílo vystavené v sále; píše
+pro čtenářskou veřejnost a čtenáře novin.
+• Měřítko: Nezávislý etický odstup a soudcovská
+nestrannost vůči vystavující instituci.
+Kurátor výstav (Konec 20. a 21. století)
+• Zlomová postava: Harald Szeemann (When Attitudes
+Become Form, 1969; Documenta 5 v Kasselu, 1972).
+• Pozice: Přímý tvůrce výstavního projektu, interní aktér
+umělecké instituce a bienále.
+• Médium: Samotná výstava koncipovaná jako autorské
+umělecké meta-dílo, doprovodný katalog a diskurz.
+• Důsledek pro kritiku: Kritik je vytlačován do pozice
+pisatele objednaných katalogových esejů; nezávislý
+odstup se stírá.
+METODICKÉ PROPOJENÍ SE SEMINÁRNÍ ČETBOU
+Walter Benjamin: Od techniky kritika k recepci v roztržitosti
+Kritikova technika ve 13 bodech (1928)
+• Jednosměrná ulice (Einbahnstraße):
+• Benjamin definuje kritiku nikoli jako měšťáckou
+rozpravu, nýbrž jako materiální zápas o pravdu díla.
+• „Kritik je stratégem v literárním boji.“
+• „Kdo nemůže zaujmout stanovisko, musí mlčet.“
+• Odmítnutí falešné nestrannosti: kritik musí odhalovat
+historickou pravdu a ideologii v samotné látce díla.
+Proměna diváka v masové kultuře (1936)
+• Umělecké dílo ve věku své technické
+reprodukovatelnosti:
+• V auratickém umění stál divák v osamělé kontemplaci a
+kritik v aristokratickém odstupu posuzovatele.
+• Masové médium (film): Masa u filmu spojuje postoj
+posuzovatele s postojem konzumenta.
+• Recepce v roztržitosti (Rezeption in der Zerstreuung):
+Tradiční autoritativní kritický soud je nahrazen zvykovým
+hodnocením a kolektivní reakcí publika.
+KRITIKA V DIGITÁLNÍ KULTUŘE
+Transformace kritického soudu v éře webu 2.0 a platforem
+1. Agregace a metakritika
+Autor konceptu: Ted Striphas
+(Algoritmická kultura)
+• weby Rotten Tomatoes
+(Tomatometer), Metacritic.
+• Redukce mnohovrstevnatého
+textového soudu na jediné
+procentuální číslo.
+• Polarizace trhu na 'čistý hit' vs.
+'odpad'; zánik nuancí a argumentace.
+2. Participativní prosumpce
+Autoři: A. Toffler (Prosumer), H.
+Jenkins (Participativní kultura)
+• Letterboxd, Goodreads, ČSFD,
+BookTok.
+• Zrod amatérské mikro-kritiky (vtipné
+glosy, osobní deníky sledování).
+• Demokratizace diskuse, ale i
+fenomén review bombingu a
+davového hodnocení.
+3. Platformní kapitalismus
+Autoři: Nick Srnicek, Shoshana
+Zuboff, Georg Franck
+• Spotify, Netflix, TikTok doporučovací
+algoritmy.
+• Kritické posouzení kvality je
+nahrazeno prediktivními modely
+chování.
+• Algoritmus nedoporučuje to, co je
+esteticky hodnotné, nýbrž to, co
+maximalizuje čas u obrazovky
+(ekonomie pozornosti).
+ČESKÁ KRITICKÁ SCÉNA PO ROCE 1989
+Kde dnes žije odborná umělecká reflexe v ČR?
+Klíčové publikační platformy
+• Artalk.cz: Zásadní internetový deník pro současné výtvarné
+umění v ČR a SR (založen 2008 Silvií Šeborovou); prostor pro
+recenze, polemiky a rozhovory.
+• Kulturní čtrnáctideník A2: Nezávislý kritický list reflektující
+výtvarné umění, literaturu, film i společenské dění.
+• Hudební servery: KlasikaPlus.cz, Operaplus.cz (portály se
+zaměřením na klasickou hudbu, operu a hudební reflexi).
+• Odborná periodika: Art & Antiques, Flash Art CZ/SK, Fotograf,
+Sešit pro umění, teorii a příbuzné zóny (VVP AVU).
+Institucionální podpora a výzvy oboru
+• Cena Věry Jirousové: Založena 2013 pro začínající i
+etablované výtvarné kritiky (pojmenována po básnířce a
+první mluvčí Charty 77).
+• Ústup kritiky z velkých tištěných deníků: Tradiční noviny
+zredukovaly kulturní rubriky na PR zprávy o celebritách.
+METODICKÝ MODEL PRO PRAXI
+Pět kroků od prvotního zážitku k argumentovanému soudu
+1. Recepce
+Zaznamenání
+bezprostřední afektivní
+reakce.
+Překonání pasti
+pracnosti a klišé 'to
+bych zvládl taky'.
+2. Struktura
+Formální rozbor stavby
+díla.
+Kompozice, barva,
+rytmus, syntax, práce s
+prostorem a
+materiálem.
+3. Kontext
+Zasazení do kontextu
+autorovy tvorby.
+Dobové umělecké
+proudy a
+společensko-historický
+rámec.
+4. Interpretace
+Hledání smyslu celku.
+Nepátrat po záměru
+autora, ale prokázat,
+co generuje struktura
+díla.
+5. Evaluace
+Formulace
+podloženého
+hodnotícího soudu.
+Axiologické posouzení
+originality a vnitřní
+přesvědčivosti.
+POKYNY K UKONČENÍ PŘEDMĚTU (ZÁPOČTOVÝ ÚKOL)
+Recenze cizojazyčné odborné práce z uměnovědné oblasti
+1. Formální požadavky
+• Rozsah textu: 5000 znaků včetně
+mezer (tolerance ±10 %, tj.
+4500–5500 znaků).
+• Předmět: Cizojazyčná odborná
+kniha (EN, DE, FR) z oblasti teorie a
+dějin umění.
+• Termín 1: Návrh titulu do ISu do 15.
+11.
+• Termín 2: Odevzdání finálního textu
+do 2. 1.
+2. Co NENÍ recenze
+• Není to pouhý výtah obsahu
+(anotace / referát) kapitolu po
+kapitole.
+• Není to nekritická oslava ani
+seznam prázdných superlativů.
+• Není to surový výstup ze strojového
+překladače bez terminologické
+korekce.
+• Absence hodnocení vede k
+neudělení zápočtu!
+3. Povinná struktura
+• 1. Záhlaví: Bibliografická citace
+knihy dle normy ČSN ISO 690.
+• 2. Kontextualizace: Kdo je autor, v
+jakém oborovém kontextu kniha
+vznikla.
+• 3. Teze a argumentace: Jaké hlavní
+otázky kniha řeší a jakou metodologii
+volí.
+• 4. Kritická evaluace na základě
+komparace: Silná a slabá místa,
+přesnost a přínos pro vědu.
+SHRNUTÍ LEKCE A PŘÍPRAVA KE ZKOUŠCE
+Glosář klíčových pojmů a kontrolní zkušební otázky
+Klíčové pojmy k zapamatování
+• Axiologie: Filozofická teorie hodnot a hodnocení; jádro kritické praxe.
+• Regelpoetik (Gottsched): Normativní kritika měřící dílo pravidly rozumu.
+• Morální týdeníky: Osvícenské médium formující měšťanský vkus a
+veřejnost.
+• Kritika jako nauková činnost (A. Novák): Aplikovaná věda pronášející
+zdůvodněné soudy na bázi exaktní metody.
+• Kritika jako tvůrčí čin (F. X. Šalda): Autonomní literární esej tvořená
+patosem.
+• Etické ručení (V. Černý): Povinnost ručit za soud celou osobností.
+• Jazyková hygiena (K. Kraus): Obrana myšlení proti žurnalistickému klišé v
+Die Fackel.
+• Paradox jednostrannosti (Kraus): Odmítnutí falešného kompromisu; umění
+jako chaos.
+• Veřejná sféra (Habermas): Prostor racionální debaty publika (salóny, tisk).
+• Gatekeeper & Symbolický kapitál (Bourdieu): Posvěcení hodnoty v poli
+umění.
+• Kurátorský obrat: Přesun těžiště moci od nezávislého kritika ke kurátorovi
+výstav.
+Kontrolní otázky
+1. Jakou roli sehrál Gottsched a morální týdeníky při vzniku literární
+kritiky a veřejného vkusu?
+2. Jak se liší pojetí kritiky u Šaldy (umění), Nováka (aplikovaná
+věda) a Černého (etický ortel)?
+3. V čem spočívá fenomén časopisu Die Fackel Karla Krause a
+proč je očista jazyka etickým bojem?
+4. Jak Kraus zdůvodňuje paradox 'jednostrannosti' a proč umění
+zjednává chaos?
+5. Jaký je epistemologický rozdíl mezi vědou o umění a uměleckou
+kritikou?
+6. Jaké místo přisuzují kritikovi Becker (světy umění) a Bourdieu
+(umělecké pole)?
+7. Jak nástup platforem (Metacritic, Letterboxd) proměnil tradiční
+autoritu uměleckého kritika?
+ZDROJE A MATERIÁLY KE STUDIU
+Povinná literatura k tématu
+ŠALDA, František Xaver
+Krize kritiky
+in: Z období zápisníku I. Praha 1987, s. 490-493.
+Novák, Arne
+Kritika literární
+Praha 1925.

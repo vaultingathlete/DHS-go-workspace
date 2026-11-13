@@ -29,3 +29,11 @@ Thumbs.db
 # Attachments: uncomment to keep PDFs and slide exports out of the repo.
 # Your notes will still reference them; they just won't be versioned.
 # 70 Attachments/
+
+# Large IS media: lecture audio/video stays on the hub, not in GitHub.
+# (GitHub rejects files over 100 MB; a 123 MB lecture MP3 is in
+# .tools/cache/muni/media/ instead.)
+70 Attachments/**/*.mp3
+70 Attachments/**/*.mp4
+70 Attachments/**/*.wav
+70 Attachments/**/*.video5

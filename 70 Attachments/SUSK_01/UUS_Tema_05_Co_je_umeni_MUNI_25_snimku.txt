@@ -1,0 +1,532 @@
+FILOZOFICKÁ FAKULTA MASARYKOVY UNIVERZITY · SEMESTRÁLNÍ KURZ
+ÚVOD DO UMĚNOVĚDNÝCH STUDIÍ
+Téma 5: Co je umění?
+Od antické techné přes analytickou estetiku a sociologii až po generativní AI
+Společný propedeutický základ pro programy: Sdružená uměnovědná studia (SUS) & Teorie interaktivních médií (TIM)
+Vyučující: doc. PhDr. Mikuláš Bek, Ph.D.
+VÝSTUPY Z UČENÍ DLE SYLABU V IS MU
+Co budete po dnešní přednášce umět?
+1. Historická proměnlivost
+• Vysvětlit, jak se měnil pojem
+umění od antické dovednosti
+(techné) přes osvícenská „Krásná
+umění“ (Beaux-Arts) až po
+současnost.
+• Rozlišit klasifikační (popisné) a
+hodnotící užití slova „umění“.
+2. Filozofické definice
+• Rozlišit esencialistické (hledající
+jednu podstatu) a antiesencialistické
+definice umění (Wittgenstein,
+Weitz).
+• Popsat institucionální teorii umění
+(Danto, Dickie) a kriticky ji
+zhodnotit.
+3. Sociologie & Nová média
+• Porovnat sociologický pojem
+„uměleckého pole“ (Bourdieu) s
+pojmem „světa umění“ (Becker).
+• Aplikovat tyto teorie na hraniční
+případy včetně generativní AI (pro
+obor TIM).
+AKTIVIZAČNÍ ROZCVIČKA DO PLÉNA
+K zamyšlení: Co mají tyto jevy společného?
+„Proč všechny následující výtvory označujeme slovem ‚umění‘, přestože nesdílejí žádnou viditelnou fyzickou vlastnost, materiál
+ani účel?“
+1. Sofoklova Antigona
+Nábožensko-občanský rituál
+v Athénách (5. stol. př. n. l.).
+2. Středověký relikviář
+Kultovní chrámový předmět
+se zlatem a ostatky (12. stol.).
+3. Sixtinská madona
+Raffaelova renesanční oltářní
+malba (1512).
+4. Beethovenova 5.
+symfonie
+Autonomní hudební skladba
+pro orchestr (1808).
+5. Duchampova Fontána
+Průmyslový porcelánový
+pisoár v galerii (1917).
+6. John Cage: 4'33"
+Čtyři a půl minuty ticha v
+koncertním sále (1952).
+7. Maorský válečný štít
+Domorodý artefakt
+vyvolávající strach u
+nepřítele.
+8. Obraz z Midjourney
+Théâtre D'opéra Spatial,
+vygenerováno AI (2022).
+METODOLOGICKÝ ÚVOD
+Dvě základní rozlišení: Popis vs. Hodnota
+1. Klasifikační vs. Hodnotící pojem
+Klasifikační (deskriptivní) užití
+Říká pouze to, že předmět patří do kategorie umění (vedle
+vědy, sportu či průmyslu), bez ohledu na kvalitu.
+Příklad: „Toto je špatné umění.“ (logicky platná věta)
+Hodnotící (normativní) užití
+Slovo „umění“ používáme jako pochvalu. Předmět hodnotíme
+podle jeho estetické kvality.
+Příklad: „Tohle je skutečné umění!“
+2. Jak hledáme definici? (Podmínky)
+Výčet (Extenze pojmu)
+Vyjmenujeme jednotlivé druhy (malířství, hudba, divadlo...).
+Limit: Nevysvětluje však, PROČ tam dané dílo patří.
+Podstata (Intenze / Reálná definice)
+Hledání nutných a postačujících podmínek.
+Vlastnosti, které má KAŽDÉ umělecké dílo a NIC JINÉHO než
+umělecké dílo.
+ETYMOLOGIE A HISTORICKÁ PAMĚŤ JAZYKA
+Od řemeslné dovednosti k „vrstvám“ dnešního pojmu
+Dvě jazykové větvě v evropských jazycích
+• Řecko-latinská větev (Pravidlo, skládání, řemeslo)
+Řecké τέχνη [techné] → latinské ars → angl. art, fr. l'art, it.
+l'arte.
+• Germánsko-slovanská větev (Znalost, schopnost)
+Německé die Kunst (od slovesa können – umět, znát).
+• České umění & polské sztuka
+České umění (um – rozum, dovednost) a polské sztuka (z
+něm. Stück – mistrovský kus v cechu).
+“Archeologie” pojmu umění
+Geologické vrstvy (sedimenty) platící v kultuře současně:
+4. Vrstva (20.–21. stol.)
+Koncept, instituce (Artworld) a média.
+3. Vrstva (19. stol.)
+Romantický génius a výraz emocí.
+2. Vrstva (18. stol.)
+Krásná umění (Beaux-Arts) a vkus.
+1. Podloží (Antika / Středověk)
+Řemeslná zručnost (techné / ars).
+BLOK I: PŘEDMODERNÍ JEDNOTA TVORBY (TATARKIEWICZ)
+Antické Řecko: Proč sochař patřil k ševcům a básník k věštcům?
+Techné (τέχνη) – Racionální dovednost
+• Jakákoli lidská činnost založená na znalosti pravidel a
+naučitelné metodě (nerozlišovala mezi řemeslem, vědou a
+výtvarným uměním).
+• Kdo sem patřil: Sochař a malíř patřili do stejné kategorie
+jako tesař, švec, lékař či geometr. Protože pracovali rukama
+v dílně, šlo o společensky nižší činnost.
+Músiké (μουσική) – Božská inspirace
+• Poezie, hudba a tanec (umění chráněná Múzami) vůbec
+nepatřily pod pojem techné!
+• Básník (Homér) netvořil podle naučených řemeslných
+pravidel, ale v posvátném vytržení (enthusiasmos) jako
+mluvčí bohů.
+Dvojí antické pojetí mimésis (nápodoby): Platón – malíř tvoří jen „stín stínu“ (kopii hmotné věci, která je sama kopií věčné Ideje). ×
+Aristotelés (Poetika) – umění zobrazuje to, „co by se mohlo stát“, a přináší očistu emocí (katharsis).
+BLOK I: CESTA K EMANCIPACI VÝTVARNÉHO UMĚLCE
+Od středověkého řemeslníka k renesančnímu učenci
+1. Středověk: Svobodná vs. Mechanická
+umění
+• 7 svobodných umění (Artes liberales):
+Čistě teoretické disciplíny pro vzdělance (gramatika,
+rétorika, logika, aritmetika, geometrie, astronomie a
+musica jako matematická teorie harmonie).
+• skupina mechanických umění (Artes mechanicae):
+Fyzická řemesla (tkalcovství, stavitelství,
+zemědělství...). Malířství, sochařství a architektura patřily
+sem – umělec byl řemeslníkem v cechu!
+2. Renesance (15.–16. stol.): Věda a Disegno
+• Alberti & Leonardo da Vinci:
+Malířství není pouhá práce rukou, ale „věc ducha/mysli“
+(cosa mentale), protože vyžaduje matematickou
+perspektivu, optiku a anatomii.
+• Giorgio Vasari a pojem Disegno (1550):
+Pojem Arti del disegno (umění kresby a duchovního
+rozvrhu) poprvé spojil malířství, sochařství a architekturu.
+Vznikají první Akademie (1563) a kult génia.
+BLOK II: ZROD MODERNÍHO SYSTÉMU UMĚNÍ (18. STOLETÍ)
+Rok 1746: Charles Batteux a kánon pěti Beaux-Arts
+1. Charles Batteux (1746) – Sjednocení 5
+umění
+• Traktát Les Beaux-Arts réduits à un même principe
+(Krásná umění převedená na jediný princip, Paříž 1746).
+• Poprvé v dějinách vyčleňuje skupinu 5 „krásných umění
+“ (Beaux-Arts / Fine Arts):
+1. Malířství, 2. Sochařství, 3. Hudba, 4. Poezie, 5. Tanec
+(a smíšené: architektura a rétorika).
+• Společným principem již není řemeslný užitek, ale
+estetická libost a krása.
+2. Filozofická a institucionální opora
+• Baumgarten (1750) & Kant (1790):
+Zrod estetiky jako samostatné disciplíny; umění je
+sférou bezzájmového zalíbení a autonomie.
+• Nové měšťanské instituce 18. století:
+Veřejná muzea (Louvre 1793), veřejné koncertní síně,
+salony, umělecká kritika a autorské právo.
+• Z množného čísla „různá umění (řemesla)“ se stává
+jednotné „Umění“ (Art / die Kunst).
+BLOK II: METODOLOGICKÁ POLEMIKA V UMĚNOVĚDĚ
+Bylo „Umění“ vynalezeno až v osvícenství?
+Teze diskontinuity („Vynález umění v 18. stol.“)
+• Paul Oskar Kristeller (1951) & Larry Shiner (The Invention
+of Art, 2001):
+• Moderní pojem „Umění“ (jako autonomní sféra génia
+oddělená od řemesla a každodenního života) před 18.
+stoletím neexistoval.
+• Nazývat řeckou vázu, středověkou ikonu či africkou masku
+„uměním“ je historický anachronismus.
+Teze kontinuity (Kritika Shinera a Kristellera)
+• James I. Porter (2009) & Denis Dutton (The Art Instinct,
+2008):
+• Ačkoliv se v 18. století změnilo slovo a vznikla muzea,
+samotná lidská potřeba estetického ztvárnění, obdiv k formě
+a vědomí příbuznosti poezie, malby a hudby existovaly už v
+antice a napříč kulturami.
+Syntéza pro uměnovědná studia: Estetická citlivost je sice nadčasová (kontinuita), ale institucionální oddělení „vysokého Umění“ od
+„pouhého řemesla“ je skutečně historickým konstruktem osvícenské Evropy (diskontinuita).
+BLOK II: ESENCIALISTICKÉ DEFINICE UMĚNÍ (PŘED ROKEM 1950)
+Tři tradiční odpovědi na otázku „Co je podstatou umění?“
+1. Reprezentace (Mimésis)
+• Podstata: Umění je nápodobou či
+zobrazením vnější reality (Platón,
+Aristotelés, Batteux).
+• Kde selhává: Nedokáže vysvětlit
+abstraktní malířství (Kandinskij,
+Mondrian), instrumentální hudbu
+beze slov ani architekturu.
+2. Exprese (Výraz emocí)
+• Podstata: Umění je vyjádřením a
+přenosem vnitřních citů autora na
+diváka (L. N. Tolstoj: Co je umění?,
+1897; B. Croce).
+• Kde selhává: Mnohá díla vznikla
+chladnou kalkulací, algoritmem či
+náhodou bez emocí tvůrce.
+3. Formalismus (Forma)
+• Podstata: Podstatou díla není
+příběh, ale „významná forma“
+(significant form) – souhra linií,
+barev a tvarů vyvolávající estetickou
+emoci (Clive Bell: Art, 1914).
+• Kde selhává: Definice kruhem +
+selhává u readymades.
+BLOK III: KRIZE POJMU UMĚNÍ VE 20. STOLETÍ
+Když oko ani ucho nepozná rozdíl: Anomálie avantgardy
+Marcel Duchamp: Fontána
+(1917)
+• Sériově vyrobený porcelánový pisoár
+zakoupený v železářství, otočený o 90
+stupňů, podepsaný „R. Mutt 1917“ a
+poslaný na výstavu v New Yorku.
+• Pojem readymade: hotový průmyslový
+předmět vyňatý z praktického provozu.
+Andy Warhol: Brillo Boxes
+(1964)
+• Dřevěné sítotiskové repliky kartonových
+krabic na drátěnky Brillo vystavené v
+newyorské galerii.
+• Vizuálně jsou k nerozeznání od obyčejných
+krabic ve skladu supermarketu.
+John Cage: 4'33" (1952)
+• Klavírista sedí u klavíru a po dobu 4
+minut a 33 sekund nezahraje jediný tón;
+obsahem skladby jsou náhodné zvuky v
+sále.
+Klíčová otázka:
+Pokud dílo vypadá či zní stejně jako běžná
+věc, v čem pak spočívá podstata umění?
+BLOK III: ANALYTICKÁ ESTETIKA – SKEPTICKÝ OBRAT (50. LÉTA)
+Morris Weitz: Proč umění vůbec nelze definovat?
+1. L. Wittgenstein: Rodinné podobnosti
+(1953)
+• Ve Filosofických zkoumáních ukázal, že mnohé pojmy
+nemají jednu společnou podstatu (esenci).
+• Příklad se slovem „hra“ (Spiel / game): Co jednoho mají
+společného šachy, fotbal, ruleta, pasiáns a házení míčem
+o zeď? Nic jednoho společného!
+• Spojuje je jen překrývající se síť podobností – tzv.
+rodinné podobnosti (family resemblances), jako když se
+členové rodiny podobají nosem či chůzí.
+2. M. Weitz: Umění jako „otevřený pojem“
+(1956)
+• Studie „The Role of Theory in Aesthetics“ / „Role teorie
+v estetice“ (1956, česky v čítance Co je umění?, 2010).
+• Hlavní teze (Antiesencialismus): Umění nemá žádnou
+neměnnou podstatu. Je to otevřený pojem (open
+concept), jehož hranice se neustále rozšiřují.
+• Argument z tvořivosti: Uzavřít umění do pevné definice
+by zlikvidovalo samotnou podmínku umělecké kreativity a
+inovace.
+BLOK III: OBRAT K NEZJEVNÝM VZTAHŮM (MANDELBAUM 1965)
+Proč rodinné podobnosti nestačí? Od oka ke kontextu
+Maurice Mandelbaum (1965): Co spojuje rodinu?
+„Family Resemblances and Generalizations Concerning the Arts“
+(American Philosophical Quarterly 2, č. 3, 1965, s. 219–228)
+• Mandelbaum odhalil slabinu Weitzova argumentu: Když
+mluvíme o skutečné rodinné podobnosti, nejde přece o
+náhodnou shodu tvaru nosu u cizích lidí na ulici!
+• Členy rodiny spojuje neviditelné genetické pouto společného
+původu (relační vlastnost, kterou pouhým okem na fotografii
+nevidíme).
+Důkaz z pisoáru a obrat k relačním vlastnostem
+• Kdyby umění fungovalo jen na základě viditelných
+podobností, pak by Duchampova Fontána měla mnohem
+silnější „rodinnou podobnost“ s tisíci pisoáry v železářství
+než s Monou Lisou!
+• Závěr: Umění nelze definovat tím, jak vypadá (smyslově),
+ale tím, v jakých neviditelných vztazích (kontextu) se
+nachází.
+Východisko pro novou generaci definic: Selhání smyslových vlastností -> Hledání NEVIDITELNÉHO KONTEXTU: 1. Teoretický svět
+umění (Danto) · 2. Instituce (Dickie) · 3. Historická návaznost (Levinson).
+BLOK III: FILOZOFIE SVĚTA UMĚNÍ (DANTO 1964 / 1981)
+Arthur C. Danto: Co odlišuje dílo od „pouhé věci“?
+1. Esej „Svět umění“ (The Artworld, 1964)
+• Inspirováno výstavou Warholových krabic Brillo v New
+Yorku roku 1964.
+• Slavný citát:
+„Vidět něco jako umění vyžaduje něco, co oko nemůže
+zahlédnout – atmosféru umělecké teorie, znalost dějin
+umění: svět umění (Artworld).“
+• Bez znalosti dějin a teorie umění je krabice Brillo jen
+kartonem; teprve teoretický kontext z ní činí umění.
+2. Dvě podmínky uměleckého díla (1981)
+• Kniha „The Transfiguration of the Commonplace“
+(1981).
+• Co povyšuje „pouhou reálnou věc“ (mere real thing) na
+umělecké dílo?
+• 1. O-něčem-ost (Aboutness):
+Umělecké dílo je vždy O NĚČEM – nese myšlenku,
+postoj či metaforu (zatímco běžná krabice ve skladu není
+„o ničem“).
+• 2. Ztělesnění významu (Embodiment):
+Dílo svůj význam materiálně zpřítomňuje ve své formě a
+vyžaduje interpretaci.
+BLOK III: MYŠLENKOVÝ EXPERIMENT (DANTO 1981)
+Dantova galerie: 9 totožných pláten, 9 různých ontologií
+1. Přechod Rudého moře
+Historický obraz: Izraelité již přešli a
+Egypťané se právě utopili.
+2. Kierkegaardova nálada
+Psychologický portrét filozofova vnitřního
+rozpoložení.
+3. Rudé náměstí
+Vtipné moskevské krajinářské zátiší.
+4. Červený čtverec
+Minimalistická geometrická kompozice.
+5. Nirvána
+Metafyzická malba inspirovaná
+buddhismem.
+6. Červený ubrus
+Expresivní zátiší namalované učedníkem
+H. Matisse.
+7. Giorgioneho podklad [x]
+NENÍ DÍLO! Mistr natřel podklad a zemřel
+dřív, než začal malovat.
+8. Vzorek barvy [x]
+NENÍ DÍLO! Pouhé natřené plátno z
+obchodu (věc bez aboutness).
+9. Bez názvu [✓]
+JE DÍLO! Natřeno umělcem „J.“ jako
+ironický protest proti světu umění.
+BLOK III: PROCEDURÁLNÍ OBRAT V ESTETICE (DICKIE)
+George Dickie: Umění jako udělený institucionální status
+1. Klasická institucionální definice (1974)
+• Kniha: Art and the Aesthetic: An Institutional Analysis
+(1974)
+• Dickie přetvořil Dantův pojem Artworld v konkrétní
+společenskou instituci.
+• Definice (1974): Umělecké dílo v klasifikačním smyslu
+je:
+1. Artefakt (výsledek lidské práce nebo vyčlenění z
+přírody),
+2. Jemuž určitá osoba či osoby jednající jménem
+společenské instituce (světa umění) udělily status
+kandidáta na ocenění (candidate for appreciation).
+2. Pozdější úprava: Umělecký kruh (1984)
+• Protože „svět umění“ není úřad s razítkem, Dickie v
+knize The Art Circle (1984) definici upravil:
+• Umělecké dílo je artefakt vytvořený umělcem proto, aby
+byl předložen připravenému publiku světa umění.
+• Umělec, dílo, publikum a svět umění se navzájem
+podmiňují v uzavřeném sociálním kruhu.
+BLOK III: KRITICKÉ ZHODNOCENÍ INSTITUCIONÁLNÍ TEORIE
+Tři hlavní námitky proti Dickieho teorii
+1. Definice kruhem & 2. Wollheimovo dilema
+• Definice kruhem (Circulus vitiosus):
+Co je dílo? To, co předloží umělec světu umění. A kdo je
+umělec? Ten, kdo tvoří díla ve světě umění. Definice
+vysvětluje neznámé neznámým.
+• Wollheimovo dilema (Richard Wollheim):
+Spis: Art and Its Objects (2. vydání, 1980)
+Mají zástupci světa umění pro udělení statusu umění nějaké
+věcné důvody, nebo ne?
+– Pokud ANO: pak dělají z věci umění tyto důvody (a ne
+instituce!).
+– Pokud NE: pak je umění jen nesmyslnou svévolí.
+3. Osamělý tvůrce & Historická alternativa
+• Problém osamělého tvůrce:
+Pokud trosečník na pustém ostrově nebo pravěký člověk
+před vznikem galerií vyřeže sošku, podle Dickieho by to
+nebylo umění!
+• Jerrold Levinson (Historická definice):
+„Defining Art Historically“ (British Journal of Aesthetics, 1979)
+Nepotřebujeme instituci; uměním je věc, kterou tvůrce
+vážně zamýšlí k tomu, aby byla vnímána způsobem, jakým
+byla vnímána dřívější umělecká díla v historii.
+BLOK IV: SOCIOLOGICKÉ POJETÍ UMĚNÍ II (BECKER 1982)
+Howard S. Becker: Umění jako kolektivní síť a dělba práce
+1. Umění jako kolektivní činnost (Art Worlds)
+• Americký sociolog Howard S. Becker v knize Art Worlds
+(1982) boří romantický mýtus osamělého génia.
+• Ústřední teze:
+Žádné umělecké dílo nevzniká v izolaci; umění je vždy
+kolektivní aktivitou založenou na husté síti spolupráce a
+dělby práce.
+2. Podpůrný personál a umělecké konvence
+• Podpůrný personál (Support Personnel):
+Aby vznikl film, divadlo, koncert či videohra, musí kromě
+„autora“ spolupracovat stovky lidí (výrobci nástrojů, barev
+a softwaru, zvukaři, střihači, redaktoři, kustodi i
+publikum).
+• Umělecké konvence:
+Sdílené dohody a standardy (notopis, ladění, délka filmu
+90–120 min, ovládání her WASD), které umožňují
+efektivní spolupráci.
+BLOK IV: SOCIOLOGICKÉ POJETÍ UMĚNÍ I (BOURDIEU 1992)
+Pierre Bourdieu: Umělecké pole jako aréna boje o moc
+1. Umělecké pole a boj o definici umění
+• Kniha Pravidla umění (orig. Les Règles de l'art, 1992;
+česky 2010).
+• Umění není klidnou rodinou, ale bitevním či sportovním
+polem, v němž aktéři (umělci, kritici, kurátoři, profesoři)
+bojují o monopol na legitimní definici umění (kdo je a kdo
+není skutečný umělec).
+• Symbolický kapitál: Prestiž, uznání a „posvěcení“.
+• Illusio: Sdílená víra všech hráčů, že tento boj o umění
+má hluboký smysl.
+2. Dva protipóly uměleckého pole
+• Autonomní pól („Čisté umění“ / Umění pro umění):
+Tvorba pro znalce a kolegy; pohrdání komercí
+(komerční neúspěch je zde naopak znakem umělecké
+čistoty a budoucí slávy – např. avantgarda, poezie).
+• Heteronomní pól (Komerční trh):
+Tvorba podřízená masovému publiku, sledovanosti a
+rychlému finančnímu zisku (bestsellery, komerční pop).
+BLOK IV: SROVNÁVACÍ MATICE
+Tři pohledy na „svět / pole umění“: Filozofie vs. Sociologie
+1. Danto & Dickie (Artworld)
+• Obor: Analytická filozofie umění.
+• Otázka: Co dělá z běžné věci
+umělecké dílo?
+• Princip: Teorie a procedura
+(udělení statusu kandidáta na
+ocenění).
+• Metafora: Křest / soudní síň
+(rozhodnutí o statusu předmětu).
+2. H. S. Becker (Art Worlds)
+• Obor: Sociologie práce a
+interakce.
+• Otázka: Jak lidé společně vyrábějí
+a provozují to, čemu říkají umění?
+• Princip: Spolupráce (kooperace),
+dělba práce, podpůrný personál a
+konvence.
+• Metafora: Filmový štáb / orchestr
+(síť spolupracovníků).
+3. P. Bourdieu (Umělecké
+pole)
+• Obor: Kritická sociologie kultury a
+moci.
+• Otázka: Kdo má ve společnosti
+moc rozhodovat, co je legitimní
+umění?
+• Princip: Konflikt a boj o symbolický
+kapitál a prestiž.
+• Metafora: Bitevní / sportovní pole
+(zápas o dominanci).
+BLOK V: FUNKČNÍ A PLURALISTICKÝ OBRAT
+Když nestačí jedna podmínka: Funkce a klastr znaků
+1. Nelson Goodman (1968): „Kdy je umění?“
+Bibliografie: Languages of Art (1968) / stať „When is Art?“ in: Ways of
+Worldmaking (1978; česky Způsoby tvorby světa, 1996)
+• Místo otázky „Co je umění?“ se ptejme: „Kdy je umění?“
+(When is art?)
+• Příklad s kamenem: Kámen na silnici není uměním, když
+po něm jedou auta. Když ho ale vystavíme v galerii a
+pozorujeme jeho tvar a strukturu, funguje jako umělecký
+symbol.
+• Souvislost: 1936 Jan Mukařovský (Téma 3 – estetická
+funkce a funkční posun)!
+2. Berys Gaut (2000): Klastrový pojem umění
+Bibliografie: „'Art' as a Cluster Concept“ (in: Noel Carroll (ed.): The
+Theories of Art Today, Madison: University of Wisconsin Press, 2000)
+• Umění dnes nedefinuje jedna podmínka, ale klastr (trs) cca
+10 typických znaků:
+• Patří sem: estetické kvality, výraz emocí, intelektuální
+výzva, komplexní forma, originalita, řemeslná zručnost,
+autorský záměr, příslušnost k uměleckému druhu.
+• Pravidlo: Žádný znak není nutný vždy, ale splnění několika
+z nich stačí k tomu, aby šlo o umění.
+BLOK V: DIGITÁLNÍ OBRAT A UMĚLÁ INTELIGENCE (PRO PROGRAM TIM)
+Když tvoří algoritmus: Je výstup generativní AI uměním?
+Krize intencionality: Všechny moderní teorie (Dantovo aboutness, Levinsonův záměr, autorské právo) předpokládaly, že za dílem
+stojí vědomý lidský záměr. Generativní AI (Midjourney, DALL-E, Suno) tento předpoklad boří.
+1. Kauza Jason Allen (2022)
+• Obraz Théâtre D'opéra Spatial z
+Midjourney vyhrál soutěž v Coloradu.
+• Allen zadal 624 úprav promptu,
+přesto mu úřad odmítl přiznat
+autorské právo pro absenci přímé
+lidské kontroly nad obrazem.
+2. Zarya of the Dawn (2023)
+• Americký úřad (USCO) rozhodl, že
+člověku patří autorské právo za text
+a celkové uspořádání komiksu,
+nikoliv za samotné obrázky z
+Midjourney (algoritmus je „černá
+skříňka“).
+3. Městský soud v Praze
+(2023)
+• První rozsudek v kontinentální
+Evropě (kauza DALL-E): Obrázek
+vygenerovaný AI není autorským
+dílem, protože zákon vyžaduje tvůrčí
+činnost člověka (fyzické osoby).
+SHRNUTÍ LEKCE A PŘÍPRAVA KE ZKOUŠCE
+Glosář klíčových pojmů a kontrolní otázky
+Historie & Analytická estetika I
+• Techné / Ars: Předmoderní pojem pro pravidly řízenou
+dovednost (nerozlišoval řemeslo, vědu a výtvarné umění).
+• Krásná umění (Beaux-Arts): Systém 5 autonomních umění
+ustavený v 18. století (Batteux 1746; Kristeller 1951).
+• Esencialismus vs. Antiesencialismus: Spor o to, zda má
+umění jednu neměnnou podstatu (nutné a postačující
+podmínky).
+• Otevřený pojem & Rodinné podobnosti: Koncept M. Weitze
+(1956) dle Wittgensteina: umění spojuje síť překrývajících se
+podobností.
+Analytická estetika II & Sociologie
+• Svět umění (Artworld – Danto, 1964): Teoreticko-historický
+kontext, díky němuž má dílo význam (aboutness) a
+ztělesnění (embodiment).
+• Institucionální definice (Dickie, 1974): Dílem je artefakt,
+jemuž zástupci instituce světa umění udělili status kandidáta
+na ocenění.
+• Umělecké pole (Bourdieu, 1992): Sociální prostor
+mocenského boje o symbolický kapitál a monopol na definici
+umění.
+• Světy umění (Becker, 1982): Kooperativní síť dělby práce,
+konvencí a podpůrného personálu.
+Kontrolní otázky ke zkoušce: 1. Proč Weitz tvrdí, že umění je „otevřený pojem“, a co mu vytkl Mandelbaum? · 2. Vysvětlete
+Wollheimovo dilema u institucionální teorie. · 3. V čem se liší Beckerův „svět umění“ od Bourdieuova „uměleckého pole“?
+STUDIJNÍ OPORA V IS MU · ZDROJE KE STUDIU
+Co číst dál? Povinná a doporučená literatura
+1. Povinná četba
+• Jan Mukařovský: Umění, in: Studie I., Brno 2000, s.
+185–207.
+• Jaroslav Volek: Základy obecné teorie umění. Praha
+1968, s. 7–23.
+2. Doporučená rozšiřující literatura
+• ZAHRÁDKA, Pavel: „Definice umění“. In: Estetika na
+přelomu milénia. Brno: Barrister & Principal, 2010, s.
+13–36 (nejpřehlednější český úvod do celé dnešní
+přednášky).
+• CIPORANOV, Denis – KULKA, Tomáš (eds.): Co je
+umění? Texty angloamerické estetiky 20. století. Červený
+Kostelec: Pavel Mervart, 2010 (vybrané studie Weitze,
+Danta a Dickieho).
+• TATARKIEWICZ, Władysław: Dejiny estetiky I (kapitola
+o antickém pojmu umění).

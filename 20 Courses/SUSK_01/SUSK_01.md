@@ -1,0 +1,33 @@
+---
+type: course
+status: active
+created: 2026-11-13
+updated: 2026-11-13
+lang: cs
+semester: MU S1
+course: SUSK_01
+credits: 6
+completion: zk
+tags: [muni, course]
+---
+
+# SUSK_01 — Úvod do uměnovědných studií
+
+**FF MU · B-INME (kombinované studium) · podzim 2026**
+**Kredity:** 6 · **Ukončení:** zk · **Rozsah:** 2/0/0.
+**Vyučující:** doc. PhDr. Mikuláš Bek, Ph.D. (přednášející)
+**Rozvrh:** Pá 18. 9. 15:00–16:40 N51 , Pá 16. 10. 15:00–16:40 N51 , Pá 13. 11. 15:00–16:40 N51 , Pá 11. 12. 15:00–16:40 N51
+**IS:** [karta předmětu](https://is.muni.cz/auth/predmet/phil/podzim2026/SUSK_01)
+
+## Anotace
+Cílem předmětu je představit základní pojmy, koncepty, autory a literaturu věd o umění a kultuře, a vytvořit tak terminologický a znalostní základ, který bude dále rozvíjen při studiu dalších předmětů pojednávajících o dílčích tématech z oblasti věd o umění a kultuře.
+
+## Požadavky na ukončení
+Test a průběžně vypracované úkoly.
+
+## Témata
+1. Uměnovědná studia 2. Estetický soud 3. Estetická funkce 4. Co je umění? 5. Co je umělecké dílo? 6. Umělecké dílo jako znak 7. Umělecká kritika 8. Co je vkus? 9. Co je kultura? 10. Masová kultura 11. Populární kultura 12. Postmoderní kultura
+
+## Materiály
+
+V `70 Attachments/SUSK_01/` je **70 souborů** (49,1 MB). Úplný seznam: [[SUSK_01 - materiály]].

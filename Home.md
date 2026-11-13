@@ -13,6 +13,8 @@ tags: [home]
 
 Šest předmětů, šest zkoušek, nula zápočtů. Tenhle semestr váží víc než oba předchozí dohromady — a je to první semestr, kde se potkávají účetnictví, daně, statistika a makroekonomie v jednom období.
 
+**Druhé studium:** [[MU S1 - ZS 2026-27]] — FF MU, B-INME (kombinované), 1. semestr, 5 předmětů / 26 kr. Materiály v `70 Attachments/`.
+
 ## Nejbližší termíny
 
 | Datum | Co | Předmět |

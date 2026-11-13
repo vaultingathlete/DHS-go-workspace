@@ -1,0 +1,618 @@
+ÚVOD DO UMĚNOVĚDNÝCH STUDIÍ
+Téma 8: Co je kultura?
+Od orby půdy a kulturních epoch k sémiotickým sítím a digitálním světům
+Společný propedeutický základ pro programy SUS a TIM · Filozofická fakulta Masarykovy univerzity
+VÝSTUPY Z UČENÍ DLE BLOOMOVY TAXONOMIE
+Cíle lekce: Co budete po dnešní přednášce znát a umět?
+1. ROZLIŠIT
+• Zásadní rozdíly mezi axiologickým
+(hodnotícím) a globálním
+antropologickým pojetím kultury.
+• Tři gnozeologické roviny výzkumu
+kultury (generická, distributivní a
+individuální dle D. G.
+Mandelbauma).
+2. VYSVĚTLIT
+• Kulturní historii: Kulturepoche u J.
+Burckhardta, hru u J. Huizingy a
+kulturní překlad u P. Burkeho.
+• Klíčová paradigmata:
+Evolucionismus,
+konfiguracionismus, Lévi-Straussův
+strukturalismus a Eliasův proces
+civilizace.
+3. ANALYZOVAT
+• Umělecké artefakty a tělesné
+praktiky optikou binárních opozic a
+posunu prahu studu.
+• Fenomény digitální a participativní
+kultury (remix, software, algoritmy
+pro obor TIM).
+STRUKTURA VÝKLADU
+Pět paradigmatických bloků přednášky
+BLOK I: SÉMANTICKÁ ARCHEOLOGIE & TYPOLOGIE
+• Od orby půdy (agri cultura) k orubě ducha (Cicero)
+• Zlom osvícenství: Pufendorf a Herder
+• Axiologické vs. globální antropologické pojetí; 3 roviny výzkumu
+BLOK II: KULTURA V KULTURNÍ HISTORII
+• Jacob Burckhardt: Objev kulturní epochy (Kulturepoche)
+• Johan Huizinga: Životní formy a kultura jako hra (Homo Ludens)
+• Peter Burke: Nová kulturní historie, lidová kultura a hybridita
+• Škola Annales, Čeněk Zíbrt a mikrohistorie
+BLOK III: ANTROPOLOGIE &
+EXKURZY
+• E. B. Tylor a inventura Kroeber–Kluckhohn
+• EXKURZ I: Evolucionismus (Tylor, Morgan,
+Frazer)
+• Boasovský zlom a EXKURZ II:
+Konfiguracionismus (Benedictová)
+BLOK IV: STRUKTURA & SÉMIOTIKA
+• EXKURZ III: Claude Lévi-Strauss a binární
+opozice
+• Clifford Geertz (sítě významů) a Jurij Lotman
+(sémiosféra)
+BLOK V: SPOLEČNOST, MOC &
+MEDIA
+• EXKURZ IV: Norbert Elias (Kultur vs.
+Zivilisation, sociogeneze a psychogeneze)
+• CCCS (Williams, Hall) a digitální kultura pro
+obor TIM
+SÉMANTICKÁ ARCHEOLOGIE I: ANTIKA A METAFORA
+Rané dějiny pojmu: Agri cultura a Cultura animi
+Původní zemědělský význam
+● Latinské sloveso colere, colo, colui, cultum =
+obdělávat, pěstovat, pečovat, uctívat.
+● Agri cultura = obdělávání polní půdy; agrotechnický
+zásah lidské práce do divoké přírody.
+● Zušlechťování toho, co by jinak zůstalo plané.
+● Spřízněný kořen: CULTUS (náboženský kult, péče o
+vztah k božstvům).
+Metaforický přenos: Cultura animi
+● Marcus Tullius Cicero: Tusculanae Disputationes
+(Tuskulské hovory, 45 př. n. l.).
+● „Cultura autem animi philosophia est...“ (Kulturou ducha
+je pak filozofie).
+● Výchova a vzdělání jako orba lidské mysli: duše bez
+péče zaroste plevelem neřestí.
+● Humanistický ideál kultivace člověka k lidskosti
+(humanitas).
+ZÁKLADNÍ DŮSLEDEK: Již v antice pojem získává SELEKTIVNÍ A AXIOLOGICKOU funkci – odlišuje kultivovaného
+občana od „barbara“ či nevzdělance.
+SÉMANTICKÁ ARCHEOLOGIE II: OSVÍCENSKÝ ZLOM
+Sekularizace pojmu: Samuel von Pufendorf a Johann Gottfried Herder
+Samuel von Pufendorf (1632–1694)
+● De jure naturae et gentium (Osm knih o právu přirozeném a
+mezinárodním, 1672).
+● První osamostatnění substantiva CULTURA bez genitivního
+přívlastku (dříve jen cultura agri).
+● Vymezení fundamentální dichotomie:
+○ Status naturalis (přirozený stav divoké přírody)
+○ Status culturalis (společenský stav regulovaný
+mravností a smlouvou).
+Johann Gottfried Herder (1744–1803)
+● Ideen zur Philosophie der Geschichte der Menschheit
+(1784–1791; srov. též spis z roku 1774).
+● Člověk jako Mängelwesen (bytost s biologickým
+nedostatkem) kompenzující limity kulturou.
+● Jazyk a tradice jako druhotná biologická výbava lidstva.
+● Odmítnutí etnocentrismu: Neexistují nekulturní národy,
+každý národ má svou specifickou kulturu.
+EPISTEMOLOGICKÝ ZLOM: Přechod od singuláru (jediná univerzální Kultura rozumu) k plurálu (partikulární KULTURY
+v čase a prostoru).
+TYPOLOGIE POJMU VE SPOLEČENSKÝCH VĚDÁCH
+Axiologické (hodnotící) vs. Globální antropologické pojetí
+1. Axiologické pojetí (Normativní)
+● Výrazně selektivní a hodnotící pohled vycházející z
+humanismu.
+● Zahrnuje pouze sféru POZITIVNÍCH hodnot lidského
+ducha (umění, věda, morálka).
+● Vylučuje všednost, utilitární techniku a zlo: válka,
+zločin či kýč jsou chápány jako „nekultura“ a
+barbarství.
+2. Globální antropologické pojetí
+● Empirické, deskriptivní a hodnotově neutrální pojetí.
+● Souhrn všech nadbiologických mechanismů, jimiž se
+člověk adaptuje k vnějšímu prostředí.
+● Zahrnuje symfonii i sekeru, posvátný rituál, zákony,
+technologie i kulinářská tabu.
+ČTYŘI FORMY MANIFESTACE GLOBÁLNÍ KULTURY (Václav Soukup: Přehled antropologických teorií kultury, 2000):
+1. ARTEFAKTY
+(výtvory)
+2. REGULATIVY
+(normy, tabu)
+3. IDEJE
+(vědění, mýty)
+4. INSTITUCE
+(rodina, soud, škola)
+GNOZEOLOGICKÉ ROVINY VÝZKUMU
+Tři úrovně analýzy kultury (David G. Mandelbaum)
+1. MAKROÚROVEŇ: Generická
+kultura
+• Atributivní rovina: Kultura jako rodový znak
+druhu Homo sapiens (z lat. genus).
+• Hranice mezi přírodním (biologickým) a
+nadbiologickým způsobem bytí.
+• Schopnost symbolizace, artikulované řeči
+a transmisivní mimotělní paměti.
+2. MEZOÚROVEŇ: Distributivní
+kultura
+• Pluralita konkrétních sociokulturních
+systémů v čase a prostoru.
+• Kultura inuitská, barokní, japonská, ale i
+punková subkultura či komunita modderů.
+• Uplatnění principu kulturního pluralismu a
+metodologického relativismu.
+3. MIKROÚROVEŇ: Individuální
+kultura
+• Kultura internalizovaná v konkrétním
+jedinci.
+• Procesy socializace a enkulturace
+(vrůstání do kulturního kánonu).
+• Tělesný habitus, osobní styl a individuální
+tvořivá apropriace světa.
+BIBLIOGRAFICKÝ ODKAZ
+MANDELBAUM, David G. (1953): On the Study of Culture. In: American Anthropologist, roč. 55, č. 2, s. 174–187.
+KULTURNÍ HISTORIE I: JACOB BURCKHARDT
+Objev kulturní epochy: Jacob Burckhardt (1818–1897)
+Die Cultur der Renaissance in Italien
+(1860)
+● Podtitul: Ein Versuch (vydáno v Basileji).
+● Obrat od rankeovských dějin bitev, smluv a
+panovníků k celistvému obrazu ducha
+epochy.
+● KULTUREPOCHE: Kultura jako organické
+sepětí politiky, víry, mentality, všednosti a
+umění.
+● Tři potence dějin (Weltgeschichtliche
+Betrachtungen): Stát, Náboženství a tvořivá
+svobodná KULTURA.
+Šest tematických okruhů renesanční
+kultury
+1. Der Staat als Kunstwerk (Stát jako
+umělecké dílo)
+2. Die Entwicklung des Individuums
+(Zrození individuality)
+3. Das Wiederaufleben des Alterthums
+(Znovuoživení antiky)
+4. Die Entdeckung der Welt und des
+Menschen (Objev světa)
+5. Die Geselligkeit und die Feste
+(Společenský život a slavnosti)
+6. Sitte und Religion (Mravnost a
+náboženství)
+ZLOM PRO UMĚNOVĚDU: Umění nepřestává být estetickým dílem, ale stává se KLÍČOVÝM PRAMENEM pro porozumění
+celkové mentalitě historické epochy.
+KULTURNÍ HISTORIE II: JOHAN HUIZINGA
+Podzim středověku a kultura jako hra: Johan Huizinga (1872–1945)
+Herfsttij der Middeleeuwen
+(1919)
+● Podzim středověku: Životní formy a
+myšlenkové tvary 14. a 15. století ve
+Francii a Nizozemí.
+● Dějiny senzibility: Středověk plný
+vypjatých afektů (slzy, mor, krutost
+poprav, extatická víra).
+● Estetizace reality: Rytířský kult cti,
+kurtoazní láska a tanec smrti (Danse
+Macabre) jako obrana proti chaosu.
+Homo Ludens (1938)
+Pokus o vymezení herního prvku v kultuře.
+● Hra je starší než kultura: Kultura
+nevzniká ze hry, ale V NÍ a JAKO
+HRA (sub specie ludi).
+● Znaky hry: Dobrovolnost, magický
+kruh (hřiště, jeviště, soud), přísná
+vnitřní pravidla, napětí.
+● Právo, poezie, filozofie i rituál
+vyrůstají ze soutěživého herního
+agónu.
+PŘÍNOS PRO SUS & TIM: Kultura je estetickým řádem chránícím človeka před chaosem existence; Huizinga je přímým
+předchůdcem herních studií (Game Studies).
+KULTURNÍ HISTORIE III: PETER BURKE
+Nová kulturní historie a hybridita: Peter Burke (nar. 1937)
+Popular Culture in Early Modern
+Europe (1978)
+● Odmítnutí burckhardtovského
+předpokladu jednotného ducha doby.
+● Dvě kultury raného novověku:
+○ Velká tradice: latinská, učená,
+dvorská a církevní elita
+○ Malá tradice: lidová kultura,
+jarmarky, karneval a ústní
+slovesnost
+● Asymetrie: V 16. stol. byly elity
+bikulturní (znaly obojí); v 17.–18. stol.
+se stahují a lidovou kulturou pohrdají.
+Kulturní překlad a hybridita
+What is Cultural History? (2004/2008) & Cultural
+Hybridity (2009)
+● Nová kulturní historie: syntéza
+dějepisu s antropologií Geertze a
+sociologií praxe Bourdieua.
+● KULTURNÍ PŘEKLAD: ideje a obrazy
+se při migraci přetvářejí (Cultural
+Translation).
+● Kultura jako pole kontaktů, křížení a
+neustálé apropriace.
+METODOLOGICKÝ PŘÍNOS: Překonání elitářství v historii umění; zkoumání každodenní materiální kultury, rituálů, těla a
+vizuálních reprezentací zdola.
+KULTURNÍ HISTORIE IV: METODOLOGICKÝ VÝVOJ
+Od Zeitgeistu k dějinám mentalit a mikrohistorii
+Francouzská škola Annales
+● Marc Bloch & Lucien Febvre (1929): Dějiny
+MENTALIT a kolektivních reprezentací.
+● Fernand Braudel: Struktury dlouhého trvání (la longue
+durée) a hmotná kultura každodennosti (Les structures
+du quotidien, 1979).
+● Jacques Le Goff: Dějiny imaginace, snů a očistce
+(L'Imaginaire médiéval, 1985).
+Český průkopník a mikrohistorie
+● Čeněk Zíbrt: Kulturní historie (1891) – průkopnická
+holistická definice: výklad obapolných styků duševních i
+hmotných jevů.
+● Carlo Ginzburg: Il formaggio e i vermi (Sýr a červi,
+1976) – mikrohistorie mlynáře Menocchia a střet lidové
+kosmologie s inkvizicí.
+● Richard van Dülmen: Historická antropologie.
+SHRNUTÍ PRO UMĚNOVĚDU: Kulturní historie chápe kulturu nikoli jako abstraktní ideu, ale jako ŽITOU PRAXI, systém
+mentálních výbav a symbolický řád.
+VĚDECKÝ ZLOM V ANTROPOLOGII
+První vědecká definice a systematická inventura
+Edward Burnett Tylor (1871)
+Primitive Culture: Researches into the Development of Mythology,
+Philosophy, Religion, Language, Art, and Custom.
+Definice:
+„Kultura neboli civilizace ... je komplexní celek, který zahrnuje vědění,
+víru, umění, právo, morálku, zvyky a všechny schopnosti osvojené
+člověkem jako členem společnosti.“
+Tři znaky:
+● Komplexní celek
+● Naučené chování
+● Sociální podmíněnost
+A. L. Kroeber & C. Kluckhohn (1952)
+Culture: A Critical Review of Concepts and Definitions (Harvard
+University).
+Systematická inventura 164 definic v 6 kategoriích:
+1. Deskriptivní (výčtové)
+2. Historické (tradice)
+3. Normativní (hodnoty)
+4. Psychologické (učení)
+5. Strukturální (vzorce)
+6. Genetické (symboly)
+ZÁVĚR: Kultura je produkt historie, je selektivní, naučená, založená na symbolech a představuje vzorce pro chování i
+ze chování abstrahované.
+TÉMATICKÝ EXKURZ I: EVOLUCIONISMUS
+Viktoriánská víra v univerzální pokrok lidstva
+Představitelé a stěžejní spisy
+● Edward Burnett Tylor: Researches into the Early
+History of Mankind (1865); Primitive Culture (1871) –
+teorie animismu.
+● Lewis Henry Morgan: Ancient Society (1877) –
+unilineární stadia: Divošství → Barbarství → Civilizace.
+● James George Frazer: The Golden Bough (Zlatá
+ratolest, 1890, 12 svazků) – triáda: Magie →
+Náboženství → Věda.
+Metodologické pilíře evolucionismu
+1. Psychická jednota lidstva (psychic unity of mankind)
+– všichni lidé sdílejí stejný mentální aparát.
+2. Unilineární vývojový paralelismus – všechny
+společnosti kráčejí po stejném žebříku.
+3. Komparativní metoda bez kontextu a doktrína
+přežívatek (survivals) – rituály jako fosilie minulosti.
+AMBIVALENCE: Progresivní rovnostářství (všichni lidé jsou jeden druh) vs. Etnocentrismus a koloniální obhajoba britského
+impéria jako vrcholu vývoje.
+KRIZE EVOLUCIONISMU A BOASOVSKÝ ZLOM
+Kultura sui generis: Franz Boas (1858–1942)
+Vědecká dráha a díla v originále
+● The Central Eskimo (1888) – terénní výzkum vnímání
+barev mořské vody na Baffinově ostrově.
+● The Mind of Primitive Man (1911) a Primitive Art
+(1927).
+● Soubor prací: Race, Language, and Culture (1940).
+● Antropometrická měření imigrantů v USA: rozbití
+rasového determinismu.
+Zásadní metodologické inovace
+● Konec křeslové antropologie: požadavek
+dlouhodobého terénního výzkumu a znalosti
+domorodého jazyka.
+● Kultura sui generis: kulturu nelze odvodit z biologie,
+rasy ani klimatu; vyvíjí se podle vlastních zákonů.
+● Historický partikularismus: každá kultura je
+unikátním produktem specifických dějin a kontaktů.
+ZROZENÍ KULTURNÍHO RELATIVISMU: Neexistuje univerzální měřítko pokroku. Hodnotit cizí kulturu západními standardy je
+vědecky neudržitelný etnocentrismus.
+TÉMATICKÝ EXKURZ II: KONFIGURACIONISMUS
+Vzorce kultury a superorganismus (1930–1950)
+Ruth Fulton Benedictová (1887–1948)
+Patterns of Culture (1934): Kultura jako „osobnost ve velkém“
+integrovaná kolem dominantního étosu (dominant drive).
+Využití Nietzscheho spisu (1872):
+• Apollinský typ (Zuniové): mírnost, řád, rituál
+• Dionýský typ (indiáni Plání): extáze, trans, soutěž.
+The Chrysanthemum and the Sword (1946): Analýza kultury
+Japonska.
+Alfred Louis Kroeber (1876–1960)
+The Superorganic (1917): Kultura jako superorganická
+autonomní sféra nepřevoditelná na biologii ani psychologii.
+Configurations of Culture Growth (1944): Cykly stylů v
+umění.
+Dvojí kultura:
+• Kultura reality: technika – kumulativní vývoj
+• Kultura hodnot: umění, styl – svébytné vzorce.
+LINGVISTICKÝ RELATIVISMUS: Sapir-Whorfova hypotéza (Edward Sapir: Language, 1921; B. L. Whorf: Language, Thought,
+and Reality, 1956) – Jazyk rámuje vnímání reality.
+TEORETICKÉ DILEMA PO ROCE 1950
+Kultura jako adaptivní systém vs. Kultura jako svět symbolů
+Kultura jako adaptivní systém (Materialismus)
+Leslie A. White
+• The Science of Culture (1949); The Evolution of Culture (1959)
+Kultura jako termodynamický systém zachycující energii (C = E × T).
+Marvin Harris
+• Cannibals and Kings (1977); Cultural Materialism (1979)
+Ekologická racionalita tabu posvátné krávy v Indii.
+Kultura jako systém znaků (Sémiotika)
+Mentální a symbolická dimenze
+Kultura existuje v myslích aktérů a v jejich sdílené symbolické
+komunikaci.
+Kód a systém pravidel
+Není to materiální věc, ale kód, jímž lidé dávají světu smysl.
+Klíčoví představitelé
+Claude Lévi-Strauss, Clifford Geertz
+Výzkum metafor, mýtů a narativů.
+VS
+ANALYTICKÝ POSUN
+Zatímco materialisté chápou kulturu jako nástroj k přežití, sémiotici a strukturalisté ji chápou jako JAZYK, kterým svět
+interpretujeme.
+TÉMATICKÝ EXKURZ III: STRUKTURALISMUS
+Hledání nevědomé gramatiky lidského ducha: Claude Lévi-Strauss
+Zdroje a epistemologický převrat
+● Roman Jakobson a newyorský exil
+(1941) – strukturální fonologie a F.
+de Saussure (Cours de linguistique
+générale, 1916).
+● Význam nevzniká v izolovaných
+prvcích, ale ve vzájemných relacích
+a diferencích.
+● Cíl: Odhalit nevědomou matrici a
+univerzální architekturu lidského
+myšlení.
+Základní monografie v originále
+● Les Structures élémentaires de la
+parenté (Základní struktury
+příbuzenství, 1949)
+● Tristes Tropiques (Smutné tropy, 1955)
+● Anthropologie structurale (Strukturální
+antropologie, 1958; díl II: 1973)
+● Le Totémisme aujourd'hui (Totemismus
+dnes, 1962)
+● La Pensée sauvage (Myšlení přírodních
+národů, 1962)
+PRVOTNÍ ZLOM: TABU INCESTU – Zákaz krvesmilstva jako jediné pravidlo univerzální (kultura), regulující biologické
+plození (příroda). Vznik exogamie a směny žen.
+STRUKTURÁLNÍ MECHANISMY MYŠLENÍ
+Binární kódy a tetralogie Mythologiques (1964–1971)
+Binární opozice a brikoláž
+• Lidská mysl člení svět skrze protiklady: Světlo/Tma,
+Život/Smrt, PŘÍRODA / KULTURA.
+• Mýtus slouží jako nevědomý nástroj k překonání (mediaci)
+existenciálních rozporů.
+• BRIKOLÁŽ (La Pensée sauvage / Myšlení přírodních
+národů, 1962): Intelektuální kutilství domorodce skládající
+nové významy z nalezených úlomků tradice.
+Kulinární trojúhelník (Mythologiques /
+Mytologiky)
+• Svazky: 1. Le Cru et le cuit (Syrové a vařené, 1964), 2. Du miel
+aux cendres (Od medu k popelu, 1966), 3. L'Origine des
+manières de table (Původ stolních mravů, 1968), 4. L'Homme nu
+(Nahý člověk, 1971).
+• SYROVÉ (Příroda) × VAŘENÉ (Kulturní transformace ohněm) ×
+SHNILÉ (Přírodní rozklad).
+• Způsob úpravy jídla jako strukturální jazyk kosmologie.
+APLIKACE PRO UMĚNOVĚDU & TIM: Umění, vaření, oděv i maska fungují jako transformace syrové přírody v kulturní řád;
+brikoláž je klíčem k remixu a videoherním modům.
+INTERPRETATIVNÍ OBRAT: CLIFFORD GEERTZ
+Kultura jako síť významů: Clifford Geertz (1926–2006)
+The Interpretation of Cultures (1973)
+● Inspirováno Maxem Weberem: „Člověk
+je zvíře zavěšené v síti významů, kterou
+si samo utkalo. Za tuto síť pokládám
+kulturu.“
+● Věda o kultuře není experimentální
+vědou hledající kauzální zákony, nýbrž
+vědou interpretativní, hledající SMYSL.
+● Srov. též spisy Local Knowledge (1983)
+a Works and Lives (1988).
+Metoda: Zhuštěný popis (Thick
+Description)
+● Thick Description: Toward an Interpretive
+Theory of Culture (1973; koncept od
+Gilberta Rylea, 1968).
+● Tenký popis (Thin): fyzikální stah očního
+víčka.
+● Zhuštěný popis (Thick): odhalení
+sociálního významu gesta (tik?
+spiklenecké mrknutí? parodie?
+zkouška?).
+● Kultura existuje v kontextu sdíleného
+sociálního kódu.
+PŘÍPADOVÁ STUDIE: Deep Play: Notes on the Balinese Cockfight – Kohoutí zápasy na Bali nejsou zvířecím bojem, ale
+dramatizovaným textem o společenském statusu a cti.
+SÉMIOTIKA KULTURY: TARTUSKÁ ŠKOLA
+Kultura jako text a sémiosféra: Jurij Lotman (1922–1993)
+Kultura jako mimosomatická paměť
+● Klíčová díla: Struktura chudožestvennogo
+teksta (Struktura uměleckého textu, 1970),
+Universe of the Mind (Vesmír mysli, 1990),
+Kultura i vzryv (Kultura a výbuch, 1992).
+● Boj s entropií: Kultura funguje jako
+generátor smyslu a kolektivní paměť lidstva.
+● Vše je text: Obraz, filmový střih, rituál,
+ceremonie i urbanismus města (např.
+Petrohrad).
+Koncept Sémiosféry (1984)
+● Inspirace: O semiosfere (O sémiosféře,
+1984) nadvazuje na Vernadského pojem
+Biosféra (1926).
+● Znakový prostor: Kontinuum umožňující
+komunikaci a překlad mezi různými jazyky a
+kódy.
+● Centrum vs. Periferie: Kánon a normy
+(centrum) vs. prostor pro hybridizaci,
+avantgardu a subkultury (hranice).
+APLIKACE PRO SUS & TIM: Architektura barokního města i digitální kyberprostor videoher a sociálních platforem fungují jako
+dynamické sémiosféry.
+TÉMATICKÝ EXKURZ IV: NORBERT ELIAS
+O procesu civilizace: Norbert Elias (1897–1990)
+Sémantická dichotomie (svazek 1,
+1939)
+Dílo: Über den Prozeß der Zivilisation (1939;
+znovu 1969).
+ZIVILISATION (Fr/Br)
+Pokrok, etiketa, expanze elity; neustálý dějinný
+proces.
+KULTUR (Německo)
+Obrana inteligence proti dvoru; duchovní hloubka,
+morálka a národní identita.
+Sociogeneze dvora (svazek 2, 1939)
+● Dílo: Die höfische Gesellschaft
+(Dvorská společnost, 1969).
+● Monopol moci: Královský monopol na
+fyzické násilí a výběr daní.
+● Kultivace dvořanů: Přeměna divokého
+rytířstva v ukázněné dvořany
+(Versailles).
+● Symbolický boj: Boj o moc v rovině
+etikety, intrik a afektové kontroly.
+ZÁVĚR Pojmy kultura a civilizace nejsou neutrálními kategoriemi, ale ideologickými zbraněmi v historickém boji o
+moc a legitimitu mezi třídami.
+PSYCHOGENEZE CIVILIZAČNÍHO PROCESU
+Jak kultura mění tělo: Posun prahu studu a sebepřinucení
+Historický posun prahu studu
+● Scham- und Peinlichkeitsschwelle (práh studu a
+trapnosti).
+● Prameny slušného chování v originále:
+○ Erasmus: De civilitate morum puerilium (1530)
+○ B. Castiglione: Il libro del Cortegiano (1528)
+○ G. Della Casa: Galateo: overo de' costumi (1558)
+● Posun návyků: stolování (zavedení vidličky), smrkání a
+tělesné nahoty.
+Od Fremdzwang k Selbstzwang
+● Středověk: nízká kontrola impulzů, bezprostřední
+afekty.
+● Novověk: Vnější mocenské donucení (Fremdzwang) se
+mění ve vnitřní psychickou sebekontrolu (Selbstzwang).
+● Vytlačení animality: Vše animální (vyměšování, krev,
+sex, smrt) je vytlačeno za kulisy společenského života
+do absolutního soukromí.
+● Vznik moderního tělesného habitu.
+HLAVNÍ POZNATEK: Civilizace není jen stav poznání v knihovnách; je to vtělený automatismus. Náš „přirozený odpor“ je
+výsledkem staleté kulturní drezury.
+KULTURA A MOC: KULTURALISTICKÝ OBRAT
+Birminghamská kulturální studia: Williams a Hall
+Raymond Williams (1921–1988)
+● Culture and Society 1780–1950 (1958) a esej Culture
+is Ordinary (Kultura je obyčejná, 1958).
+● Odmítnutí elitářství Matthewa Arnolda (Culture and
+Anarchy, 1869: „to nejlepší z myšlení“).
+● Kultura jako celistvý způsob života (a whole way of
+life) zahrnující instituce dělnické třídy i média.
+● Richard Hoggart: The Uses of Literacy (1957).
+Stuart Hall (1932–2014) & CCCS
+● Centre for Contemporary Cultural Studies v
+Birminghamu.
+● Kultura jako prostor HEGEMONIE (Antonio Gramsci:
+Quaderni del carcere, 1929–1935).
+● Encoding and Decoding in the Television Discourse
+(1973): dominantní, dohodnuté a opoziční čtení.
+● Dick Hebdige: Subculture: The Meaning of Style
+(1979) – brikoláž oděvu jako odpor.
+DŮSLEDEK PRO OBORY: Rozbití kánonu vysokého umění; populární kultura a subkultury se stávají plnohodnotným
+polem vědeckého zkoumání.
+KULTURNÍ MOST DO 21. STOLETÍ
+Digitální kultura a software: Jenkins a Manovich
+Participativní kultura (Henry Jenkins)
+• Convergence Culture (2006) a Fans, Bloggers, and
+Gamers (2006).
+• Rozpad ostré hranice mezi producentem a konzumentem
+→ vznik PROSUMENTA (Toffler).
+• Nové formy: internetové memy, fanfikce, remix a herní
+modding jako digitální brikoláž.
+• Kolektivní inteligence a transmedialita.
+Kultura jako software (Lev Manovich)
+• The Language of New Media (2001) a Software Takes
+Command (2013).
+• Software jako kulturní rozhraní (interface) strukturující
+naše vnímání obrazu a textu.
+• Wendy Hui Kyong Chun: Programmed Visions (2011) –
+software jako neviditelná ideologie.
+• Algoritmická kurace a predikce estetického vkusu.
+VÝZVA GENERATIVNÍ AI: Generativní neuronové sítě otevírají otázku generické kultury – strojová produkce textu a obrazu
+bez lidského vědomí.
+REKAPITULACE POJMŮ K ZÁPOČTOVÉMU TESTU
+Glosář klíčových pojmů z teorie a dějin kultury
+Základní koncepty I (Dějiny a
+antropologie)
+• Axiologická kultura: Hodnotící pojetí omezující kulturu
+na vysoké umění a zušlechtění ducha (Cicero: cultura
+animi).
+• Globální kultura: Deskriptivní pojetí souhrnu všech
+nadbiologických mechanismů adaptace člověka
+(Tylor).
+• Kulturepoche: Celistvá kulturní epocha jako
+provázaný celek umění, politiky a mentality
+(Burckhardt).
+• Homo Ludens: Kultura vznikající ve hře a jako hra v
+magickém kruhu pravidel (Huizinga).
+• Kulturní překlad: Proces proměny a hybridizace
+významů při migraci idejí a děl mezi kulturami (Burke).
+• Kulturní vzorec (Pattern): Integrovaný systém norem
+organizovaný kolem dominantního étosu
+(Benedictová).
+Základní koncepty II (Struktura,
+společnost, média)
+• Superorganismus: Autonomní nadbiologická rovina
+reality přesahující jedince (Kroeber).
+• Binární opozice: Základní mechanismus myšlení
+strukturující svět skrze protiklady (Lévi-Strauss).
+• Zhuštěný popis (Thick): Interpretativní metoda
+odkrývající sociální kód a smysl lidského jednání
+(Geertz).
+• Sémiosféra: Znakový prostor umožňující existenci
+textů a generování nových významů (Lotman).
+• Selbstzwang: Vnitřní sebekontrola vzniklá proměnou
+vnějšího mocenského nátlaku Fremdzwang (Elias).
+• Participativní kultura: Kultura digitálního remixu a
+stírání hranic mezi tvůrcem a divákem (Jenkins).
+ZDROJE A STUDIJNÍ MATERIÁLY
+Povinná a doporučená literatura v Informačním systému MU
+Povinná literatura
+1. SOUKUP, Václav. Přehled antropologických teorií kultury.
+Praha: Portál, 2000, s. 9-22.
+2. MURPHY, Robert F. Úvod do kulturní a sociální
+antropologie. Praha: SLON, 2004, s. 23-53.
+Doporučená rozšiřující literatura (v češtině)
+● HUIZINGA, J. Homo ludens: O původu kultury ve hře.
+Praha: Dauphin, 2000.
+● LÉVI-STRAUSS, C. Strukturální antropologie. Praha:
+Argo, 2006.
+● BENEDICT, R. Kulturní vzorce. Praha: Argo, 1999.
+MOST K NÁSLEDUJÍCÍMU TÉMATU
+Téma 9: Masová kultura, kulturní průmysl a popular culture
+„Je moderní masová kultura nástrojem manipulace a komerčního ohlupování mas, jak tvrdil Th. W. Adorno, nebo
+prostorem demokratické lidové tvořivosti a odporu, jak argumentuje John Fiske?“
+Pesimistická diagnóza Frankfurtské školy
+● Max Horkheimer & Theodor W. Adorno:
+Dialektik der Aufklärung (1944/1947).
+● Pojem KULTURINDUSTRIE: Kulturní průmysl
+vyrábí standardizované zboží zotročující
+vědomí spotřebitele.
+● Walter Benjamin: Das Kunstwerk im Zeitalter
+seiner technischen Reproduzierbarkeit
+(1935–1939).
+Optimistický obrat populárních studií
+● John Fiske: Understanding Popular Culture
+(1989).
+● Aktivní publikum a sémiotická demokracie.
+● Lidé nejsou pasivní oběti průmyslu, ale
+přetvářejí masové produkty v rituály vlastního
+vzdoru.

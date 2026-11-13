@@ -1,0 +1,610 @@
+FILOZOFICKÁ FAKULTA MASARYKOVY UNIVERZITY
+ÚVOD DO UMĚNOVĚDNÝCH STUDIÍ
+Téma 2: Co je věda? Epistemologie a metodologie věd o umění
+Společný teoretický a propedeutický základ pro programy:
+• Sdružená uměnovědná studia (SUS)
+• Teorie interaktivních médií (TIM)
+Vyučující: doc. PhDr. Mikuláš Bek, Ph.D.
+METODIKA A KURIKULUM
+Cíle lekce a výstupy z učení
+Po absolvování této přednášky budete schopni:
+01
+Popsat epistemologický rozdíl mezi přírodními vědami a
+humanitními vědami o kultuře.
+02
+Vysvětlit pojem vědecké hypotézy a ilustrovat její tvorbu na
+uměnovědném či mediálním materiálu.
+03
+Aplikovat popperovský princip falzifikace na interpretaci
+kulturních a estetických jevů.
+04
+Rozlišit hermeneutický, strukturalistický a analytický přístup
+ve vědě o umění.
+05 Kriticky posoudit požadavek hodnotové neutrality ve vztahu k angažovanému výzkumu kultury.
+HLAVNÍ CÍL LEKCE
+Uvést studenty do vědecké metodologie humanitních věd, vymezit specifika uměnovědného bádání vůči přírodovědnému pozitivismu a představit klíčové
+epistemologické koncepty nezbytné pro vědeckou analýzu umění a médií.
+EPISTEMOLOGIE & TEORIE UMĚNÍ
+Problém definic podle Arnolda Schönberga (1874–1951)
+POKUS O DEFINICI
+Co je hudba?
+New York, duben 1934 | Dear Mr. Koons,
+„hudba je současnost a posloupnost tónů a tónových kombinací,
+které jsou uspořádány tak, že jejich účinek působí příjemně a je
+srozumitelný pro vnímací schopnost, takže tyto dojmy mohou
+ovlivnit skryté části naší citové sféry...“
+Co je to voda?
+„H₂O; můžeme ji pít; a můžeme se v ní mýt; a je průhledná; a
+nemá barvu; a lze jí užít k plavání a plavbě lodí; a pohání mlýny . .
+. atd. atd.“
+PODOBENSTVÍ O SLEPCI
+„Znám pěkný a dojemný příběh.“
+Slepec: „Jak vypadá mléko?“
+Průvodce: „Mléko je bílé.“
+Slepec: „Co je to ‚bílé’? Jmenuj mi věc, která je bílá.“
+Průvodce: „Labuť; je úplně bílá a má dlouhý bílý a zahnutý krk.“
+Slepec: „…zahnutý krk? Jak to?“
+Průvodce napodobí paží formu labutího krku a dá slepci ohmatat formu
+své paže.
+Slepec (přejíždí po paži): „Nyní vím, jak vypadá mléko.“
+EPISTEMOLOGIE & TEORIE UMĚNÍ
+Problém definic podle Ludwiga Wittgensteina (1889–1951)
+POJEM HRA A HRANICE DEFINICE
+„Jak bychom někomu objasnili, co je to hra? Myslím, že bychom mu popisovali hry a mohli bychom k popisu dodat: »toto a
+podobné se nazývá hrou«. A víme snad my sami více? Pouze někomu jinému snad neumíme přesně říci, co je to hra? – Ale to
+není nevědomost. Neznáme hranice, protože žádné nejsou vymezeny.“
+„Jak bylo již řečeno, můžeme vytknout hranici – pro jeden konkrétní účel. A činíme teprve tím pojem využitelným? Vůbec ne!
+Ani pro tento konkrétní účel. Tak málo, jako učinil užitečnou délkovou míru »1 krok« ten, kdo stanovil definici: 1 krok = 75 cm.“
+„A když řekneš: »ale předtím to přece nebyla žádná exaktní délková míra«, tak odpovím: dobře, pak tedy byla neexaktní. –
+Ačkoliv jsi mi ještě dlužen definici exaktnosti.“
+Ludwig Wittgenstein: Philosophische Untersuchungen (1958, cit. dle Wittgenstein 1967: 50).
+AKTIVIZAČNÍ DISKUSE
+K zamyšlení: Může být bádání o umění exaktní vědou?
+BĚŽNÝ DIVÁK / HRÁČ
+• Bezprostřední emoční zaujetí.
+• Spontánní hodnocení „líbí / nelíbí“.
+• Absence systematické metody a
+odstupu.
+• Prožitek jako cíl sám o sobě.
+KRITIK / RECENZENT
+• Normativní posouzení kvality pro
+publikum.
+• Kontextualizace v aktuálním
+kulturním dění.
+• Subjektivně poučený a kultivovaný
+soud vkusu.
+• Doporučující a hodnotící funkce.
+VĚDEC
+• Systematická pojmová analýza
+artefaktů.
+• Metodicky kontrolovaný sběr a
+výklad dat.
+• Snaha o teoretické zobecnění a
+verifikaci.
+• Hledání struktur, funkcí a
+historického smyslu.
+EPISTEMOLOGIE
+Vymezení vědy: Věda v soustavě poznání světa
+1. EMPIRICKÁ VĚDA
+• Předmět:
+Fakta daná ve smyslové
+zkušenosti a jejich vztahy.
+• Metoda:
+Vysvětluje empirické
+empirickým (odmítá
+transcendenci).
+• Princip:
+Tematická redukce a
+metodická abstrakce
+reality.
+2. FILOZOFIE
+• Předmět:
+Podmínky možnosti
+zkušenosti, bytí celku,
+etika, logika.
+• Metoda:
+Racionální spekulace a
+pojmová analýza.
+• Princip:
+Neklade si empirické
+meze; táže se po smyslu
+a základu existence.
+3. NÁBOŽENSTVÍ /
+MÝTUS
+• Předmět:
+Vztah k posvátnu a
+transcendentálnímu řádu.
+• Metoda:
+Zjevení, víra, posvátný
+text, nezpochybnitelné
+dogma.
+• Princip:
+Nevyžaduje empirickou
+falzifikaci; pravda je dána
+autoritou.
+4. IDEOLOGIE
+• Předmět:
+Mocenské, sociální a
+politické zájmy určité
+skupiny.
+• Metoda:
+Apologetika, selektivní
+výběr faktů, dogmatismus.
+• Princip:
+Předstírá univerzální
+vědeckou pravdivost pro
+obhajobu své moci.
+METODOLOGIE VĚDY
+Vymezení pojmů: Metoda, metodologie a metodologický pluralismus
+1. METODA (řecky: methodos = cesta za cílem)
+• Definice:
+Konkrétní postup, návod či soubor pravidel používaných k dosažení vědeckého
+poznatku.
+• Charakteristika:
+Pragmatický nástroj výzkumu (např. experiment, rozhovor, statistická analýza,
+hermeneutická interpretace).
+• Úroveň:
+Praktická / operativní úroveň bádání.
+2. METODOLOGIE
+• Definice:
+Teorie metod; systematická reflexe, kritika a zdůvodnění vědeckých postupů a
+jejich předpokladů.
+• Charakteristika:
+Zkoumá, proč je daná metoda vhodná, jaké má limity a jaké
+filosofické/epistemologické předpoklady spíná.
+• Úroveň:
+Teoretická / meta-vědecká úroveň.
+METODOLOGICKÝ PLURALISMUS MODERNÍCH VĚD
+„Anything goes?“ — Paul Feyerabend & koncept komplexního poznání
+• Odmítnutí jediného dogmatu: Žádná univerzální vědecká metoda nedokáže sama o sobě postihnout celou složitost reality (přírodní ani kulturní).
+• Komplementarita přístupů: Moderní výzkum kombinuje kvantitativní i kvalitativní postupy (triangulace metod, interdisciplinarita).
+• Aplikovaný pluralismus: Volba metody závisí na povaze zkoumaného předmětu, nikoli na metodologickém předsudku oboru.
+KLASIFIKACE VĚD
+Dělení věd: Hledání zákonů vs. porozumění jedinečnému
+Novokantovství bádenské školy: Wilhelm Windelband (1848–1915; Dějiny a přírodní vědy, 1894) a Heinrich Rickert (1863–1936)
+Vědy se neliší pouze předmětem zkoumání, ale především svou poznávací metodou a cílem.
+NOMOTETICKÉ VĚDY (Naturwissenschaften)
+• Cíl bádání:
+Formulace obecných kauzálních zákonů (nomos = zákon),
+které platí univerzálně, nutně a nadčasově.
+• Předmět:
+Opakovatelné jevy v přírodě a materiálním světě.
+• Metodologie:
+Kvantifikace, měření, experiment, matematická indukce a
+dedukce.
+• Typické disciplíny:
+Fyzika, chemie, astronomie, molekulární biologie.
+IDIOGRAFICKÉ VĚDY (Humanities / Kultura)
+• Cíl bádání:
+Postižení a popis jedinečných, individuálních a
+neopakovatelných jevů (idios = vlastní; grafé = psát).
+• Předmět:
+Kulturní hodnoty, historické události a umělecká díla.
+• Metodologie:
+Kvalitativní analýza, interpretace pramenů, hermeneutika.
+• Typické disciplíny:
+Dějiny umění, literární věda, muzikologie, mediální
+archeologie.
+EPISTEMOLOGIE HUMANITNÍCH VĚD
+Wilhelm Dilthey: Profil a dílo v oblasti metodologie a umění
+Německý filosof, historik a hermeneutik (1833–1911)
+Zakladatel duchovních věd, který položil teoretické základy moderní metodologie, hermeneutiky a interpretace umění.
+BIOGRAFICKÁ DATA
+1833: Narozen v Biebrichu.
+Studia: Historie a filosofie v Heidelbergu a
+Berlíně.
+Profesorát: Působil na univerzitách v
+Basileji, Kielu, Vratislavi a Berlíně.
+1882: Nastoupil po H. Lotzem na katedru v
+Berlíně.
+1911: Zemřel v Seisu am Schlern.
+HLAVNÍ DÍLA
+METODOLOGIE A TEORIE VĚDY
+Einleitung in die Geisteswissenschaften
+(1883)
+Metodologický základ estetiky a duchovních věd.
+Der Aufbau der geschichtlichen Welt (1910)
+Výstavba historického světa v duchovních vědách.
+O UMĚNÍ A POEZII
+Das Erlebnis und die Dichtung (1906)
+Prožitek a poezie – klíčové dílo o básnické tvorbě.
+Die Einbildungskraft des Dichters (1887)
+Básnická obrazotvornost a podstata umělecké
+tvorby.
+EPISTEMOLOGIE HUMANITNÍCH VĚD
+Wilhelm Dilthey: Rozumění (Verstehen) vs. Vysvětlení (Erklären)
+„Přírodu vysvětlujeme, duševní život však chápeme.“
+— Wilhelm Dilthey: Úvod do duchovních věd (Einleitung in die Geisteswissenschaften, 1883)
+VYSVĚTLENÍ (Erklären)
+• Metoda přírodních věd (Naturwissenschaften).
+• Hledání vnějších kauzálních souvislostí a mechanických
+příčin mezi objekty.
+• Pozorovatel stojí vně zkoumaného jevu – subjekt je přísně
+oddělen od zkoumaného objektu.
+• Základní otázka:
+Jakým kauzálním zákonem je tento děj vyvolán?
+ROZUMĚNÍ / POCHOPENÍ (Verstehen)
+• Specifická metoda duchovních věd (Geisteswissenschaften).
+• Vnitřní rekonstrukce smyslu, intencí a lidského prožitku
+(Erlebnis).
+• Výklad jako umění (Kunstlehre): Hermeneutika jako odborné
+umění porozumění trvale fixovaným projevům života.
+• Badatel je sám součástí kultury a jazyka, které zkoumá.
+• Základní otázka: Jaký lidský smysl, hodnotu a ideu tento
+artefakt vyjadřuje?
+METODOLOGIE INTERPRETACE
+Hermeneutika: Umění a věda o porozumění dílu
+KONCEPT FILOZOFICKÉ HERMENEUTIKY
+• Definice a tradice:
+Teorie a metodologie výkladu textů, artefaktů a kulturních
+znaků (F. Schleiermacher, W. Dilthey, H.-G. Gadamer).
+• Podstata uměleckého díla:
+Smysl díla není zakódovaná fyzická věc, nýbrž dialogický
+proces dorozumívání mezi horizontem tvůrce a horizontem
+vnímatele.
+• Fenomén předporozumění:
+Každý badatel vstupuje do výzkumu s určitým kulturním
+očekáváním, které proces interpretace postupně koriguje a
+zpřesňuje.
+MODEL HERMENEUTICKÉHO KRUHU
+• Vztah CELEK ↔ ČÁST:
+Jednotlivý detail (takt skladby, tah štětcem, řádek kódu) lze
+pochopit jen z celku díla. Celek díla je však tvořen pouze
+souhrnem těchto detailů.
+• Vztah TEXT ↔ KONTEXT:
+Umělecké dílo vysvětlujeme z dobového historického
+kontextu. Samotný dobový kontext však rekonstruujeme
+právě z dochovaných děl a pramenů.
+• Závěr pro vědu:
+Hermeneutický kruh není logická chyba (důkaz kruhem),
+nýbrž dynamická spirála prohlubujícího se poznání.
+FILOZOFIE VĚDY
+Karl R. Popper: Profil a životní dílo
+Rakousko-britský filosof a logik (1902–1994)
+Jeden z nejvýznamnějších filosofů 20. století, zakladatel kritického racionalismu a odpůrce totalitarismu.
+BIOGRAFICKÁ DATA
+1902: Narozen ve Vídni.
+Studia: Matematika, fyzika a filosofie na
+Univerzitě ve Vídni.
+1937: Emigrace před nacismem na Nový
+Zéland (Canterbury College).
+1946: Odchod do Velké Británie, profesor na
+London School of Economics.
+1994: Zemřel v Londýně.
+HLAVNÍ DÍLA
+Logik der Forschung (1934)
+Logika vědeckého zkoumání – formulace
+principu falzifikace a demarkace vědy.
+The Open Society and Its Enemies (1945)
+Otevřená společnost a její nepřátelé – obrana
+demokracie a kritika totalitních ideologií.
+Conjectures and Refutations (1963)
+Domněnky a vyvrácení – rozvinutí teorie růstu
+vědeckého poznání.
+FILOZOFIE VĚDY
+Karl R. Popper: Vědecká hypotéza a demarkace vědy
+Kritika indukce a problém demarkace vědy (Logika vědeckého bádání, 1934)
+Ani milion pozorování bílých labutí nedokazuje teorii, že všechny labutě jsou bílé. Stačí však nález jediné černé labutě, aby byla hypotéza s
+definitivní platností vyvrácena.
+PRINCIP FALZIFIKACE
+• Demarkační kritérium:
+Teorie je vědecká pouze tehdy, je-li falzifikovatelná – tedy
+pokud lze empiricky stanovit podmínky, které by ji vyvrátily.
+• Odmítnutí verifikace:
+Vědeckou teorii nelze definitivně dokázat, lze ji pouze
+dočasně potvrdit (koroborovat), dokud není překonána.
+• Důsledek:
+Tvrzení, která nelze vyvrátit (astrologie, psychoanalýza),
+nejsou vědou, nýbrž dogmatem či mýtem.
+HYPOTÉZA V UMĚNOVĚDĚ
+• Výzkum začíná formulací odvážné hypotézy:
+• Falzifikovatelná vědecká hypotéza:
+„Obraz X namaloval autor Y v roce 1620.“
+→ Falzifikace: Nález pigmentu pruské modři (vynalezené až
+1704) hypotézu spolehlivě vyvrací.
+• Nefalzifikovatelné metafyzické tvrzení:
+„Tato symfonie vyjadřuje kosmické tajemství existence.“
+→ Nelze empiricky ani logicky vyvrátit = estetický dojem,
+nikoliv vědecká hypotéza.
+DĚJINY A SOCIOLOGIE VĚDY
+Thomas S. Kuhn: Paradigma a proměny vědeckého vědění
+Thomas S. Kuhn: Struktura vědeckých revolucí (1962)
+Věda se nevyvíjí plynulým hromaděním faktů, nýbrž dramatickými skoky, krizemi a změnami paradigmat.
+FÁZE VÝVOJE VĚDY
+1. Normální věda:
+Badatelé sdílejí společné paradigma (soubor teorií, metod,
+hodnot a vzorových řešení). Řeší se dílčí „hádanky“.
+2. Hromadění anomálií:
+Objevují se data, která stávající model nedokáže vysvětlit.
+3. Krize vědy:
+Metodologická nejistota a zpochybnění základů.
+4. Vědecká revoluce:
+Přijetí nového paradigmatu nesouměřitelného
+(inkomensurabilního) s původním rámcem.
+SPECIFIKUM VĚD O UMĚNÍ
+• Multiparadigmatická povaha humanitních věd:
+Zatímco ve fyzice teorie relativity nahradila mechaniku, v
+uměnovědě existuje více paradigmat současně.
+• Trvalá koexistence přístupů:
+Biografická metoda, ikonologie, marxistická teorie umění,
+strukturalismus i poststrukturalismus koexistují v trvalém
+odborném dialogu.
+• Výzva pro TIM:
+Představuje generativní AI v umění pouhou anomálii, nebo
+změnu celého paradigmatu tvorby?
+METODOLOGICKÁ TYPOLOGIE
+Tři základní teoretické proudy věd o umění
+1. HERMENEUTICKÝ
+• Předmět bádání:
+Smysl, symbolický význam,
+historický kontext a duchovní
+intence díla.
+• Metodologie:
+Rekonstrukce horizontu autora,
+rozbor pramenů a tradice.
+• Cíl:
+Porozumět dílu v jeho původním i
+současném významu.
+• Klíčoví autoři:
+W. Dilthey, H.-G. Gadamer, E.
+Panofsky (ikonologie).
+2. STRUKTURALISTICKÝ
+• Předmět bádání:
+Umělecké dílo jako autonomní
+znakový systém a struktura
+vnitřních vztahů.
+• Metodologie:
+Sémiotická analýza, binární
+opozice, estetická funkce a norma.
+• Cíl:
+Popsat formální zákony výstavby
+artefaktu.
+• Klíčoví autoři:
+Pražský lingvistický kroužek, J.
+Mukařovský, R. Barthes.
+3. ANALYTICKÝ
+• Předmět bádání:
+Logická čistota jazyka, definice
+pojmů a argumentační platnost
+výroků.
+• Metodologie:
+Jazyková analýza, odmítnutí
+metafyziky, zkoumání symbolů.
+• Cíl:
+Objasnit, co přesně myslíme tím,
+když něco označíme za umění.
+• Klíčoví autoři:
+L. Wittgenstein, N. Goodman, A.
+Danto.
+METODOLOGIE SPOLEČENSKÝCH VĚD
+Max Weber: Život a stěžejní dílo zakladatele sociologie
+Max Weber (1864–1920)
+Německý sociolog, ekonom a právník, považovaný za jednoho zakladatelů moderních společenských věd.
+ŽIVOT A KARIÉRA
+• Akademická dráha:
+Působil jako profesor ekonomie v Berlíně,
+Freiburgu, Heidelberg a Mnichově.
+• Interdisciplinární záběr:
+Propojoval právní historii,
+národohospodářství, sociologii a
+religionistiku.
+• Osobní krizové období:
+Nervové zhroucení dočasně přerušilo
+jeho akademickou kariéru, vedlo však ke
+zralé teoretické tvorbě.
+KLÍČOVÁ DÍLA
+• Die protestantische Ethik und der Geist des
+Kapitalismus (1905) (Protestantská etika a
+duch kapitalismu):
+Analýza vlivu kalvinistické etiky na vznik
+modernního kapitalismu.
+• Wirtschaft und Gesellschaft (1922)
+(Hospodářství a společnost):
+Monumentální mezigenerační syntéza sociologie
+moci, byrokracie a náboženství.
+• Wissenschaft als Beruf (1919) (Věda jako
+povolání):
+Přednáška o smyslu vědeckého bádání v
+odkouzleném světě.
+METODOLOGIE SPOLEČENSKÝCH VĚD
+Max Weber: Hodnotová neutralita a objektivita poznání
+„Empirická věda není s to nikoho naučit, co má činit, nýbrž pouze to, co může a za určitých okolností – co chce.“
+— Max Weber: „Objektivita“ sociálněvědního a sociálněpolitického poznání (1904)
+HODNOTOVÁ NEUTRALITA (Wertfreiheit)
+• Zákaz normativity:
+Věda nesmí kázat z katedry, co je morálně dobré, politicky
+správné či esteticky hodnotné.
+• Úkol badatele:
+Analyzovat kauzální řetězce, pravděpodobnosti a fakta bez
+vnucování vlastních vkusových preferencí.
+• Univerzální platnost:
+Vědecké dokazování musí být metodicky platné pro kohokoliv
+bez ohledu na jeho osobní světonázor.
+VZTAH K HODNOTÁM (Wertbeziehung)
+• Nekonečnost reality:
+Skutečnost je nekonečně pestrá – nelze prozkoumat a popsat
+vše.
+• Hodnotový výběr tématu:
+To, co si badatel vybere jako objekt výzkumu (např. deskovou
+malbu 14. století vs. trap rap), je podmíněno hodnotami jeho
+doby a kultury.
+• Syntéza:
+Výběr tématu je hodnotový, samotný proces analýzy však
+musí být přísně metodicky neutrální.
+SOUČASNÉ METODOLOGICKÉ DEBATY
+Spor o metodu: Čistý empirismus vs. Kritická teorie
+POZITIVISTICKÁ A EMPIRICKÁ VĚDA
+• Premisa:
+Vědec je nezaujatý pozorovatel stojící vně zkoumaného
+systému reality.
+• Cíl:
+Exaktní popis materiálních dat, atribuce, datace, formální
+analýza, statistika kulturního provozu.
+• Riziko:
+Nekritický konformismus – rezignace na otázky smyslu, moci,
+etiky a ideologie v kultuře.
+KRITICKÁ TEORIE A ANGAŽOVANÝ VÝZKUM
+• Představitelé:
+Frankfurtská škola (Adorno, Benjamin), neomarxismus,
+feminismus, postkoloniální studia.
+• Premisa:
+Žádná věda není zcela neutrální; zdánlivá neutralita často
+slouží k udržení stávající moci.
+• Cíl:
+Demaskovat ideologii v umění; věda má sloužit ke
+společenské emancipaci člověka.
+METODOLOGICKÁ REFLEXE V SUS A TIM:
+Vědec o umění si musí být neustále vědom svých vlastních teoretických a společenských předpokladů (sebereflexivita vědeckého bádání).
+APLIKACE V OBORU
+Případová studie: Jak zkoumat umění vědecky v praxi?
+ZAMĚŘENÍ SUS: HISTORICKO-KRITICKÝ VÝZKUM
+• Výzkumná otázka:
+Je anonymní desková malba z 15. století dílem Mistra
+třeboňského oltáře?
+• Formulace hypotézy:
+Malba vznikla v jeho dílně mezi lety 1380–1390.
+• Metodologický aparát:
+- Idiografický: Ikonografická a stylová komparace záhybů
+drapérie.
+- Nomotetický: Dendrochronologický průzkum dřeva a
+rentgenová fluorescence pigmentů.
+• Falzifikace:
+Pokud letokruhy dřevěné desky spadají až po rok 1420,
+hypotéza je spolehlivě vyvrácena.
+ZAMĚŘENÍ TIM: VÝZKUM DIGITÁLNÍ KULTURY
+• Výzkumná otázka:
+Jak doporučovací algoritmy Spotify ovlivňují poslechovou
+diverzitu uživatelů?
+• Formulace hypotézy:
+Algoritmické kurátorství zužuje estetický výběr a vytváří
+žánrové bubliny.
+• Metodologický aparát:
+- Kvantitativní: Sběr dat přes Web API Spotify, analýza
+metadat skladeb.
+- Kvalitativní: Hloubkové rozhovory s uživateli o formování
+hudebního vkusu.
+• Falzifikace:
+Statistické prokázání, že algoritmus významně zvyšuje
+divergenci poslouchaných žánrů.
+CELOSEMESTRÁLNÍ PROJEKT
+Praktikum četby: Walter Benjamin v metodologické reflexi
+Seminární blok: Pravidelná četba eseje Umělecké dílo ve věku své technické reprodukovatelnosti (1936)
+Text nečteme pouze pro jeho obsah, nýbrž jako metodologický laboratorní vzorek vědeckého psaní o kultuře.
+1. TYP VĚDECKÉHO TEXTU
+• Žánrové pomezí:
+Je text exaktní vědeckou studií,
+filozofickou esejí, nebo politickým
+manifestem?
+• Metodická syntéza:
+Benjamin kombinuje historický
+materialismus, sociologické
+postřehy a estetickou analýzu
+technologie.
+2. VZTAH K HODNOTÁM
+• Odmítnutí neutrality:
+Benjamin přímo popírá
+weberovskou neutralitu.
+• Politický záměr:
+Otevřeně deklaruje cíl: vytvořit
+teoretické koncepty, které jsou
+„zcela nepoužitelné pro účely
+fašismu“.
+3. FALZIFIKOVATELNOST
+• Teoretický status:
+Lze pojem „ztráta aury“ empiricky
+falzifikovat, nebo jde o spekulativní
+metaforu?
+• Přesah do TIM:
+Jak s konceptem aury pracují
+dnešní digitální teorie (NFT, digitální
+kopie, AI)?
+SEMINÁRNÍ PRAMEN
+Práce s pramenem: Analýza Předmluvy a oddílů I–II
+KLÍČOVÉ BODY K ROZBORU V POSLUCHÁRNĚ
+• Předmluva eseje:
+- Aplikace Marxovy analýzy kapitalistické výroby na oblast
+umělecké tvorby.
+- Prognóza proměny umění za podmínek moderní
+technické reprodukce.
+• Oddíl I (Dějiny reprodukce):
+- Od litografie k fotografii a filmu.
+- Skoková změna: ruka je poprvé při tvorbě obrazu
+osvobozena a proces přebírá oko skrze objektiv.
+• Oddíl II (Koncept aury):
+- „Tady a teď originálu tvoří pojem jeho pravosti.“
+- Proč masová technická reprodukce likviduje auru díla?
+METODA AKADEMICKÉHO CLOSE-READINGU
+• Práce s fyzickým textem / PDF v posluchárně.
+• Terminologický rozbor:
+Jak přesně Benjamin definuje „pravost“ (Echtheit)? Jak se
+liší od materiální autenticity?
+• Kritické rozlišení argumentačních rovin:
+Kde autor předkládá ověřitelná historicko-technologická
+fakta a kde přechází k filozofické interpretaci dějin?
+• Otázka pro studenty TIM:
+Má digitální soubor (např. MP3, JPEG či smart contract)
+vůbec nějaké „tady a teď“?
+PŘÍPRAVA NA SEMINÁŘ
+Úkoly a příprava na 3. téma kurzu
+POVINNÁ ČETBA NA PŘÍŠTÍ TÝDEN:
+Walter Benjamin: Umělecké dílo ve věku své technické reprodukovatelnosti (1936)
+Zadaný rozsah pro seminář: oddíly III až VII (v českém překladu v Interaktivní osnově v IS MU).
+1. OTÁZKY K ČETBĚ DO DISKUSE
+• Jaký je zásadní rozdíl mezi kultovní hodnotou a výstavní
+hodnotou uměleckého díla?
+• Proč podle Benjamina nástup fotografie proměnil kultovní
+funkci umění v politickou funkci?
+• Připravte si do semináře ke každému oddílu jednu věcnou
+poznámku či kritický dotaz.
+2. PROPOJENÍ SE 3. PŘEDNÁŠKOU
+• Příští téma kurzu:
+Co je estetická funkce? (Jan Mukařovský a Pražský
+lingvistický kroužek).
+• Otázka k reflexi:
+Jak souvisí Mukařovského pojetí autonomního estetického
+znaku s Diltheyovým rozuměním kulturnímu smyslu?
+SHRNUTÍ LEKCE
+Glosář základních pojmů epistemologie a metodologie
+NOMOTETICKÝ × IDIOGRAFICKÝ
+Vědy hledající obecné přírodní zákony
+(nomotetické) vs. vědy zkoumající
+jedinečné kulturní a historické jevy
+(idiografické).
+ERKLÄREN × VERSTEHEN
+Diltheyovo rozlišení: kauzální vysvětlení
+přírodních mechanismů vs. vnitřní
+porozumění smyslu kulturních artefaktů.
+HERMENEUTICKÝ KRUH
+Metodický princip vzájemného
+podmiňování celku a detailu při interpretaci
+uměleckého díla a historického pramene.
+FALZIFIKACE
+Popperovo demarkační kritérium: teorie je
+vědecká pouze tehdy, je-li formulována
+tak, aby ji bylo možné empiricky vyvrátit.
+PARADIGMA
+Kuhnův koncept sdíleného rámce teorií,
+metod a hodnot, který v dané vědecké
+komunitě určuje způsoby řešení problémů.
+HODNOTOVÁ NEUTRALITA
+Weberův požadavek, aby věda empiricky
+analyzovala skutečnost bez vnucování
+normativních morálních a estetických
+soudů.
+ZDROJE KE STUDIU
+Studijní literatura ke 2. tématu: Co je věda?
+POVINNÁ LITERATURA DLE SYLABU
+• WEBER, Max. „Objektivita“ sociálněvědního a sociálněpolitického
+poznání. In: Metodologie, sociologie a politika. Praha: Oikoymenh,
+1998, s. 7–63.
+• BENJAMIN, Walter. Umělecké dílo ve věku své technické
+reprodukovatelnosti. Praha: Oikoymenh, 2009.
+DOPORUČENÁ ROZŠIŘUJÍCÍ LITERATURA
+• POPPER, Karl R. Logika vědeckého bádání. Praha: Oikoymenh, 1997.
+• KUHN, Thomas S. Struktura vědeckých revolucí. Praha: Oikoymenh,
+1997.
+• DILTHEY, Wilhelm. Život a dějinné vědomí. Praha: Mladá fronta, 1995.
+• NOCHLIN, Linda. Proč neexistovaly žádné velké umělkyně? (Příklad
+feministické kritiky neutrality vědy o umění).
+STUDIJNÍ MATERIÁLY A TEXTY
+Všechny texty v PDF, prezentace a pokyny k seminářům naleznete v Interaktivní osnově v IS MUNI.

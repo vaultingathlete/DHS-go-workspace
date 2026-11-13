@@ -1,0 +1,527 @@
+FILOZOFICKÁ FAKULTA MASARYKOVY UNIVERZITY · SEMESTRÁLNÍ KURZ
+ÚVOD DO UMĚNOVĚDNÝCH STUDIÍ
+Téma 6: Co je umělecké dílo?
+Ontologie, struktura a proměny díla od renesance po éru technické reprodukovatelnosti
+Společný propedeutický základ pro programy SUS a TIM · Filozofická fakulta MU
+Přednášející: doc. PhDr. Mikuláš Bek, Ph.D.
+VÝSTUPY Z UČENÍ DLE BLOOMOVY TAXONOMIE
+Co budete po dnešní přednášce umět?
+1. Fenomenologie &
+Strukturalismus
+• Vysvětlit Ingardenovo pojetí díla
+jako čistě intencionálního předmětu.
+• Popsat čtyřvrstvou vertikální
+strukturu díla a proces konkretizace.
+• Rozlišit hmotný artefakt a
+imateriální estetický objekt
+(Mukařovský).
+2. Otevřené dílo & Akce
+• Charakterizovat Ecovo otevřené
+dílo a performativní událost
+(Fischer-Lichte).
+3. Reprodukce &
+Hermeneutika
+• Popsat Benjaminovu tezi o rozpadu
+aury a posunu ke kultovní/výstavní
+hodnotě.
+• Objasnit Heideggerovo pojetí
+pravdy (alétheia), spor Světa a Země
+a věc (součtveří).
+• Vysvětlit dílo jako hru, slavnost a
+splývání horizontů u H.-G.
+Gadamera.
+BLOK I: GENEALOGIE A HRANICE POJMU DÍLA
+Pojem „umění“ je širší než množina „uměleckých děl“
+Ne každé umění má charakter „díla“
+• Pojem UMĚNÍ zahrnuje veškerou kulturní praxi, tvůrčí dovednost,
+instituce, proces tvorby i recepční zkušenost lidstva.
+• Pojem UMĚLECKÉ DÍLO (Werk, work of art, opus) označuje
+specificky ohraničený, relativně trvalý a autonomní útvar oddělený od
+aktu tvorby.
+• Umělecké projevy stojící mimo kánon „díla“:
+● Rituální zpěv, lidová slovesnost, jam session a volná improvizace.
+● Dadaistické akce, happeningy, fluxus a tělová performance.
+● Konceptuální instrukce, site-specific intervence a komunitní
+procesy.
+Množinový vztah (Díla ⊂ Umění) a dějinnost
+• Schéma vnořených množin v kultuře:
+Vnější množina (UMĚNÍ): Umělecké jednání, rituály, improvizace, efemérní
+události (events), koncepty a intervence.
+Vnitřní podmnožina (UMĚLECKÁ DÍLA): Uzavřené, fixované a
+opakovatelně vnímatelné útvary (opus perfectum).
+• Klíčová teze přednášky:
+Ztotožnění veškerého umění s produkcí uzavřených hmotných děl
+není nadčasovou samozřejmostí, nýbrž specifickým výdobytkem
+evropského vývoje mezi 15. a 18. stoletím.
+BLOK I: RENESANČNÍ ZROD UZAVŘENÉHO DÍLA V MALBĚ A ARCHITEKTUŘE
+Leon Battista Alberti (1404–1472) a ideál organické celistvosti
+De pictura (1435) a De re aedificatoria (1452/1485)
+• Povznesení malířství a architektury z mechanického řemesla (ars mechanica) na
+svobodné intelektuální umění založené na matematice a návrhu (disegno).
+• Definice krásy skrze pojem CONCINNITAS: organická harmonie všech částí celku.
+• Dokonalost díla: „...k celku nelze nic přidat, nic z něj odebrat a nic v něm změnit,
+aniž by se celek zhoršil.“
+Metafora rámu a okna: Finestra aperta
+• V De pictura zavádí metaforu obrazu jako otevřeného okna (finestra aperta),
+skrze něž subjekt pozoruje zobrazenou dějinnou scénu (istoria).
+• Konstitutivní funkce rámu: Rám vyřezává dílo z okolní každodenní reality
+a vytváří z něj soběstačný autonomní mikrokosmos.
+• Umělec vystupuje jako suverénní tvůrce (alter deus).
+BLOK I: GENEALOGIE POJMU DÍLA V HUDBĚ
+Od „opus perfectum et absolutum“ k imaginárnímu muzeu hudebních děl
+Nicolaus Listenius: Traktát Musica (1537)
+• Třetí kategorie: MUSICA POETICA (hudba tvůrčí) vedle
+theoretica a practica.
+• Cíl: OPUS PERFECTUM ET ABSOLUTUM (dokonalé, uzavřené
+dílo).
+• Přetrvání v čase:
+POETICA, quæ neque rei cognitione, neque solo exercitio
+contenta, sed aliquid post laborem relinquit operis, veluti cum a
+quopiam Musica, aut musicum carmen conscribitur, cuius finis
+est opus consummatum & effectum. Consistit enim in faciendo
+sive fabricando, hoc est, in labore tali, qui post se, etiam artifice
+mortuo, opus perfectum & absolutum relinquat.
+(„[HUDBA] POETICKÁ (tvůrčí / kompoziční), která se
+nespokojuje ani pouhým poznáním věci, ani pouhým prováděním
+(cvičením), nýbrž po vykonané práci zanechává dílo; jako když
+někdo skládá (zapisuje) hudbu nebo hudební skladbu, jejímž
+cílem je dovršené a dokonané dílo. Spočívá totiž v dělání či
+zhotovování, to jest v takové práci, která po sobě zanechává
+dokonalé a samostatné (završené) dílo i po smrti samotného
+tvůrce.“)
+Lydia Goehr: The Imaginary Museum of Musical
+Works (1992/1994)
+Kritická revize konceptu díla v hudbě
+• Praxe 16.–18. století: Hudba jako služebná činnost (liturgie,
+dvorský ceremoniál), nikoli autonomní dílo.
+• Slabá integrita: V opeře běžné využívání árií z jiných děl podle
+vůle zpěváka.
+• Zlom kolem roku 1800 (Beethoven):
+Vznik regulativního pojmu díla (Werkbegriff):
+● Rodí se kult nedotknutelné partitury (Werktreue).
+● Zavedení tichého poslechu v koncertním sále.
+● Vznik moderního autorského práva.
+BLOK I: SYNTÉZA KLASICKÉHO PARADIGMATU (15.–19. STOLETÍ)
+Šest pilířů tradičního pojmu uměleckého díla
+1. Ohraničenost
+Jasná hranice vůči realitě: začátek a
+konec v čase (hudba, drama), rám či
+sokl v prostoru.
+2. Strukturální integrita
+Vnitřní provázanost částí v organický
+celek (concinnitas). Každý prvek má
+nutnou kompoziční funkci.
+3. Autorská intence
+Originální výpověď individuálního tvůrce
+(autora), jenž za tvar ručí esteticky i
+právně.
+4. Určení pro recepci
+Dílo není přírodní nahodilostí, ale
+komunikátem vytvořeným záměrně
+proto, aby bylo vnímáno publikem.
+5. Druhové & žánrové normy
+Vymezení (souhlasné i polemické) vůči
+kánonu zavedených forem (román,
+sonáta, oltářní obraz).
+6. Materiální / notační fixace
+Hmotné vtělení (mramor, plátno) nebo
+znakový zápis (partitura, text) zajišťující
+identitu v čase.
+BLOK II: FENOMENOLOGICKÁ ONTOLOGIE UMĚLECKÉHO DÍLA
+Roman Ingarden (Das literarische Kunstwerk, 1931): Co dílo NENÍ?
+Polský fenomenolog Roman Ingarden (1893–1970) provádí fenomenologickou redukci: aby zachytil čistou podstatu díla, důsledně z
+něj vylučuje tři vnější sféry.
+1. Psychika autora (Odmítnutí
+biografismu)
+• Do díla NEPATŘÍ osoba autora,
+jeho životopisné osudy ani duševní
+stavy při tvorbě.
+• Autorovy prožitky skončily
+dokončením díla; text existuje na
+autorově vědomí nezávisle.
+2. Prožitky vnímatele
+(Odmítnutí psychologismu)
+• Dílo NELZE ZTOTOŽNIT s
+psychickými procesy, emocemi či
+asociacemi čtenáře.
+• Kdyby dílo bylo totožné s prožitkem,
+existovaly by miliony různých
+Hamletů a zanikla by identita díla.
+3. Reálné předměty (Odmítnutí
+naivního realismu)
+• Součástí díla NEJSOU fyzické
+předměty ani historické události
+světa, jež byly předlohou.
+• Reálná Paříž není v Hugově
+románu; v díle vystupují jen
+intencionálně zobrazené entity.
+BLOK II: ZPŮSOB BYTÍ UMĚLECKÉHO DÍLA DLE INGARDENA
+Třetí říše bytí: Dílo jako čistě intencionální předmět
+1. Reálné předměty
+• Bytostně autonomní
+(seinsautonom).
+• Fyzické věci v časoprostoru
+(kámen, strom, papír, tiskařská čerň)
+a reálné psychické děje.
+• Jsou do všech detailů plně určené
+(nemají žádné ontologické mezery v
+bytí).
+2. Ideální předměty
+• Nadčasově autonomní entity.
+• Matematické a logické objekty (číslo
+π, Pythagorova věta, geometrický
+trojúhelník).
+• Jsou neměnné a nezávislé na
+lidském čase – člověk je nevytváří,
+nýbrž objevuje.
+3. Intencionální předměty
+• Bytostně heteronomní
+(seinsheteronom).
+• UMĚLECKÉ DÍLO vzniká ze
+záměrných (intencionálních) aktů
+vědomí tvůrce.
+• Přetrvává díky fyzickému
+fundamentu (písmo, plátno), jenž
+zajišťuje intersubjektivní přístupnost.
+BLOK II: VRSTEVNATÁ ARCHITEKTURA UMĚLECKÉHO DÍLA
+Čtyři heterogenní vrstvy díla (Roman Ingarden, 1931)
+1. Vrstva jazykových zvukových útvarů (Wortlaute) — Fonetická podoba slov, metrum, rým, rytmus, kadence věty. Působí i při tichém čtení jako
+primární nosič estetických kvalit.
+2. Vrstva významových jednotek (Bedeutungseinheiten) — Významy slov, vět a souvětí. Centrální konstitutivní osa díla: z větných významů vyvěrají
+intencionální stavy a projektuje se svět.
+3. Vrstva schematizovaných vzhledů (schematisierte Ansichten) — Pohledové úhly, perspektivy a smyslové profily, jimiž se fiktivní svět zjevuje
+vnímateli. Percepční most k předmětům.
+4. Vrstva zobrazených předmětovostí (dargestellte Gegenständlichkeiten) — Fiktivní svět sám: postavy, prostor, čas a dějové události (např. zámek
+v Kafkově románu či Hamlet v Elsinoru).
+Polyfonická harmonie a metafyzické kvality:
+Každá ze čtyř vrstev vnáší své specifické hodnoty. Jejich souzvuk tvoří polyfonickou harmonii, z níž vyzařují metafyzické kvality (posvátno,
+tragično, groteskno, vznešeno).
+BLOK II: AKTIVNÍ ROLE VNÍMATELE V ONTOLOGII DÍLA
+Místa nedourčenosti (Unbestimmtheitsstellen) a konkretizace
+Schematičnost díla a místa nedourčenosti
+• Reálný předmět je do všech detailů plně určen (přesná
+barva očí, počet vlasů, rodokmen).
+• Intencionální objekt v díle je určen pouze konečným počtem
+vět či tahů štětce.
+• V textu nutně zůstávají MÍSTA NEDOURČENOSTI
+(Unbestimmtheitsstellen) – bílá místa, o nichž text mlčí (např.
+barva Hamletových očí, tvar stolu v pokoji).
+• Samotné umělecké dílo je proto pouhou schematickou
+kostrou.
+Konkretizace: Umělecké dílo vs. Estetický
+předmět
+• Teprve v recepci dochází ke KONKRETIZACI
+(Konkretisation): vnímatel zapojuje svou představivost a bílá
+místa dotváří.
+• Rozlišení dvou entit u Ingardena:
+– Umělecké dílo (Kunstwerk): Neměnná schematická
+struktura fixovaná ve fyzickém nosiči.
+– Estetický předmět (ästhetischer Gegenstand): Plně
+zpřítomněná, živě nazíraná aktualizace díla v mysli
+vnímatele.
+ONTOLOGICKÝ VZTAH DÍLA A PROŽITKU:
+Schematické dílo (potenciál) + Aktivní konkretizace vnímatele = Estetický předmět (aktuální prožitek)
+BLOK II: RECEPČNÍ ESTETIKA (KOSTNICKÁ ŠKOLA)
+Kostnická škola recepční estetiky: Hans Robert Jauß a Wolfgang Iser
+Hans Robert Jauß (1921–1997)
+(Estetika recepce)
+Hlavní dílo: Literaturgeschichte als Provokation der
+Literaturwissenschaft (1967)
+• Horizont očekávání (Erwartungshorizont): Soubor
+předporozumění, žánrových konvencí a zkušeností, s nimiž čtenář
+přistupuje k textu.
+• Estetická distance: Odchylka nového díla od stávajícího
+horizontu očekávání určuje jeho inovativnost a uměleckou hodnotu.
+• Dějiny recepce (Wirkungsgeschichte): Význam díla není
+neměnný, ale konstituuje se v historickém dialogu mezi textem a
+čtenáři v čase.
+Wolfgang Iser (1926–2007)
+(Teorie účinku)
+Hlavní díla: Die Appellstruktur der Texte (1970), Der Akt des Lesens
+(1976)
+• Apelová struktura a prázdná místa (Leerstellen): Text obsahuje
+nedourčená místa, která čtenáře aktivně provokují k dotváření
+významu.
+• Implikovaný čtenář (impliziter Leser): Role či pozice čtenáře
+vepsaná přímo do struktury textu, jež předurčuje podmínky jeho
+vnímání.
+• Akt čtení jako interakce: Čtení je dynamický proces, při němž
+dochází ke komunikaci a vzájemnému působení mezi textem a
+vědomím čtenáře.
+NÁVAZNOST NA FENOMENOLOGII ROMANA INGARDENA:
+Kostnická škola navazuje na Ingardenovu koncepci míst nedourčenosti a konkretizace: Jauss ji rozvíjí směrem ke kognitivní a historické sociologii literární
+recepce, zatímco Iser prohlubuje fenomenologickou psychologii čtenářského účinku a komunikace.
+BLOK II: STRUKTURÁLNĚ-SÉMIOTICKÉ POJETÍ UMĚLECKÉHO DÍLA
+Jan Mukařovský (1934/1936): Artefakt a estetický objekt
+1. Hmotný artefakt (Signifiant / Označující /
+Dílo-věc)
+• Fyzický výtvor umělce existující v reálném prostoru
+(pomalované plátno, otesaný mramor, vytištěná kniha, zvukové
+vlny v sále).
+• Artefakt je sám o sobě pouhým VNĚJŠÍM SMYSLOVÝM
+SYMBOLEM (nositelem znaku).
+• Přetrvává v čase relativně beze změny, avšak sám o sobě
+ještě není estetickým objektem – je pouze podnětem k jeho
+utvoření v kultuře.
+2. Estetický objekt (Signifié / Označované /
+Korelát)
+• Imateriální VÝZNAMOVÝ KORELÁT artefaktu, který existuje v
+KOLEKTIVNÍM VĚDOMÍ dané společnosti a epochy.
+• Vzniká tehdy, když publikum vnímá artefakt na pozadí
+dobového systému estetických norem a společenských hodnot.
+• Felix Vodička (1969): Úkolem dějin umění je zkoumat
+historický sled proměnlivých konkretizací téhož artefaktu v
+čase.
+BIBLIOGRAFICKÉ PRAMENY CONCEPTU (JAN MUKAŘOVSKÝ):
+• Umění jako sémiotický fakt (1934) – přednáška na VIII. mezinárodním filosofickém kongresu v Praze (vymezení artefaktu jako smyslového znaku a
+estetického objektu jako významu).
+• Estetická funkce, norma a hodnota jako sociální fakty (1936) – Praha: Fr. Borový (rozpracování kolektivního vědomí a estetického objektu).
+BLOK II: METODOLOGICKÉ SROVNÁNÍ PRO ZKOUŠKU
+Roman Ingarden vs. Jan Mukařovský: Kde se potkávají a kde se rozcházejí?
+Roman Ingarden (Fenomenologie)
+• Teoretický rámec: Husserlovská fenomenologie vědomí
+a ontologie esencí.
+• Dvojice pojmů: Umělecké dílo (schematický
+intencionální předmět) × Estetický předmět
+(konkretizace).
+• Povaha konkretizace: Primárně INDIVIDUÁLNÍ AKT
+VĚDOMÍ osamělého vnímatele komunikujícího se
+strukturou textu.
+• Normativita: Rozlišuje 'adekvátní' a 'neadekvátní'
+konkretizace podle věrnosti neměnné kostře díla.
+Jan Mukařovský (Pražský strukturalismus)
+• Teoretický rámec: Saussurovská strukturální lingvistika,
+sémiotika a sociologie kultury.
+• Dvojice pojmů: Hmotný artefakt (vnější znakový nosič)
+× Estetický objekt (význam v kolektivním vědomí).
+• Povaha konkretizace: Primárně SOCIÁLNÍ A
+HISTORICKÝ PROCES řízený dobovým systémem
+kolektivních norem.
+• Normativita: Neexistuje jedna věčná správná
+konkretizace; každá epocha legitimně přetváří estetický
+objekt.
+BLOK III: KRIZE UZAVŘENÉHO DÍLA A VÝZNAMOVÁ PLURALITA
+Umberto Eco (1932–2016) a koncept Otevřeného díla (Opera aperta, 1962)
+Umberto Eco: Narozen v Alessandrii, profesor sémiotiky v Bologni, žák L. Pareysona v Turíně. Spojil medievalistiku, sémiotiku (Lector
+in fabula), teorii masové kultury (Skeptikové a těšitelé) i románovou tvorbu (Jméno růže). Spoluzakladatel neoavantgardní Gruppo 63.
+1. Interpretační otevřenost
+• V obecném smyslu je každé
+umělecké dílo otevřené, neboť nabízí
+pluralitu čtení a vyžaduje spolupráci
+vnímatele.
+• Tradiční a středověká díla (Dante)
+však vnímání svazovala pevným
+alegorickým a dogmatickým klíčem.
+2. Strukturální otevřenost
+• Moderní umění programově opouští
+definitivní uspořádání formy.
+• Autor nevytváří uzavřený tvar (opus
+perfectum), nýbrž pole možností
+(matrici). Konečné sestavení svěřuje
+interpretovi či náhodě.
+• Odráží moderní vědu (relativita,
+kvantová neurčitost).
+3. Dílo v pohybu (In
+movimento)
+• Nejradikálnější projev: kinetické a
+procesuální struktury proměňující se
+v reálném čase před očima a ušima
+publika.
+• Přímý předobraz nelineárních
+struktur, hypertextu a interaktivních
+médií (most k TIM)!
+BLOK III: KONKRÉTNÍ PŘÍKLADY OTEVŘENÉHO DÍLA
+Jak vypadá Opera aperta v umělecké praxi neoavantgardy?
+Čtyři modelové případy z hudby, sochařství a literatury demonstrující strukturální otevřenost a aleatoriku v praxi:
+1. K. Stockhausen: Klavierstück XI (1956)
+• 19 hudebních fragmentů na archu papíru.
+• Klavírista sám volí jejich pořadí, dynamiku a tempo podle toho,
+kam mu padne zrak.
+2. John Cage: 4'33" (1952)
+• Interpret 4 minuty a 33 sekund nezahraje ani tón.
+• Obsahem díla se stávají nepředvídatelné zvuky prostředí a
+náhodné projevy publika v sále.
+3. A. Calder: Mobily (od 1931/1932)
+Zavěšené kovové skulptury uváděné do
+pohybu prouděním vzduchu.
+Socha opouští nehybnost a stává se
+proměnlivým časoprostorovým tvarem.
+4. J. Cortázar: Nebe, peklo, ráj (1963)
+• Román Rayuela s návodem na dvojí čtení.
+• Lze jej číst lineárně (1–56), nebo přeskakovat mezi 155
+kapitolami podle klíče či volby.
+BLOK IV: ESTETIKA PERFORMATIVITY A DEMATERIALIZACE DÍLA
+Erika Fischer-Lichte (Ästhetik des Performativen, 2004): Dílo jako událost
+Od materiálního artefaktu k efemérní
+události (Event)
+• Německá teatroložka Erika Fischer-Lichte analyzuje
+radikální obrat 60. let 20. století (happening, fluxus, body
+art, akční umění).
+• Umělci opouštějí produkci trvalých hmotných předmětů
+pro muzea a místo toho inscenují neopakovatelné
+časoprostorové UDÁLOSTI (events / Ereignis).
+• V performanci se stírá hranice mezi tvůrcem a dílem:
+tělo performera je zároveň materiálem, nástrojem i
+médiem tvorby.
+Tělesná koprezence a zpětná vazba
+(Feedback Loop)
+• Podstatou performance je TĚLESNÁ KOPREZENCE
+(společná přítomnost) umělce a diváků 'tady a teď'.
+• Autopoietická smyčka zpětné vazby (feedback loop):
+Reakce, dech a chování diváků přímo spolutvoří a mění
+průběh akce v reálném čase.
+• Příklad: Marina Abramović – Rhythm 0 (1974) či Lips of
+Thomas (1975).
+• Ontologický paradox: Performance nelze uchovat v
+depozitáři; po jejím skončení zbývá pouhá dokumentace
+(video, fotografie, relikvie).
+BLOK V: KLÍČOVÝ TEXT KURZU – WALTER BENJAMIN (1935/1936/1939)
+Walter Benjamin: Originál, „Tady a teď“ a pojem aury
+DOPORUČENÁ ILUSTRACE:
+PORTRÉT AUTORA
+Walter Benjamin
+(1892–1940)
+Kritik, esejista a filozof kultury
+(Přímý odkaz naleznete v poznámkách
+přednášejícího)
+Manuální kopie vs. Technická reprodukce (Fotografie a film)
+• Umělecké dílo bylo v dějinách vždy reprodukovatelné (žáci kopírovali mistry,
+ražba mincí, dřevořez).
+• Zlom v 19. a 20. století: Technická reprodukce dosahuje autonomie a stává se
+sama uměním (film).
+• Ztráta jedinečnosti: I u nejdokonalejší reprodukce odpadá TADY A TEĎ (Hier und
+Jetzt) díla – jeho neopakovatelná existence na určitém místě.
+Co je to „aura“ uměleckého díla?
+• Na jedinečném 'tady a teď' spočívá PRAVOST (autenticita) originálu: jeho fyzické
+stárnutí, patina i dějiny vlastnictví.
+• Souhrn této neopakovatelné jedinečnosti nazývá Benjamin AUROU.
+• Definice aury: „Jedinečné zjevení dálky, jakkoli blízko může být.“ Aura vyvolává
+pocit posvátné úcty a nepřekročitelného odstupu.
+BLOK V: SOCIÁLNÍ PŘÍČINY ROZPADU AURY A PROMĚNA FUNKCE DÍLA
+Od kultovní hodnoty (Kultwert) k výstavní hodnotě (Ausstellungswert)
+1. Kultovní hodnota (Kultwert) – V lůně
+rituálu
+• Nejstarší díla vznikla ve službách magického rituálu
+(jeskyně Lascaux) a náboženského kultu (gotická
+madona).
+• U kultovního díla je důležitější to, ŽE EXISTUJE, než
+aby bylo viděno (socha božstva v nepřístupné cele
+chrámu, zahalené madony v půstu).
+• Renesanční sekulární kult krásy byl podle Benjamina
+profánní formou rituálu uchovávající auru jedinečnosti.
+2. Výstavní hodnota (Ausstellungswert) –
+Emancipace
+• Technická reprodukovatelnost emancipuje umělecké
+dílo z jeho parazitního bytí v rituálu.
+• S ústupem kultovní hodnoty roste VÝSTAVNÍ
+HODNOTA: dílo je koncipováno pro masovou cirkulaci a
+vystavování.
+• Ztráta originálu u fotografie a filmu: filmový tisk z
+negativu produkuje tisíce rovnocenných exemplářů.
+Otázka po 'originálu' ztrácí smysl!
+• Benjaminův závěr: V okamžiku, kdy v umění selhává
+měřítko pravosti, celá sociální funkce umění se převrací
+– místo rituálu je nově založeno v POLITICE.
+BLOK V: HISTORICITA LIDSKÉHO VNÍMÁNÍ A RECEPCE FILMU
+Usebrání (Sammlung) vs. Rozptýlení (Zerstreuung)
+Tradiční recepce: Usebrání (Sammlung)
+• Před tradičním obrazem stojí osamělý měšťanský divák
+v postoji zbožné kontemplace a usebrání (Sammlung).
+• Směr pohlcení: „Ten, kdo se před uměleckým dílem
+usebírá, se do něho ponořuje; vchází do tohoto díla jako
+onen čínský malíř v legendě při pohledu na svůj
+dokončený obraz.“
+• Obraz diváka vybízí ke klidnému rozjímání a
+individuálnímu estetickému soustředění.
+Masová recepce: Rozptýlení (Zerstreuung)
+• Naproti tomu rozptýlená masa diváků v kině ponořuje
+umělecké dílo do sebe.
+• Šokový účinek filmového střihu: divák nemůže
+spočinout na záběru – jakmile jej oko zachytí, obraz se
+proměnil. Tok asociací je neustále přerušován taktilním
+šokem střihu.
+• Paradigma architektury: Budovy byly odjakživa vnímány
+v rozptýlení a zvykem (návykovým průchodem). Film
+trénuje moderního člověka na šokový rytmus velkoměsta.
+BLOK VI: FUNDAMENTÁLNĚ-ONTOLOGICKÉ A HERMENEUTICKÉ POJETÍ DÍLA
+Martin Heidegger (1889–1976): Dílo jako dění pravdy a věcnost věci
+Původ uměleckého díla (1935/1936, tisk 1950)
+● Odmítnutí subjektivistické estetiky prožitku (Erlebnis) i látkově-formálního schématu
+(hylé-morfé).
+● Rozlišení 3 způsobů bytí: pouhá věc (balvan), náčiní (boty – služebnost a
+spolehlivost) a umělecké dílo (Werk).
+● Na van Goghově obrazu selských bot a řeckém chrámu ukazuje: Dílo je DĚNÍM
+PRAVDY JAKOŽTO NESKRYTOSTI (alétheia).
+● Spor Světa a Země: Dílo ustavuje Svět (dějinný smysl) a staví sem Zemi (skrývající
+se hmotný základ).
+Přednáška Věc (Das Ding, 1950): Džbán a součtveří (Geviert)
+● Kritika vědy a techniky redukující věci na pouhé disponibilní objekty
+(Gegenstände).
+● Příklad džbánu: Podstata džbánu není v hlíně, nýbrž v PRÁZDNĚ, jež
+pojímá a daruje nápoj.
+● Věc věcní (Das Ding dingt): Pravá věc – stejně jako dílo – shromažďuje
+SOUČTVEŘÍ (das Geviert): Zemi, Nebe, Božské a Smrtelníky.
+BLOK VI: FILOZOFICKÁ HERMENEUTIKA UMĚLECKÉHO DÍLA
+Hans-Georg Gadamer (1900–2002): Dílo jako hra, slavnost a splývání horizontů
+Kritika estetického vědomí a ontologie hry
+(Spiel)
+• V díle Pravda a metoda (Wahrheit und Methode, 1960)
+odmítá 'estetické rozlišení', jež vytrhává dílo do sterilního
+muzea.
+• Ontologie hry (Spiel): Hra není subjektivním postojem
+hráče; HRA MÁ PRIMÁT NAD HRÁČI a vtahuje je do
+svého pohybu.
+• Proměna v útvar (Verwandlung ins Gebilde): Dílo vzniká
+tehdy, když se hra odpoutá od nahodilosti a stane se
+samostatným tvarem, který však žije jen ve svém
+pokaždé novém předvedení a vnímání.
+Symbol, slavnost (Fest) a splývání
+horizontů
+• V Aktualitě krásného (1977) vymezuje 3 pilíře: HRU,
+SYMBOL (odkaz k celku) a SLAVNOST.
+• Časová struktura slavnosti: „Slavnost jest jen potud,
+pokud je slavena“ – ruší lineární čas a zakládá
+společenství.
+• Dějiny působení (Wirkungsgeschichte) a splývání
+horizontů (Horizontverschmelzung):
+Porozumění je živým dialogem, v němž dochází ke
+splývání dějinného horizontu díla a horizontu předsudků
+dnešního interpreta.
+SHRNUTÍ LEKCE A PŘÍPRAVA KE ZKOUŠCE
+Glosář klíčových pojmů a studijní literatura k 6. tématu
+Glosář klíčových pojmů ke zkoušce:
+• Opus perfectum et absolutum: Uzavřené, notované a stálé dílo
+přetrvávající po smrti tvůrce (Listenius 1537).
+• Čistě intencionální předmět (Ingarden): Heteronomní útvar tvořený
+4 vrstvami a místy nedourčenosti, jež čtenář zaplňuje v konkretizaci.
+• Artefakt × Estetický objekt (Mukařovský): Fyzický smyslový nosič
+(signifiant) × významový korelát v kolektivním vědomí (signifié).
+• Autografické × Alografické (Goodman): Dílo vázané na historii
+vzniku (malba) × dílo určené notačním systémem (hudba, text).
+• Otevřené dílo (Eco): Dílo koncipované jako pole možností, zvoucí
+interpreta k aktivnímu spolutvoření formy.
+• Aura & Výstavní hodnota (Benjamin): Zjevení jedinečné dálky
+vázané na 'tady a teď'; reprodukce rozkládá auru a posouvá umění
+k politice.
+• Spor Světa a Země (Heidegger) & Splývání horizontů (Gadamer):
+Dílo jako dění pravdy (alétheia) a hermeneutická hra.
+Povinná a doporučená literatura (v IS MU):
+• BENJAMIN, Walter: Umělecké dílo ve věku své technické
+reprodukovatelnosti (1936). In: Literárněvědné studie, Praha:
+Oikoymenh, 2009, s. 299–326 (přel. M. Ritter); popř. in: Dílo a jeho
+zdroj, Praha: Odeon, 1979.
+• INGARDEN, Roman: Umělecké dílo literární (1931). Praha: Odeon,
+1989 (přel. A. Mokrejš, kap. I, VIII, IX, XIII); srov. též O poznávání
+literárního díla, Praha: Čs. spisovatel, 1967.
+• MUKAŘOVSKÝ, Jan: Umění jako sémiologický fakt (1934/1936). In:
+Studie I, Brno: Host, 2000, s. 72–78.
+• ECO, Umberto: Otevřené dílo. Praha: Argo, 2015.
+• HEIDEGGER, Martin: Původ uměleckého díla. Praha: Oikoymenh,
+2016; a esej Věc (Das Ding), in: Básnicky bydlí člověk, 2006.
+• GADAMER, Hans-Georg: Pravda a metoda I. Praha: Triáda, 2010; a
+Aktualita krásného, Praha: Triáda, 2003.
+• GOODMAN, Nelson: Jazyky umění. Praha: Academia, 2007.
+• GOEHR, Lydia: The Imaginary Museum of Musical Works. Oxford:
+Clarendon Press, 1992 (rev. 1994).
+KONTROLNÍ OTÁZKY: 1. Porovnejte konkretizaci u Ingardena a estetický objekt u Mukařovského. · 2. Proč podle Benjamina technická
+reprodukce rozkládá auru? · 3. Uveďte příklad otevřeného díla.

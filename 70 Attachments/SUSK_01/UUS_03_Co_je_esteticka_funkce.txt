@@ -1,0 +1,451 @@
+ÚVOD DO UMĚNOVĚDNÝCH STUDIÍ
+Téma 3: Co je estetická funkce?
+Strukturalistické pojetí, estetická autonomie a instituce koncertu
+Společný propedeutický základ pro programy SUS a TIM · Filozofická fakulta Masarykovy univerzity
+Vyučující: doc. PhDr. Mikuláš Bek, Ph.D.
+VÝSTUPY Z UČENÍ DLE BLOOMOVY TAXONOMIE
+Cíle lekce: Co si odnesete z dnešní přednášky?
+1. Znalosti & Teorie
+Vysvětlit Mukařovského triádu:
+funkce – norma – hodnota v
+dynamickém vztahu.
+Popsat antropologické založení
+estetiky jako univerzální lidské
+potřeby řádu.
+2. Analýza & Pojmy
+Diskutovat estetickou funkci jako
+„quasi-funkci“ (bez vnějšího účelu)
+a „meta-funkci“.
+Analyzovat polyfunkčnost
+artefaktů (K. Chvatík) a vymezit
+roli estetické dominanty.
+3. Dějiny & Nová média
+Aplikovat pojem funkčního posunu
+(jeskynní malby, ready-made,
+dějiny koncertu).
+Zhodnotit napětí mezi estetikou a
+utilitou v UI/UX designu a
+videohrách (TIM).
+AKTIVIZAČNÍ DISKUSE DO PLÉNA
+K zamyšlení: Kde všude se setkáváme s estetičnem?
+„Je estetická funkce výsadou galerie a koncertní síně, nebo ji nacházíme i u smartphonu, tetování, automobilu či
+rituálního stolování?“
+Tradiční umění (Instituce)
+Galerijní malba, symfonická
+hudba, socha.
+Estetická funkce vystupuje jako
+dominanta chráněná
+institucionálním rámcem.
+Užitkový design &
+Technologie
+Chytré telefony, automobily,
+spotřební zboží.
+Estetická funkce je v těsném
+sepětí s ergonomií, technologií a
+trhem.
+Každodennost & Tělesnost
+Tetování, úprava těla, stolování,
+rituály.
+Estetická funkce jako základní
+nástroj kultivace a sociální identity
+člověka.
+HISTORICKO-EPISTEMOLOGICKÝ ZLOM
+Změna paradigmatu: Od podstaty k relaci
+Tradiční filozofická estetika (Nauka o
+krásnu)
+• Krása pojímána jako metafyzická či objektivní
+vlastnost jsoucna (Platón, scholastika).
+• Hledání neměnných kánonů, harmonických
+proporcí a absolutního ideálu.
+• Statický koncept: artefakt buď krásu objektivně má,
+nebo nemá.
+Strukturalistická estetika (Teorie
+sociálních funkcí)
+• Krása chápána jako dynamická vztahová kvalita
+mezi artefaktem a subjektem.
+• Odmítnutí věčných podstat; estetično existuje
+pouze v sociálním čase a komunikaci.
+• Přechod od spekulativní metafyziky k empiricky a
+sémioticky zakotvené vědě o umění.
+VĚDECKÉ KOŘENY ČESKÉHO STRUKTURALISMU
+Pražská škola a sémiotický obrat (1926)
+Ženevská lingvistika
+Ferdinand de Saussure: Cours de
+linguistique générale (1916).
+Synchronní zkoumání systému
+jazyka (langue) a znaku jako
+diference.
+Ruský formalismus
+Roman Jakobson, Viktor Šklovskij,
+Jurij Tyňanov.
+Pojem ozvláštnění (ostraněnije):
+vytržení ze stereotypu a poetická
+funkce znaku.
+Pražská škola (Pražský
+lingvistický kroužek 1926)
+Vilém Mathesius, Roman
+Jakobson, Jan Mukařovský.
+Aplikace strukturální a sémiotické
+metody na obecnou teorii umění a
+kultury.
+KLÍČOVÝ TEORETICKÝ TEXT (1936)
+Jan Mukařovský: Estetická funkce, norma a hodnota jako sociální fakty
+„Funkci chápeme jako aktivní vztah mezi věcí a cílem... Hodnota je užitečnost k tomuto cíli. Norma je pravidlo
+regulující oblast jisté kategorie hodnot.“
+FUNKCE (Vztah k cíli)
+Aktivní energetické nasměrování
+artefaktu k určitému lidskému
+účelu, prožitku či jednání.
+NORMA (Regulativ)
+Společensky sdílená soustava
+pravidel a kánonů určující, co je v
+dané epoše pokládáno za
+náležité.
+HODNOTA (Užitečnost)
+Procesuální výsledek posouzení,
+nakolik artefakt normu naplňuje,
+inovuje či produktivně překračuje.
+STRUKTURA ESTETICKÉHO PROŽITKU
+Tři konstitutivní znaky estetické funkce
+1. Izolace předmětu
+Potlačení bezprostřední utility.
+Pozornost vnímatele se obrací na
+znak sám, na jeho vnitřní
+uspořádání, zvuk a formu.
+Vytržení předmětu z běžného
+řetězce praktických příčin a
+následků.
+Vznik pomyslného rámu: dílo se
+stává svébytným samoúčelem.
+2. Libost
+Schopnost vyvolat specifickou
+libost (harmonii, katarzi,
+zneklidnění).
+Schopnost zesilovat jiné funkce
+(“průhlednost”).
+3. Zastupování jiných
+funkcí
+Schopnost suplovat či
+kompenzovat funkce, kterých
+artefakt historicky pozbyl.
+DIALEKTIKA STRUKTURÁLNÍHO POJETÍ
+Vnitřní paradox: Proč není estetická funkce běžnou funkcí?
+Absence vnější utility
+• Běžné praktické funkce jsou instrumentální (kladivo
+zatlouká, kabát hřeje, lék léčí).
+• Estetická funkce nemá žádný přímý vnější
+materiální účel; obrací se dovnitř díla.
+• Z hlediska přísné instrumentální teleologie funguje
+jako „zdánlivá funkce“ či fiktivní quasi-funkce.
+Funkce nejvyššího řádu
+• Absence vnější utility neznamená prázdnotu ani
+zbytečnost v kultuře.
+• Estetická funkce organizuje vnitřní celek artefaktu
+a uvádí ostatní funkce do vzájemného napětí.
+• Působí jako integrující „funkce funkcí“
+(meta-funkce), jež člověku zprostředkovává celistvý
+postoj ke světu.
+STRUKTURÁLNÍ ESTETIKA A TEORIE FUNKCÍ
+Princip polyfunkčnosti výtvorů
+Pět základních funkčních sfér artefaktu
+• Praktická / utilitární (bezprostřední materiální užitek
+a spotřeba).
+• Teoretická / kognitivní (zprostředkování poznání a
+popis reality).
+• Symbolická / sakrální (odkaz k transcendenci a
+náboženskému kultu).
+• Sociální / politická (reprezentace moci, prestiže a
+skupinové soudržnosti).
+• Estetická (uspořádání formy, potěšení z vnímání,
+reflexe znaku).
+Koncept estetické dominanty
+• Žádný lidský artefakt není striktně monofunkční.
+• Rozdíl mezi uměním a neuměním spočívá v
+hierarchii: v uměleckém díle je estetická funkce
+dominantou.
+• Estetická dominanta ostatní funkce neruší, nýbrž je
+sjednocuje do dynamického estetického objektu.
+HISTORICKÝ PŘÍKLAD FUNKČNÍHO POSUNU
+Příklad politického plakátu – Sociální demokracie 1946
+HISTORICKÁ DYNAMIKA KULTURY
+Princip funkčního posunu v čase a prostoru
+Materiální artefakt vs. sociální funkce
+• Hmotný artefakt zůstává fyzicky identický, ale
+společnost zásadně mění způsoby jeho užívání.
+• Proměna společenského kontextu vede k přesunu
+dominantní funkce do pozadí a naopak.
+• Uměleckost není materiální vlastnost, ale
+proměnlivý historický statut.
+Základní směry funkčního posunu
+• Od mimoumělecké funkce k estetické (kultovní
+ikona → galerijní exponát).
+• Od estetické funkce k utilitární (autorská melodie
+→ vyzvánění telefonu / jingle).
+• Polyfunkční oscilace (architektura neustále
+vyvažuje obytnost s vizuální reprezentací).
+HISTORICKÝ PŘÍKLAD FUNKČNÍHO POSUNU
+Pravěké malby v jeskyni Lascaux (cca 17 000 př. n. l.)
+Původní funkce: Magicko-rituální
+● Malby umístěné v temných, nepřístupných chodbách.
+● Nástroj lovecké magie a klanové iniciace, nikoli výstavní exponát pro
+estetické kochání.
+Dnešní funkce: Esteticko-historická
+● Magický rituální kontext dávno zanikl.
+● Dílo vnímáme jako vrcholné pravěké umění a obdivujeme kompozici,
+dynamiku linie a barevnost.
+RADIKÁLNÍ ZMAŘENÍ PRAKTICKÉ UTILITY
+Marcel Duchamp: Kolo z bicyklu (1913)
+1. Zmaření primární funkce
+● Kolo má jezdit, stolička slouží k sezení.
+● Spojením obou předmětů jsou praktické funkce zničeny: usednout nelze, kolo
+se točí naprázdno na místě.
+2. Ustavení estetické kontemplace
+● Uvolněná pozornost se soustředí na pohyb paprsků kola, rytmus a čistou
+formu.
+● Laboratorní ukázka Mukařovského izolace znaku a vzniku quasi-funkce.
+MEZNÍ BOD DĚJIN UMĚNÍ: ČISTÝ READY-MADE
+Marcel Duchamp: Fontána (1917 / R. Mutt)
+1. Destrukce funkce kontextem
+● Sériový tovární pisoár otočený o 90 stupňů a signovaný pseudonymem.
+● Vyřazení z praktické sanity; změna rámce a diskurzu namísto tvarování
+hmoty.
+2. Zrod institucionální teorie
+● Umělecká hodnota není materiální vlastností, nýbrž výsledkem zarámování
+a instituce (A. Danto, G. Dickie).
+● Naprosté vítězství esteticko-teoretické funkce nad utilitou.
+FILOZOFICKÉ ZALOŽENÍ AUTONOMIE
+Immanuel Kant: Kritika soudnosti (1790)
+Bezzájmové zalíbení (interesseloses
+Wohlgefallen)
+• Estetický soud není založen na tělesné smyslové
+příjemnosti ani na morálním prospěchu.
+• Vnímatel se raduje z pouhé formy a kontemplace,
+aniž by si předmět přivlastňoval.
+• Oproštění od praktického a materiálního sobectví.
+Účelnost bez účelu (Zweckmäßigkeit
+ohne Zweck)
+• Umělecké dílo vykazuje vnitřní soulad, jako by bylo
+stvořeno k určitému záměru.
+• Tento záměr však nelze převést na žádný vnější
+praktický cíl.
+• Ustavení moderního konceptu estetické
+autonomie: umění je svébytným světem.
+OD OSVÍCENSTVÍ K MODERNÍMU SYSTÉMU UMĚNÍ
+Schillerova svobodná hra a Gombrichův zlom v tradici
+Friedrich Schiller: Pud hry (Spieltrieb,
+1795)
+• Člověk rozpolcen mezi látkovým pudem (fyzická
+nutnost) a formálním pudem (rozumové zákony).
+• Teprve v estetické svobodné hře překonává
+nesvobodu: „Člověk je plně člověkem jen tam, kde si
+hraje.“
+• Estetická výchova jako cesta k politické a vnitřní
+svobodě.
+Ernst Gombrich: Zlom v tradici kolem
+roku 1800
+• Rozpad tradičního cechovního mecenátu: církev a
+aristokracie ztrácejí monopol na zakázky.
+• Umělec přestává být řemeslníkem plnícím vůli
+mecenáše a stává se svobodným tvůrcem na
+anonymním trhu.
+• Zrod moderního uměleckého provozu a kritiky.
+SOCIOLOGICKÝ VÝKLAD AUTONOMIE
+Estetická autonomie není bezfunkčnost ve světě
+Mýtus „slonovinové věže“ (Kritika
+lartpourlartismu)
+• Naivní chápání tvrdí, že autonomní umění nemá se
+společností nic společného a existuje v prázdnu.
+• Omyl: žádný lidský výtvor ani instituce nemůže stát
+mimo společenské vztahy a mocenské pole.
+Autonomie jako kritická a kompenzační
+funkce
+• Odmítnutí bezprostřední služebnosti vůči politice či
+trhu je samo o sobě sociálním aktem.
+• Theodor W. Adorno: umění si uchovává svou
+kritickou pravdivost právě tím, že odmítá být pouhým
+zbožím.
+• Prostor pro svobodnou reflexi a společenskou
+sebereflexi.
+EXKURZ: HISTORICKÁ SOCIOLOGIE HUDBY
+Koncert jako institucionální ztělesnění autonomie
+Korelát estetické funkce
+Autonomie nevzniká ve vakuu, ale
+potřebuje specifické instituce.
+Veřejný měšťanský koncert jako
+prostor vyhrazený výhradnímu
+poslechu.
+Odborná literatura
+Jürgen Habermas: Strukturální
+přeměna veřejnosti.
+Walter Salmen & H.-W. Heister:
+Kulturní a sociální dějiny koncertu.
+Funkční emancipace
+hudby
+Přechod od doprovodné kulisy
+(liturgie, ceremoniál, tanec) k
+autonomnímu tichému vnímání.
+HISTORICKÁ SÉMANTIKA HUDEBNÍHO ŽIVOTA
+Proměna slova „koncert“ v dobových lexikonech
+J. Mattheson (1713)
+Das neu-eröffnete Orchestre.
+Slovo chápáno ve smyslu
+concertare (zápasit, ladit).
+Označuje kompoziční formu (sólo
+× tutti), nikoli veřejnou instituci.
+J. H. Zedler (1733)
+Universal-Lexicon.
+Koncert jako soukromá hudební
+zkouška znalců a provozovatelů
+za zavřenými dveřmi. Chybí
+oddělené pasivní publikum.
+H. Ch. Koch (1802)
+Musikalisches Lexikon.
+Veřejná produkce přístupná za
+vstupné v sále. Ustaveno moderní
+rozdělení: hrající profesionálové
+vs. platící tiší posluchači.
+HUDBA V PŘED-AUTONOMNÍ ÉŘE
+Hudba jako ceremoniální kulisa: Banket Ferdinanda IV. (1651)
+Prostorové vytlačení hudby
+● Hudebníci jsou umístěni na vzdálené empoře v koutě
+sálu, mimo zorné pole hodovníků.
+● Akustická kulisa stolování (Tafelmusik) bez nároku na
+autonomní pozornost.
+Podřízenost ceremoniálu
+● Hosté jedí, připíjejí a konverzují.
+● Estetická funkce je zcela podřízena praktické funkci
+panovnické reprezentace a gastronomického rituálu.
+SAKRÁLNÍ VÁZANOST HUDEBNÍHO PROVOZOVÁNÍ
+Geistliche Seelen-Musik: Collegium musicum St. Gallen (1694)
+Hudba jako nástroj spásy
+● Frontispis barokního kancionálu znázorňuje hudbu jako
+most k nebesům.
+● Účelem není estetická libost sama o sobě, nýbrž modlitba a
+pokání (soli Deo gloria).
+Collegium musicum
+● Provozování hudby jako cíl setkání, ovšem bez publika.
+ZLOM V DĚJINÁCH PUBLIKA
+Zrod posluchače: Collegium musicum v Basileji (1790)
+Od hraní k tichému poslechu
+● Původně amatérská sdružení měšťanů pro společné
+muzicírování.
+● Koncem 18. století dochází k diferenciaci: část hraje na pódiu,
+část usedá jako soustředěné publikum.
+Vznik koncertní intimity
+● Na obraze vidíme první posluchače, kteří nejedí ani
+netančí, nýbrž naslouchají.
+● Počátek nového typu estetické zkušenosti.
+TRIUMF AUTONOMIE V 19. STOLETÍ
+Programová různorodost na počátku 19. století
+Eklektismus a žánrový kontrast
+● Spojení duchovní hudby (chorál, Händel), exotismů a
+programních skladeb.
+● Koncert jako pestrá směs atraktivních čísel cílící na široké
+publikum.
+Dramaturgie: Abbé Vogler (1807)
+● Důraz na imitační a iluzivní prvky (např. znázornění bouře
+na Rýnu či obležení Jericha).
+● Dobový pramen dokládající přechod k novému typu
+estetické zkušenosti.
+TRIUMF AUTONOMIE V 19. STOLETÍ
+Kultura ticha a chrám umění: Salle Pleyel (1855)
+Architektura posvátného ticha
+● Sál jako chrám umění (Kunstreligion): zhasnutí
+světel, ticho, zákaz potlesku mezi větami.
+● Poslech absolutní hudby jako duchovní kontemplace
+(Eduard Hanslick).
+● Standardizace koncertního programu a kánon
+mistrovských děl
+DRUHÝ ČLEN MUKAŘOVSKÉHO TRIÁDY
+Estetická norma: Společenský kánon a jeho narušování
+Norma v mimoumělecké praxi
+(Regulace)
+• Společenská pravidla vkusu, módy, etikety a
+užitkového designu.
+• Cílem v běžném životě je normu naplnit a dodržet
+(být vkusně oblečen, správně stolovat).
+• Posiluje sociální soudržnost a stabilitu kultury.
+Norma v moderním umění (Inovace a
+rebelie)
+• V umění pouhé mechanické dodržení normy plodí
+akademismus, nudu a kýč.
+• Estetická hodnota vzniká produktivním a
+záměrným narušením dobové normy.
+• Avantgardní strategie: estetika šoku, atonalita,
+abstrakce, dekonstrukce očekávání.
+TŘETÍ ČLEN MUKAŘOVSKÉHO TRIÁDY
+Estetická hodnota: Procesuální událost v recepci
+Kritika objektivismu a subjektivismu
+• Hodnota není fyzickou vlastností barvy či tónu
+(kdyby byla, neměnila by se v čase).
+• Hodnota není pouhou libovůlí jednotlivce (pak by
+nebyla možná společenská domluva a kánon).
+Hodnota jako dynamický děj
+(Konkretizace)
+• Vzniká v procesu konkrétního setkání materiálního
+artefaktu s vnímatelem v určitém čase.
+• Roman Ingarden: konkretizace estetického objektu.
+• Hodnota je neustále znovu vyjednávána kulturní
+komunitou (např. docenění van Gogha po smrti).
+UNIVERZÁLNOST ESTETICKÉHO ROZMĚRU
+Antropologické kořeny: Homo aestheticus
+Rytmizace reality
+Primární potřeba vnášet řád do
+chaosu smyslových vjemů.
+Rytmus, symetrie, proporce a
+melodie jako nástroje lidské
+orientace.
+Kultivace tělesnosti
+Tělo jako první plátno: tetování,
+oděv, účes, šperky.
+Estetické značkování věku,
+sociálního statusu a rituální role.
+Sakralizace všednosti
+Architektura obydlí, příprava jídla,
+rituály.
+Estetická funkce povyšuje
+biologické přežití na smysluplnou
+lidskou kulturu.
+MEZI OBORY: DIALOG SUS & TIM
+Případová studie: Estetická funkce v praxi obou programů
+SUS: Historický artefakt v muzeu
+• Restaurování gotického deskového oltáře.
+• Konflikt funkcí: liturgická paměť vs. muzeální
+vystavení vs. estetický obdiv diváka.
+• Jak uchovat původní posvátnost v sekulárním
+galerijním prostoru?
+TIM: UI/UX design a herní světy
+• Uživatelské rozhraní smartphonů a videoherní
+grafika (např. Elden Ring).
+• Konflikt funkcí: vizuální atmosféra a imerze
+(estetika) vs. přehlednost ovládání a plynulost
+odezvy (utilita).
+• Estetická dominance v herním designu korigovaná
+hratelností.
+SEMINÁRNÍ ČETBA A INTERPRETACE PRAMENE
+Walter Benjamin: Od kultovní hodnoty k hodnotě výstavní
+Kultovní hodnota (Kultwert) a rituál
+• Původní ukotvení uměleckého díla v magickém a
+náboženském kultu.
+• Auratické dílo existuje pro božstvo; jeho existence
+je důležitější než to, zda je viděno lidmi.
+Výstavní hodnota (Ausstellungswert) a
+emancipace
+• S technickou reprodukcí (fotografie, film) a
+sekularizací se dílo vyvazuje z rituálu.
+• Dílo je určeno pro masové vnímání v galerii;
+estetická a politická funkce dominují.
+• Benjaminova teorie je ukázkovou případovou studií
+Mukařovského funkčního posunu!
+ZÁVĚREČNÉ SHRNUTÍ A ZDROJE
+Rekapitulace: Glosář klíčových pojmů a literatura
+Klíčové pojmy:
+• Estetická funkce: Aktivní vztah mezi předmětem a cílem; upoutává pozornost ke znaku samému.
+• Estetická norma & hodnota: Společenský kánon (norma) a dynamický výsledek recepce v kultuře (hodnota).
+• Polyfunkčnost artefaktu: Koexistence více funkcí v předmětu s nadvládou estetické dominanty v umění.
+• Funkční posun: Historická proměna dominantní funkce hmotného artefaktu v proměnlivém čase.
+Studijní literatura a zdroje v IS MU:
+• Povinná četba: MUKAŘOVSKÝ, Jan. Estetická funkce, norma a hodnota jako sociální fakty (1936).
+• Seminární četba: BENJAMIN, Walter. Umělecké dílo ve věku své technické reprodukovatelnosti (1936).
+• Doporučená: CHVATÍK, K. Strukturální estetika. / SALMEN, W. Das Konzert: Eine Kulturgeschichte.
+• Odkaz do e-learningu: Texty v PDF, interaktivní kvízy a harmonogram jsou dostupné v Interaktivní osnově v IS MU.

@@ -1,0 +1,1513 @@
+New Media: a critical
+introduction
+Second Edition
+Martin Lister / Jon Dovey / Seth Giddings /
+Iain Grant / Kieran Kelly
+First published 2003
+This edition published 2009
+by Routledge
+2 Park Square, Milton Park, Abingdon, Oxon OX14 4RN
+Simultaneously published in the USA and Canada
+by Routledge
+270 Madison Ave, New York, NY 10016
+Routledge is an imprint of the Taylor & Francis Group, an informa business
+© 2003, 2009 Martin Lister, Jon Dovey, Seth Giddings, Iain Grant and Kieran Kelly
+All rights reserved. No part of this book may be reprinted or
+reproduced or utilised in any form or by any electronic,
+mechanical, or other means, now known or hereafter
+invented, including photocopying and recording, or in any
+information storage or retrieval system, without permission in
+writing from the publishers.
+British Library Cataloguing in Publication Data
+A catalogue record for this book is available from the British Library
+Library of Congress Cataloging-in-Publication Data
+New media : a critical introduction / Martin Lister . . . [et al.]. – 2nd ed.
+p. cm.
+Includes bibliographical references and index.
+1. Mass media—Technological innovations. I. Lister, Martin, 1947–
+P96.T42N478 2008
+302.23—dc22 2008026918
+ISBN10: 0-415-43160-3 (hbk)
+ISBN10: 0-415-43161-1 (pbk)
+ISBN10: 0-203-88482-5 (ebk)
+ISBN13: 978-0-415-43160-6 (hbk)
+ISBN13: 978-0-415-43161-3 (pbk)
+ISBN13: 978-0-203-88482-9 (ebk)
+This edition published in the Taylor & Francis e-Library, 2008.
+“To purchase your own copy of this or any of Taylor & Francis or Routledge’s
+collection of thousands of eBooks please go to www.eBookstore.tandf.co.uk.”
+ISBN 0-203-88482-5 Master e-book ISBN
+control. Combined with mobile telephony and digital video anti-capitalist demonstrators are
+now able to webcast near live information from their actions, beating news crews to the
+action and the transmission.
+Finally, it is necessary to mention the influential ideas of a peripheral member of the
+Frankfurt School, Walter Benjamin. He took issue, in some of his writing, with the cultural pessimism
+of his colleagues. In ‘The Work of Art in the Age of Mechanical Reproduction’, and
+‘The Author As Producer’, he argues that photography, film, and the modern newspaper, as
+media of mass reproduction, have revolutionary potential. Benjamin roots his argument in
+noticing some of the distinctive characteristics of these media, and the implications that he
+draws from them can be heard to echo today in the more sanguine estimations of the potential
+of new (digital) media. However, Benjamin sees that whether or not this potential will be
+realised is finally a matter of politics and not technology.
+1.5.5 Conclusion
+Section 5 has served to illustrate how the debates about new media, what it is, what it might
+be, what we would like it to be, rehearse many positions that have already been established
+within media studies and critical theory. Though the debates above are largely framed in
+terms of the amazing novelty of the possibilities that are opening up, they in fact revisit ground
+already well trodden. The disavowal of the history of new media thus appears as an ideological
+sleight of hand that recruits us to their essential value but fails to help us understand
+what is happening around us.
+1.6 New media: determining or determined?
+In previous sections of Part 1 of this book we have been looking at what kinds of histories,
+definitions and discourses shape the way we think about new media. We begin this final section
+by turning to examine two apparently competing paradigms, or two distinct approaches
+to the study of media, both of which underlie different parts of what will follow in this volume.
+At the centre of each of these paradigms is a very different understanding of the power
+media and technology have to determine culture and society. The long-standing question of
+whether or not a media technology has the power to transform a culture has been given a
+very high profile with the development of new media. It will repay the good deal of attention
+that we give it here and in Part 5. In this section we will investigate this issue and the debates
+that surround it by turning back to the writings of two key but very different theorists of media:
+Marshall McLuhan and Raymond Williams. It is their views and arguments about the issue,
+filtered through very different routes, that now echo in the debate between those who see
+new media as revolutionary or as ‘business as usual’ that we pointed to in (1.1).
+Although both authors more or less ceased writing at the point where the PC was about
+to ‘take off’ their analysis of the relationships between technology, culture and media continues
+to resonate in contemporary thought. As media theorists, both were interested in new
+media. It is precisely McLuhan’s interest to identify and ‘probe’ what he saw as big cultural
+shifts brought about by change in media technologies. Williams, too, speaks of ‘new media’
+and is interested in the conditions of their emergence and their subsequent use and control.
+While McLuhan was wholly concerned with identifying the major cultural effects that he saw
+new technological forms (in history and in his present) bringing about, Williams sought to
+show that there is nothing in a particular technology which guarantees the cultural or social
+outcomes it will have (Williams 1983: 130). McLuhan’s arguments are at the core of claims
+New media: determining or determined? 77
+that ‘new media change everything’. If, as McLuhan argued, media determine consciousness
+then clearly we are living through times of profound change. On the other hand, albeit in a
+somewhat reduced way, the ‘business as usual’ camp is deeply indebted to Williams for the
+way in which they argue that media can only take effect through already present social
+processes and structures and will therefore reproduce existing patterns of use and basically
+sustain existing power relations.
+1.6.1 The status of McLuhan and Williams
+In the mainstream of media studies and much cultural studies the part played by the technological
+element that any medium has is always strongly qualified. Any idea that a medium
+can be reduced to a technology, or that the technological element which is admitted to be a
+part of any media process should be central to its study, is strongly resisted. The grounds for
+this view are to be found in a number of seminal essays by Raymond Williams (1974: 9–31;
+1977: 158–164; 1983: 128–153), which, at least in part, responded critically to the ‘potent
+observations’ (Hall 1975: 81) of the Canadian literary and media theorist Marshall McLuhan.
+Williams’s arguments against McLuhan subsequently became touchstones for media studies’
+rejection of any kind of technological determinism.
+Yet, and here we meet one of the main sources of the present clash of discourses around
+the significance of new media, McLuhan’s ideas have undergone a renaissance – literally a
+rebirth or rediscovery – in the hands of contemporary commentators, both popular and academic,
+on new media. The McLuhanite insistence on the need for new non-linear (‘mosaic’
+is his term) ways of thinking about new media, which escape the intellectual protocols, procedures
+and habits of a linear print culture, has been taken up as something of a war cry
+against the academic media analyst. The charge that the neo-McLuhan cybertheorists make
+about media studies is made at this fundamental, epistemological level; that they simply fail
+to realise that its viewpoints (something, in fact, that McLuhan would claim we can no longer
+have) and methodologies have been hopelessly outstripped by events. As an early critic of
+McLuhan realised, to disagree with McLuhanite thinking is likely to be seen as the product of
+‘an outmoded insistence on the logical, ABCD minded, causality mad, one-thing-at-a-time
+method that the electronic age and its prophet have rendered obsolete’ (Duffy 1969: 31).
+Both Williams and McLuhan carried out their influential work in the 1960s and 1970s.
+Williams was one of the founding figures of British media and cultural studies. His rich, if at
+times abstract, historical and sociological formulations about cultural production and society
+provided some of the master templates for what has become mainstream media studies.
+Countless detailed studies of all kinds of media are guided and informed by his careful and
+penetrating outlines for a theory of media as a form of cultural production. His work is so
+deeply assimilated within the media studies discipline that he is seldom explicitly cited; he has
+become an invisible presence. Wherever we consider, in this book, new media as subject to
+control and direction by human institutions, skill, creativity and intention, we are building upon
+such a Williamsite emphasis.
+On the other hand, McLuhan, the provoking, contentious figure who gained almost pop
+status in the 1960s, was discredited for his untenable pronouncements and was swatted
+away like an irritating fly by the critiques of Williams and others (see Miller 1971). However, as
+Williams foresaw (1974: 128), McLuhan has found highly influential followers. Many of his
+ideas have been taken up and developed by a whole range of theorists with an interest in new
+media: Baudrillard, Virilio, Poster, Kroker, De Kerckhove. The work of McLuhan and his followers
+has great appeal for those who see new media as bringing about radical cultural
+78 New media and new technologies
+change or have some special interest in celebrating its potential. For the electronic counterculture
+he is an oppositional figure and for corporate business a source of propaganda – his
+aphorisms, ‘the global village’ and ‘the medium is the message’, ‘function as globally recognised
+jingles’ for multinational trade in digital commodities (Genosko 1998). The magazine
+Wired has adopted him as its ‘patron saint’ (Wired, January 1996).
+Williams’s insights, embedded in a grounded and systematic theory, have been a major,
+shaping contribution to the constitution of an academic discipline. McLuhan’s elliptical, unsystematic,
+contradictory and playful insights have fired the thought, the distinctive stance, and
+the methodological strategies of diverse but influential theorists of new media. We might say
+that Williams’s thought is structured into media studies while, with respect to this discipline,
+McLuhan and those who have developed his ideas stalk its margins, sniping and provoking
+in ways that ensure they are frequently, if sometimes begrudgingly, referenced. Even cautious
+media academics allow McLuhan a little nowadays. He is seen as a theoretically unsubtle and
+inconsistent thinker who provokes others to think (Silverstone 1999: 21). It matters if he is
+wrong. One or another of his insights is often the jumping-off point for a contemporary study.
+McLuhan’s major publications appeared in the 1960s, some two decades before the
+effective emergence of the PC as a technology for communications and media production.
+It is a shift from a 500-year-old print culture to one of ‘electric’ media, by which he mainly
+means radio and television, that McLuhan considers. He only knew computers in the form of
+the mainframe computers of his day, yet they formed part of his bigger concept of the ‘electric
+environment’, and he was sharp enough to see the practice of timesharing on these
+machines as the early signs of their social availability. By the 1990s, for some, McLuhan’s
+ideas, when applied to developments in new media, had come to seem not only potent but
+extraordinarily prescient as well. It is quite easy to imagine a student at work in some future
+time, who, failing to take note of McLuhan’s dates, is convinced that he is a 1990s writer on
+cyberculture, a contemporary of Jean Baudrillard or William Gibson. While this may owe
+something to the way that his ideas have been taken up in the postmodern context of the last
+two decades of the twentieth century by writers such as Baudrillard, Virilio, De Kerckhove,
+Kroker, Kelly, and Toffler, this hardly undermines the challenging and deliberately perverse
+originality of his thought.
+The debate between the Williams and McLuhan positions, and Williams’s apparent victory
+in this debate, left media studies with a legacy. It has had the effect of putting paid to any
+‘good-sense’ cultural or media theorist raising the spectre of the technological determinism
+associated with the thought of McLuhan. It has also had the effect of foreclosing aspects of
+the way in which cultural and media studies deals with technology by implicitly arguing that
+technology on its own is incapable of producing change, the view being that whatever is
+going on around us in terms of rapid technological change there are rational and manipulative
+interests at work driving the technology in particular directions and it is to these that we
+should primarily direct our attention. Such is the dismissal of the role of technology in cultural
+change that, should we wish to confront this situation, we are inevitably faced with our views
+being reduced to apparent absurdity: ‘What!? Are you suggesting that machines can and do
+act, cause things to happen on their own? – that a machine caused space flight, rather than
+the superpowers’ ideological struggle for achievement?’
+However, there are good reasons to believe that technology cannot be adequately
+analysed only within the humanist frame Williams bequeathed cultural and media theorists.
+Arguments about what causes technological change may not be so straightforward as culturalist
+accusations of political or theoretical naivety seem to suggest. In this section,
+therefore, we review Williams’s and McLuhan’s arguments about media and technology. We
+Eventually the
+intellectual distance
+between Williams and
+McLuhan was great, but
+this was not always so.
+In a review of
+McLuhan’s Gutenberg
+Galaxy, published in
+1962, Williams writes of
+his preoccupation with
+the book (Stearn 1968:
+188). He considers it to
+be ‘a wholly
+indispensable work’. It
+was a work that stayed
+in his mind for months
+after he first read it and
+to which he returned
+frequently; but he was
+already uneasy about
+McLuhan’s singling out
+of the medium of print
+as the single causal
+factor in social change
+(Stearn 1968: 190).
+However, by 1974 his
+estimation of McLuhan’s
+importance had
+deteriorated markedly.
+He saw McLuhan’s
+projection of totalising
+images of society – its
+‘retribalisation’, the
+electronic age, ‘the
+global village’ –
+projected from his
+‘unhistorical and asocial’
+study of media as
+‘ludicrous’ (Stearn 1968:
+128)
+New media: determining or determined? 79
+then examine the limits of the humanist account of technology that Williams so influentially
+offered and ask whether he was correct in his dismissal of McLuhan as a crude technological
+determinist. Finally, we explore other important nonhumanist accounts of technology that
+are frequently excluded from the contemporary study of media technologies. The latter are
+then more fully elaborated in Part 5.
+1.6.2 Mapping Marshall McLuhan
+Many of McLuhan’s more important ideas arise within a kind of narrative of redemption. There
+is little doubt that much of McLuhan’s appeal to new media and cyber enthusiasts lies in the
+way that he sees the arrival of an ‘electronic culture’ as a rescue or recovery from the fragmenting
+effects of 400 years of print culture. McLuhan has, indeed, provided a range of
+ideological resources for the technological imaginary of the new millennium.
+Here, we outline McLuhan’s grand schema of four cultures, determined by their media
+forms, as it is the context in which some important ideas arise; ideas which are, arguably, far
+more important and useful than his quasi-historical and extremely sweeping narrative. We
+then concentrate on three key ideas. First, ‘remediation’, a concept that is currently much in
+vogue and finds its roots in McLuhan’s view that ‘the content of any medium is always
+another medium’ (1968: 15–16). Second, his idea that media and technologies are extensions
+of the human body and its senses. Third, his famous (or notorious) view that ‘the
+medium is the message’. This section is the basis for a further discussion, in 1.6.4, of three
+‘theses’ to be found in McLuhan’s work: his extension thesis, his environmental thesis, and
+his anti-content thesis.
+A narrative of redemption
+McLuhan’s view of media as technological extensions of the body is his basis for conceiving
+of four media cultures which are brought about by shifts from oral to written communication,
+80 New media and new technologies
+Humanism
+‘Humanism’ is a term applied to a long and recurring tendency in Western thought. It appears to
+have its origins in the fifteenth- and sixteenth-century Italian Renaissance where a number of scholars
+(Bruno, Erasmus, Valla, and Pico della Mirandola) worked to recover elements of classical learning
+and natural science lost in the ‘dark ages’ of the medieval Christian world. Their emphasis on explaining
+the world through the human capacity for rational thought rather than a reliance on Christian
+theology fostered the ‘[b]elief that individual human beings are the fundamental source of all value and
+have the ability to understand – and perhaps even to control – the natural world by careful application
+of their own rational faculties’ (Oxford Companion to Philosophy). This impetus was added to and
+modified many times in following centuries. Of note is the seventeenth-century Cartesian idea of the
+human subject, ‘I think, therefore I am. I have intentions, purposes, goals, therefore I am the sole
+source and free agent of my actions’ (Sarup 1988: 84). There is a specifically ‘Marxist humanism’ in
+the sense that it is believed that self-aware, thinking and acting individuals will build a rational socialist
+society. For our purposes here it is important to stress that a humanist theory tends only to
+recognise human individuals as having agency (and power and responsibility) over the social forms
+and the technologies they create and, even, through rational science, the power to control and shape
+nature.
+from script to print, and from print to electronic media. These four cultures are: (1) a primitive
+culture of oral communication, (2) a literate culture using the phonetic alphabet and handwritten
+script which co-existed with the oral, (3) the age of mass-produced, mechanical
+printing (The Gutenberg Galaxy), and (4) the culture of ‘electric media’: radio, television, and
+computers.
+‘PRIMITIVE’ ORAL/AURAL CULTURE
+In pre-literate ‘primitive’ cultures there was a greater dominance of the sense of hearing than
+in literate cultures when, following the invention of the phonetic alphabet (a visual encoding
+of speech), the ratio of the eye and the ear was in a better state of equilibrium. Pre-literate
+people lived in an environment totally dominated by the sense of hearing. Oral and aural
+communication were central. Speaking and hearing speech was the ‘ear-man’s’ main form
+of communication (while also, no doubt, staying alert to the sound of a breaking twig!).
+McLuhan is not enthusiastic about this kind of culture. For him it was not a state of ‘noble
+savagery’ (Duffy 1969: 26).
+Primitive man lived in a much more tyrannical cosmic machine than Western literate man
+has ever invented. The world of the ear is more embracing and inclusive than that of the
+eye can ever be. The ear is hypersensitive. The eye is cool and detached. The ear turns
+man over to universal panic while the eye, extended by literacy and mechanical time,
+leaves some gaps and some islands free from the unremitting acoustic pressure and
+reverberation.
+(McLuhan 1968: 168)
+THE CULTURE OF LITERACY
+McLuhan says that he is not interested in making judgements but only in identifying the configurations
+of different societies (1968: 94). However, as is implied in the above passage, for
+McLuhan the second culture, the culture of literacy, was an improvement on pre-literate, oral
+culture. For here, via the alphabet and writing, as extensions of the eye, and, in its later
+stages, the clock, ‘the visual and uniform fragmentation of time became possible’ (1968:
+159). This released ‘man’ from the panic of ‘primitive’ conditions while maintaining a balance
+between the aural and the visual. In the literate, scribal culture of the Middle Ages McLuhan
+sees a situation where oral traditions coexisted alongside writing: manuscripts were individually
+produced and annotated by hand as if in a continual dialogue, writers and readers were
+hardly separable, words were read aloud to ‘audiences’, and the mass reproduction of uniform
+texts by printing presses had not led to a narrowing dominance and authority of sight
+over hearing and speaking. Writing augmented this culture in specialised ways without wholly
+alienating its members from humankind’s original, participatory, audio-tactile universe (Theal
+1995: 81).
+PRINT CULTURE
+For McLuhan, the real villain of the piece is print culture – the Gutenberg Galaxy with its ‘typographic
+man’, where the sensory alienation which was avoided in literate culture occurs. Here
+we meet the now familiar story of how the mass reproduction of writing by the printing press,
+the development of perspectival images, the emerging scientific methods of observation and
+measurement, and the seeking of linear chains of cause and effect came to dominate
+modern, rationalist print culture. In this process its members lost their tactile and auditory relation
+with the world, their rich sensory lives were fragmented and impoverished as the visual
+New media: determining or determined? 81
+sense dominated. In McLuhan’s terms this is a culture in which the ‘stepping up of the visual
+component in experience . . . filled the field of attention’ (1962: 17). The culture was hypnotised
+by vision (mainly through its extensions as typography and print) and the ‘interplay of all
+the senses in haptic harmony’ dies. Fixed points of view and measured, separating distances
+come to structure the human subject’s relation to the world. With this ‘instressed concern
+with one sense only, the mechanical principle of abstraction and repetition emerges’, which
+means ‘the spelling out of one thing at a time, one sense at a time, one mental or physical
+operation at a time’ (1962: 18). If the primitive pre-literate culture was tyrannised by the ear,
+Gutenberg culture is hypnotised by its eye.
+ELECTRONIC CULTURE
+The fourth culture, electronic culture, is ‘paradise regained’ (Duffy 1969). Developing from the
+invention of telegraphy to television and the computer, this culture promises to short-circuit
+that of mechanical print and we regain the conditions of an oral culture in acoustic space. We
+return to a state of sensory grace; to a culture marked by qualities of simultaneity, indivisibility
+and sensory plenitude. The haptic or tactile senses again come into play, and McLuhan
+strives hard to show how television is a tactile medium.
+The terms in which McLuhan described this electric age as a new kind of primitivism, with
+tribal-like participation in the ‘global village’, resonates with certain strands of New Age media
+culture. McLuhan’s all-at-onceness or simultaneity, the involvement of everyone with everyone,
+electronic media’s supposedly connecting and unifying characteristics, are easy to
+recognise in (indeed, in some cases have led to) many of the terms now used to characterise
+new media – connectivity, convergence, the network society, wired culture, and interaction.
+Remediation (see also 1.1.4 and 1.3)
+First, and most uncontentiously because it was an idea that McLuhan and Williams shared,
+is the idea that all new media ‘remediate’ the content of previous media. This notion, as
+developed by McLuhan in the 1960s, has become a key idea, extensively worked out in a
+recent book on new media. In Remediation: Understanding New Media (1999), Jay David
+Bolter and Richard Grusin briefly revisit the clash between Williams and McLuhan as they set
+out their own approach to the study of new media. They define a medium as ‘that which
+remediates’. That is, a new medium ‘appropriates the techniques, forms, and social significance
+of other media and attempts to rival or refashion them in the name of the real’ (ibid.:
+65). The inventors, users, and economic backers of a new medium present it as able to represent
+the world in more realistic and authentic ways than previous media forms, and in the
+process what is real and authentic is redefined (ibid.). This idea owes something to
+McLuhan, for whom ‘the “content” of any medium is always another medium’ (1968:
+15–16).
+Bolter and Grusin have something interesting to say about Williams and McLuhan which
+bears directly upon our attempt to get beyond the polarised debates about new media. They
+agree with Williams’s criticism that McLuhan is a technological determinist who singlemindedly
+took the view that media technologies act directly to change a society and a culture,
+but they argue that it is possible to put McLuhan’s ‘determinism’ aside in order to appreciate
+‘his analysis of the remediating power of various media’. Bolter and Grusin encourage us to
+see value in the way that McLuhan ‘notices intricate correspondences involving media and
+cultural artefacts’ (1999: 76), and they urge us to recognise that his view of media as ‘extensions
+of the human sensorium’ has been highly influential, prefiguring the concept of the
+cyborg in late twentieth-century thought on media and cyberculture or technoculture. It is
+McLuhan’s ideas about
+television received very
+short shrift from British
+cultural and media
+studies, even in its
+formative period (see
+Hall 1975)
+1.1.4 Non-technical and
+inclusive
+1.3 Change and continuity
+See Williams (1974) on
+music hall and parlour
+games in broadcasting
+82 New media and new technologies
+precisely this ground, and the question of the relationship between human agency and technology
+in the age of cybernetic culture, which the neo-McLuhanites attempt to map.
+Extending the sensorium
+McLuhan reminds us of the technological dimension of media. He does so by refusing any
+distinction between a medium and a technology. For him, there is no issue. It is not accidental
+that he makes his basic case for a medium being ‘any extension of ourselves’ (1968: 15) by
+using as key examples the electric light (ibid.) and the wheel (ibid.: 52) – respectively a system
+and an artefact which we would ordinarily think of as technologies rather than media.
+Basically, this is no more than the commonplace idea that a ‘tool’ (a name for a simple technology)
+is a bodily extension: a hammer is an extension of the arm or a screwdriver is an
+extension of the hand and wrist.
+In The Medium is the Massage (McLuhan and Fiore 1967a) McLuhan drives this point
+home. We again meet the wheel as ‘an extension of the foot’, while the book is ‘an extension
+of the eye’, clothing is an extension of the skin, and electric circuitry is an ‘extension of the
+central nervous system’. In other places he speaks of money (1968: 142) or gunpowder (ibid.:
+21) as a medium. In each case, then, an artefact is seen as extending a part of the body, a
+limb or the nervous system. And, as far as McLuhan is concerned, these are ‘media’.
+McLuhan conflates technologies and mediums in this way because he views both as part
+of a larger class of things; as extensions of the human senses: sight, hearing, touch, and
+smell. Wheels for instance, especially when driven by automotive power, radically changed
+the experience of travel and speed, the body’s relationship to its physical environment, and
+to time and space. The difference between the view we have of the world when slowly walking,
+open on all sides to a multisensory environment, or when glimpsed as rapid and
+continuous change through the hermetically sealed and framing window of a high-speed
+train, is a change in sensory experience which did and continues to have cultural significance.
+(See, for instance, Schivelbusch 1977.) It is this broadening of the concept of a medium to
+all kinds of technologies that enabled McLuhan to make one of his central claims: that the
+‘medium is the message’. In understanding media, it matters not, he would claim, why we are
+taking a train journey, or where we are going on the train. These are irrelevant side issues
+which only divert us from noticing the train’s real cultural significance. Its real significance (the
+message of the medium itself) is the way it changes our perception of the world.
+McLuhan also asserts (he doesn’t ‘argue’) that such extensions of our bodies, placed in
+the context of the body’s whole range of senses (the sensorium), change the ‘natural’ relationships
+between the sensing parts of the body, and affect ‘the whole psychic and social
+complex’ (1968: 11). In short, he is claiming that such technological extensions of our bodies
+affect both our minds and our societies. In The Gutenberg Galaxy (1962: 24) he expresses
+the idea of technological extension more carefully when he says, ‘Sense ratios change when
+any one sense or bodily or mental function is externalised in technological form.’ So, for
+McLuhan, the importance of a medium (seen as a bodily extension) is not just a matter of a
+limb or anatomical system being physically extended (as in the hammer as ‘tool’ sense). It is
+also a matter of altering the ‘ratio’ between the range of human senses (sight, hearing, touch,
+smell) and this has implications for our ‘mental functions’ (having ideas, perceptions, emotions,
+experiences, etc.).
+Media, then, change the relationship of the human body and its sensorium to its environment.
+Media generally alter the human being’s sensory relationship to the world, and the
+specific characteristics of any one medium change that relationship in different ways. This is
+McLuhan’s broad and uncontestable premiss upon which he spins all manner of theses –
+There is also an
+important reversal of
+this idea as with
+industrial mechanisation
+we come to think of the
+human body as a mere
+extension of the
+machine. An idea
+powerfully represented
+by Charlie Chaplin in
+Modern Times and
+theorised by Marx and
+Benjamin amongst
+others (see also 1.6.4)
+New media: determining or determined? 83
+some far more acceptable than others. It is not hard to see how such a premiss or idea has
+become important at a time of new media technologies and emergent new media forms.
+The medium is the message
+As we saw above, in what has been widely condemned as an insupportable overstatement,
+McLuhan concludes from his idea of media as extensions of man that ‘understanding media’
+has nothing to do with attending to their content. In fact he maintains that understanding is
+blocked by any preoccupation with media content and the specific intentions of media producers.
+He views the ‘conventional response to all media, namely that it is how they are used
+that counts’, as ‘the numb stance of the technological idiot. For the “content” of a medium
+is like the juicy piece of meat carried by the burglar to distract the watchdog of the mind’
+(1968: 26).
+McLuhan will have no truck with questions of intention whether on the part of producers
+or consumers of media. In a seldom referred to but telling passage in Understanding Media
+(1968: 62) he makes it clear that ‘It is the peculiar bias of those who operate the media for
+the owners that they be concerned about program content.’ The owners themselves ‘are
+more concerned about the media as such’. They know that the power of media ‘has little to
+do with “content”’. He implies that the owner’s preoccupation with the formula ‘what the
+public wants’ is a thin disguise for their knowing lack of interest in specific contents and their
+strong sense of where the media’s power lies.
+Hence his deliberately provocative slogan ‘The medium is the message’. This is where his
+use of the electric light as a ‘medium’ pays off. It becomes the exemplary case of a ‘medium
+without a message’ (1968: 15). McLuhan asserts that neither the (apparent and irrelevant)
+messages that it carries (the words and meanings of an illuminated sign) nor its uses (illuminating
+baseball matches or operating theatres) are what is important about electric light as a
+medium. Rather, like electricity itself, its real message is the way that it extends and speeds
+up forms of ‘human association and action’, whatever they are (1968: 16). What is important
+about electric light for McLuhan is the way that it ended any strict distinction between night
+and day, indoors and outdoors and how it then changed the meanings (remediated) of
+already existing technologies and the kinds of human organisation built around them: cars
+can travel and sports events can take place at night, factories can operate efficiently around
+the clock, and buildings no longer require windows (1968: 62). For McLuhan, the real ‘“message”
+of any medium or technology is the change of scale or pace or pattern that it
+introduces into human affairs’ (1968: 16). Driving his point home, and again moving from
+technology to communication media, he writes:
+The message of the electric light is like the message of electric power in industry. Totally
+radical, pervasive, and decentralised. For the electric light and power are separate from
+their uses, yet they eliminate time and space factors in human association exactly as do
+radio, telegraph, telephone and TV, creating involvement in depth.
+(McLuhan 1968: 17)
+Also, like the effects of the electric light on the automobile, McLuhan claims that the content
+of any medium is another medium which it picks up and works over (the medium is the mes-
+sage).
+McLuhan’s absolute insistence on the irrelevance of content to understanding media
+needs to be seen as a strategy. He adopts it in order to focus his readers upon:
+84 New media and new technologies
+1 the power of media technologies to structure social arrangements and relationships,
+and
+2 the mediating aesthetic properties of a media technology. They mediate our relations to
+one another and to the world (electronic broadcasting as against one-to-one oral communication
+or point-to-point telegraphic communication for instance). Aesthetically,
+because they claim our senses in different ways, the multidirectional simultaneity of sound
+as against the exclusively focused attention of a ‘line’ of sight, the fixed, segmenting linearity
+of printed language, the high resolution of film or the low resolution of TV, etc.
+We should now be in a better position to see what McLuhan offers us in our efforts to
+‘understand new media’, and why his work has been seen to be newly important in the context
+of new media technologies:
+• McLuhan stresses the physicality of technology, its power to structure or restructure how
+human beings pursue their activities, and the manner in which extensive technological
+systems form an environment in which human beings live and act. Conventional wisdom
+says that technology is nothing until it is given cultural meaning, and that it is what we do
+with technologies rather than what they do to us that is important and has a bearing on
+social and cultural change. However, McLuhan’s project is to force us to reconsider this
+conventional wisdom by recognising that technology also has an agency and effects that
+cannot be reduced to its social uses.
+• In his conception of media as technological extensions of the body and its senses, as
+‘outerings’ of what the body itself once enclosed, he anticipates the networked, converging,
+cybernetic media technologies of the late twentieth/early twenty-first centuries.
+He also distinguishes them from earlier technologies as being more environmental. In his
+words, ‘With the arrival of electric technology, man extended, or set outside himself, a live
+model of the central nervous system itself’ (1968: 53). This is qualitatively different from
+previous kinds of sensory extension where ‘our extended senses, tools, and technologies’
+had been ‘closed systems incapable of interplay or collective awareness’. However,
+‘Now, in the electric age, the very instantaneous nature of co-existence among our technological
+instruments has created a crisis quite new in human history’ (1962: 5).
+McLuhan’s sweeping hyperbolic style is much in evidence in that last statement.
+However, the evolution of networked communication systems and present anticipations
+of a fully functioning, global neural net is here prefigured in McLuhan’s observations of
+broadcast culture in the 1960s.
+• McLuhan’s ideas have been seen as the starting point for explanation and understanding
+of the widely predicted conditions in which cybernetic systems have increasingly determining
+effects upon our lives. At a point in human history where for significant numbers
+of people ‘couplings’ with machines are increasingly frequent and intimate, where our
+subjectivity is challenged by this new interweaving of technology into our everyday lives,
+he forces us to reconsider the centrality of human agency in our dealings with machines
+and to entertain a less one-sided view.
+1.6.3 Williams and the social shaping of technology
+We noted at the outset of this section that media studies has by and large come to ignore or
+reject the views of Marshall McLuhan in favour of Raymond Williams’s analysis of similar
+It is McLuhan’s view
+that these mediating
+factors are qualities of
+the media technologies
+themselves, rather than
+outcomes of the way
+they are used, which is
+criticised by Williams
+and many in media
+studies
+New media: determining or determined? 85
+terrain. In this section we draw out the major differences in their approaches to the question
+of technology’s relation to culture and society.
+Human agency versus technological determination
+Williams clearly has McLuhan’s concept of the ‘extensions of man’ in mind when he writes
+that ‘A technology, when it has been achieved, can be seen as a general human property, an
+extension of a general human capacity’ (1974: 129; our italics). McLuhan is seldom interested
+in why a technology is ‘achieved’, but this is a question that is important for Williams. For him
+‘all technologies have been developed and improved to help with known human practices or
+with foreseen and desired practices’ (ibid.). So, for Williams, technologies involve precisely
+what McLuhan dismisses. First, they cannot be separated from questions of ‘practice’ (which
+are questions about how they are used and about their content). Second, they arise from
+human intention and agency. Such intentions arise within social groups to meet some desire
+or interest that they have, and these interests are historically and culturally specific.
+McLuhan holds that new technologies radically change the physical and mental functions
+of a generalised ‘mankind’. Williams argues that new technologies take forward existing practices
+that particular social groups already see as important or necessary. McLuhan’s ideas
+about why new technologies emerge are psychological and biological. Humans react to stress
+in their environment by ‘numbing’ the part of the body under stress. They then produce a
+medium or a technology (what is now frequently called a prosthesis) which extends and externalises
+the ‘stressed out’ sense or bodily function. Williams’s argument for the development of
+new technologies is sociological. It arises from the development and reconfiguration of a culture’s
+existing technological resources in order to pursue socially conceived ends.
+McLuhan insists that the importance of a medium is not a particular use but the structural
+way that it changes the ‘pace and scale’ of human affairs. For Williams, it is the power that
+specific social groups have that is important in determining the ‘pace and scale’ of the
+intended technological development – indeed, whether or not any particular technology is
+developed (see Winston 1998). Williams’s emphasis called for an examination of (1) the reasons
+for which technologies are developed, (2) the complex of social, cultural, and economic
+factors which shape them, and (3) the ways that technologies are mobilised for certain ends
+(rather than the properties of the achieved technologies themselves). This is the direction
+which the mainstream of media studies came to take.
+The plural possibilities and uses of a technology
+Where, for the most part, McLuhan sees only one broad and structuring set of effects as
+flowing from a technology, Williams recognises plural outcomes or possibilities. Because he
+focuses on the issue of intention, he recognises that whatever the original intention to develop
+a technology might be, subsequently other social groups, with different interests or needs,
+adapt, modify or subvert the uses to which any particular technology is put. Where, for
+McLuhan, the social adoption of a media technology has determinate outcomes, for Williams
+this is not guaranteed. It is a matter of competition and struggle between social groups. For
+Williams, the route between need, invention, development, and final use or ‘effect’ is not
+straightforward. He also points out that technologies have uses and effects which were
+unforeseen by their conceivers and developers. (A point with which McLuhan would agree.)
+Overall, Williams’s critique of McLuhan adds up to the premiss that there is nothing in a particular
+technology which guarantees or causes its mode of use, and hence its social effects.
+By viewing media the way he does, he arrives at the opposite conclusion to McLuhan: what
+a culture is like does not directly follow from the nature of its media.
+86 New media and new technologies
+Concepts of technology
+We have noted how broadly, following a basic (nineteenth-century) anthropological concept
+of ‘man’ as a tool user, McLuhan defines a technology and how he subsumes media within
+this definition without further discussion. Williams does not. First, he distinguishes between
+various stages or elements in a fully achieved technology. The outcome of this process is subject
+to already existing social forces, needs and power relations.
+In line with the ‘social shaping of technology’ school of thought (Mackenzie and Wajcman
+1999), Williams is not content to understand technologies only as artefacts. In fact the term
+‘technology’ makes no reference to artefacts at all, being a compound of the two Greek roots
+techne, meaning art, craft or skill, and logos, meaning word or knowledge (Mackenzie and
+Wajcman 1999: 26). In short, technology in its original form means something like ‘knowledge
+about skilful practices’ and makes no reference at all to the products of such knowledge as
+tools and machines. So, for Williams, the knowledges and acquired skills necessary to use
+a tool or machine are an integral part of any full concept of what a technology is. McLuhan
+is largely silent on this, his attention being fully centred upon the ways in which technologies
+‘cause’ different kinds of sensory experience and knowledge ordering procedures.
+New media: determining or determined? 87
+CASE STUDY 1.8: The social nature of a media technology
+Williams takes the technology of writing, which was so important in McLuhan’s scheme of things, as an example (Williams 1981: 108).
+He differentiates between:
+• Technical inventions and techniques upon which a technology depends, the alphabet, appropriate tools or machines for
+making marks, and suitable surfaces for accurately retaining marks;
+• The substantive technology which, in terms of writing, is a distribution technology (it distributes language) and this requires a
+means or form – scrolls of papyrus, portable manuscripts, mass-produced printed books, letters, or emails and other kinds of electronic
+text;
+• The technology in social use. This includes (a) the specialised practice of writing which was initially restricted to ‘official’ minorities
+and then opened up, through education, to larger sections of society. But always, each time this happened, it was on the basis
+of some kind of argued need (the needs of merchants, of industrial workers, etc.), and (b) the social part of the distribution of the
+technologically reproduced language (reading) which again was only extended in response to perceived social needs (efficient distribution
+of information, participation in democratic processes, constituting a market of individuals with the ability to consume
+‘literature’, etc.).
+As Williams points out, at the time of his writing in 1981, after some thousands of years of writing and 500 years of mass reproduction
+in print, only 40 per cent of the world’s population were able to read and hence had access to written texts. In this way, Williams
+argues that having noted the strictly technical and formal aspects of a technology we are still crucially short of a full grasp of what is
+involved. For these basic techniques and forms to be effective as a technology within a society, we also have to add the ability to read
+and to be constituted as part of a readership or market by publishers. Simply put, writing cannot be understood as a communications
+technology unless there are readers. The ability to read, and the control of, access to, and arrangements for learning to read, are part
+of the distributive function of the technology of writing. In this sense, Williams argues, a full description of a technology, both its development
+and its uses, is always social as well as technical and it is not simply a matter of the ‘social’ following the technological as a
+matter of ‘effects’. Clearly this is an argument that can be extended to new media as policy debates about the growing existence of
+a ‘digital divide’ illustrate. The extent to which the technology can have transformative ‘effects’ is more or less in relation to other preexisting
+patterns of wealth and power.
+The concept of a medium
+While McLuhan uses the term ‘medium’ unproblematically and is quite happy to see it as a
+kind of technology, Williams finds the term problematic and he shares with some other theorists
+(Maynard 1997) an uneasiness about conflating ‘media’ and ‘technology’. It is often
+implicit for Williams that a medium is a particular use of a technology; a harnessing of a technology
+to an intention or purpose to communicate or express.
+Williams is also wary about the theoretical implications that the term ‘medium’ has come
+to carry. First, he criticises and virtually dismisses it as always being a misleading reification
+of a social process. Second, he sees that it is also a term that is used to recognise the part
+that materials play in a practice or process of production, as in artistic processes where the
+very nature of paint, ink, or a certain kind of camera will play a part in shaping the nature of
+an artistic product (1977: 159).
+Medium as a reification of a social process
+When he thinks about the sense in which a medium is a reification, McLuhan can be seen as
+very much in the centre of Williams’s line of fire. Williams uses the following seventeenthcentury
+statement about the nature of vision to demonstrate what he sees to be the major
+difficulty, still present in contemporary thought, with the concept of a ‘medium’: ‘to the sight
+three things are required, the Object, the Organ and the Medium’ (1977: 158).
+The problem, he argues, is that such a formulation contains an inherent duality. A ‘medium’
+is given the status of an autonomous object (or the process of mediation is given the status of
+a process that is separate from what it deals with) which stands between and connects two
+other separate entities: that which is mediated (an object) and that which receives the results
+of the mediating process (the eye). With language as his example, Williams points out that
+when this concept of a medium is being used, ‘Words are seen as objects, things, which men
+[sic] take up and arrange into particular forms to express or communicate information which,
+before this work in the “medium” they already possess’ (1977: 159).
+Williams argued against this position – for him the process of mediation is itself constitutive
+of reality; it contributes to the making of our realities. Communication and interaction are
+5.1.8 A problem with
+binary definitions
+1.6.2 Mapping Marshall
+McLuhan
+88 New media and new technologies
+CASE STUDY 1.9: When is a technology a medium?
+Here we might take the much-considered case of photography. Clearly there is a photographic technology; one in which optical and
+mechanical systems direct light onto chemically treated surfaces which then become marked in relation to the way that configurations
+of light fall on that surface. This, however, is not a medium. The manufacture of silicon chips, a technical process upon which the manufacture
+of computers now depends, uses this photographic technology. It is used to etch the circuits on the microscopic chips. This
+is a technological process – a technology at work. However, another use of the photographic technology is to make pictures – to depict
+persons or events in the world. This may also be a technology at work. However, when it is said that these pictures or images provide
+us with information, represent an idea, express a view, or in some way invite us to exercise our imaginations in respect to the contents
+and forms of the image, then we may say that photography is being used as a medium. Or, more accurately, the technology of photography
+is being used as a medium of communication, expression, representation or imaginative projection. On this line of argument,
+a medium is something that we do with a technology. Clearly, what we do needs to be of an order that the technology can facilitate
+or support but it does not necessarily arise from the technology itself. Having an intention for a technology is not synonymous with the
+technology per se. A technology becomes a medium through many complex social transformations and transitions; it is, in Williams’s
+reading, profoundly the product of culture and not a given consequence of technology.
+what we do as a species. The ‘medium’ is not a pre-given set of formal characteristics whose
+effects can be read off – it is a process that itself constitutes that experience or that reality. So
+for Williams to argue that ‘the medium is the message’ is to mistake and to reify an essentially
+social process taking place between human agents and their interests as if it were a
+technological object outside of human agency. As a theoretical conception which structures
+thought it necessarily leaves us with sets of binary terms: the self and the world, subject and
+object, language and reality, ideology and truth, the conscious and unconscious, the economic
+base and the cultural superstructure, etc. (see 5.1.8 for some problems with binary
+terms).
+Medium as material
+One way of avoiding this problem is to narrow the definition of a medium. This is the other
+direction which Williams’s thought on the subject takes. He recognises that a ‘medium’ can
+also be understood as ‘the specific material with which a particular kind of artist worked’, and
+‘to understand this “medium” was obviously a condition of professional skill and practice’
+(Williams 1977: 159). The problem here, writes Williams, is that even this down to earth sense
+of a medium is often extended until it stands in for the whole of a practice, which he famously
+defines as ‘work on a material for a specific purpose within certain necessary social conditions’
+(1977: 160). Once again we see that Williams wants to stress that a medium is only part
+of a wider practice, a material that is worked upon to achieve human purposes pursued in
+determining social contexts; a means to an end.
+1.6.4 The many virtues of Saint McLuhan
+Introduction
+Following our ‘mapping’ of McLuhan’s ideas in 1.6.2, we will now move on to a discussion
+of three core theses that emerge from those ideas. These are:
+1 the extension thesis: technology is an ‘extension of man’ (1964);
+2 the environmental thesis: ‘the new media are not bridges between man and nature: they
+are nature’ (1969: 14);
+3 the anti-content thesis: ‘Societies have always been shaped more by the nature of the
+media by which men communicate than by the content of the communication’ (1964: 1).
+If Williams, as we noted in 1.6.1, has become, as it were, the ‘deep structure’ of cultural and
+media studies’ address to technology, McLuhan’s theses spring up, barely disguised, whenever
+a new medium arises and draws attention to the question of technology. It is important
+to note, then, that while the debate between Williams and McLuhan centres around the ‘old
+medium’ of TV, that debate continues to frame contemporary cultural discussions of technology
+in general, and of cyberculture in particular.
+Since his 1967 review of Understanding Media, for instance, McLuhan has been one of
+the constant references in the work of Jean Baudrillard. One of Baudrillard’s most famous
+theses, concerning ‘The Implosion of Meaning in the Media’ (in Baudrillard 1997), is precisely
+concerned to analyse further McLuhan’s anti-content thesis. Similarly, Baudrillard’s critics
+(see, for example, Kellner 1989; Gane 1991; Genosko 1998) have consistently drawn attention
+to his debt to, and criticisms of, McLuhan: if he rejects McLuhan’s optimistic neo-tribal
+future, Baudrillard extends the idea that ‘the medium is the message’ further than McLuhan
+New media: determining or determined? 89
+ever did. Moreover, as Istvan Csisery-Ronay (in McCaffery 1992: 162) has noted, it is precisely
+his concern with systems over meaning in his analyses of media that makes him a
+‘philosopher of cyberpunk and a practitioner of cybercriticism’.
+Again, Arthur Kroker’s analysis of technology and postmodernity places McLuhan’s extension
+thesis at the centre of that discussion, quoting from Counterblast (1969: 42) McLuhan’s
+assertion that the rise of electronic technologies makes the technological environment one
+composed from ‘the externalisation of the human nervous system’ (Kroker 1992: 64). Finally,
+the extension thesis recurs wherever cyborgs, ‘couplings of organisms and machines’
+(Haraway 1991: 150), are concerned (and, as we shall see below, the longest-lived theory of
+technology in general is precisely the extension thesis). These examples are far from exhaustive.
+Indeed, while some theorists make partial use of McLuhan’s work, others (De Kerckhove
+1997; Genosko 1998; Levinson 1999) maintain simply that McLuhan is the theorist of cyberculture.
+We are not asking, however, whether Williams or McLuhan provides the more
+accurate or ‘correct’ theory. Rather, what we want to show is that this ‘old media’ debate
+continues to provide essential co-ordinates on the map of new media and cybercultural studies.
+As we show in 1.1, we have been here before: debates about ‘new media’ have been
+around for a long time!
+We shall examine each of McLuhan’s three theses in turn.
+The extension thesis
+The ‘extensions of man’, although widely recognised as McLuhan’s coinage, expresses the
+functional differences in human capabilities introduced by the (then) new media. It was not,
+however, a new idea. In fact, it stretches back to Aristotle in the fifth century BC. By tracing the
+long history of this thesis, however, we will see that it is clearly based in the nature of the
+human body. We will look at four versions of this thesis: Aristotle, Marx, Ernst Kapp, and Henri
+Bergson.
+ARISTOTLE
+In two works on practical philosophy – the Eudemian Ethics and the Politics – Aristotle discusses
+the idea that tools are extensions of soul and body. Thus, in the former work he
+writes:
+For the body is the soul’s natural tool, while the slave is as it were a part and detachable
+tool of the master, the tool being a sort of inanimate slave.
+(Eudemian Ethics, book VII, 1241b; in Barnes 1994: 1968)
+And he repeats the point in the Politics:
+Now instruments are of various sorts; some are living, others lifeless; in the rudder, the
+pilot of the ship [the kybernetes] has a lifeless, in the look-out man, a living instrument; for
+in arts [techne], the servant is a kind of instrument.
+(Politics book I, 1253b; in Everson 1996: 15)
+We can see a certain prefiguration of cybernetics in these passages (see 5.3), if not of
+cyborgs: detachable tools, inanimate slaves, living and lifeless instruments. The core of the
+idea is, however, that instruments extend the functions of the labouring body.
+1.6.1 The status of
+McLuhan and Williams
+Donald MacKenzie and
+Judy Wajcman’s
+influential collection,
+The Social Shaping of
+Technology ([1985]
+1999), for example,
+while it does not use
+Williams overtly,
+mounts a clearly
+Williamsite challenge to
+the question of
+technological
+determinism
+1.1 New media: do we
+know what they are?
+5.3 Biological technologies:
+the history of automata
+90 New media and new technologies
+MARX
+This idea receives a further twist in Marx, where he proposes that technology is a human
+means of self-extension. Where Aristotle sees instruments as lifeless servants, and servants
+as living instruments, Marx, in Grundrisse, although continuing to root the thesis in the human
+body, is simultaneously concerned to distance the technological world from the natural realm:
+Nature builds no machines, no locomotives, railways, electric telegraphs, self-acting
+mules, etc. These are the products of human industry; natural material transformed into
+organs of the human will over nature . . . They are organs of the human brain, created by
+the human hand.
+(Marx [1857] 1993: 706)
+While part of nature, the technological extension of human industry creates non-natural
+organs that in turn extend the human brain’s dominion over nature. Political economist that
+he was, however, Marx would also note the cost of these benefits, insofar as they also transform
+the relation between the labouring individual and the method of working. When using
+hand tools, Marx writes, the labouring individual retains an independent capacity to labour;
+on the other hand, when it is a question of larger machines and systems of machinery (such
+as are found in factories; ibid.: 702), then
+The worker’s activity . . . is determined and regulated on all sides by the movement of
+machinery, and not the opposite . . . The science which compels the inanimate limbs of
+the machinery, by their construction, to act purposively, as an automaton . . . acts upon
+[the worker] through the machine as an alien power, as the power of the machine itself.
+(ibid.: 693)
+By extending the natural body, then, that body becomes transformed by its own extensions.
+If the question of who is in control of the machine is unambiguous in Aristotle, it becomes
+highly complex in Marx, and the socially structuring force forming the labouring body in industrial
+capitalism.
+KAPP
+A mere twenty years after Marx’s Grundrisse, Ernst Kapp wrote Outlines of a Philosophy of
+Technology (1877), in which the phrase ‘philosophy of technology’ was coined for the first
+time. In it Kapp wrote, apparently presciently, of a ‘universal telegraphics’ that would transform
+(i.e., shrink) time and (manipulate) space. Kapp argues that telegraphics is an extension
+of the nervous system, just as railways extend the circulatory system. So, like Aristotle and
+Marx, he viewed technology as a form of ‘organ projection’. Thus:
+[s]ince the organ whose utility and power is to be increased is the controlling factor, the
+appropriate form of a tool can be derived only from that organ. A wealth of intellectual creations
+thus springs from hand, arm and teeth. The bent finger becomes a hook, the hollow
+of the hand a bowl; in the sword, spear, oar, shovel, rake, plough and spade, one
+observes the sundry positions of arm, hand, and fingers.
+(Kapp 1877: 44–45; cited in Mitcham 1994: 23–24)
+As can be seen from this passage, Kapp is more concerned to demonstrate that the forms
+of tools recapitulate those of human organs. He thus echoes a well-known principle of
+New media: determining or determined? 91
+nineteenth-century biology, but draws no more lessons from this other than to ‘naturalise’ the
+production of technological artefacts.
+BERGSON
+At the turn of the twentieth century we find the same idea in Henri Bergson’s Creative
+Evolution ([1911]1920), where the philosopher notes that technology ‘reacts on the nature of
+the being that constructs it’, much as Marx indicates, insofar as it ‘confers on him . . . a richer
+organisation, being an artificial organ by which the natural organism is extended’ ([1911]
+1920: 148). In Bergson ([1911] 1920: 148) as in Marx, the extension is thus extended itself,
+as this later passage makes clear:
+If our organs are natural instruments, our instruments must then be artificial organs. The
+workman’s tool is the continuation of his arm, the tool-equipment of humanity is therefore
+a continuation of its body. Nature, in endowing each of us with an essentially tool-making
+intelligence, prepared for us in this way a certain expansion. But machines which run on
+oil or coal . . . have actually imparted to our organism an extension so vast, have endowed
+it with a power so mighty, so out of proportion with the size and strength of that organism,
+that surely none of all this was foreseen in the structural plan of our species.
+([1932] 1935: 267–268)
+Here extension has run full circle: the extensions, although grounded in the human body,
+extend themselves in such a way as to alter that body. While nature endowed that body, say
+Marx and Bergson, with a tool-making capacity with which to extend itself, that capacity has
+grown in scale so much that it must act on its own plans, having outstripped nature.
+The basis of the extension thesis becomes clear: it is rooted in the nature of the human
+body. In all the accounts of this thesis we have examined, technology is rooted in the natural
+capacities or forms of that body. In some, particularly Marx and Bergson, it feeds back on
+that body and alters it, and thereby alters its environment. Thus we arrive at the second of
+McLuhan’s theses: the environmental thesis.
+The environmental thesis
+[T]he new media are not bridges between man and nature: they are nature.
+(McLuhan 1969: 14)
+Whereas Marx and Bergson make explicit their claims concerning the difference between
+hand-tools and large-scale machines or systems of machinery, Aristotle and Kapp do not: all
+technology simply extends the body. However, the key question that Marx and Bergson pose
+concerns the scale of technological extension, or what sociologist Jacques Ellul called ‘the
+selfaugmentation of technology’ ([1954] 1964: 85ff.). This thesis entails two main things:
+• first, that above a certain threshold of quantitative change (the number of technologies a society
+uses) there arises a qualitative change in the structure and functioning of that society;
+• second, that technology, at that point, becomes autonomous, determining its own future
+and that of the society it shapes.
+We can see a very different account of technological determinism arising here than that
+Williams ascribed to McLuhan. We shall return to this account when we revisit the issue of
+Bergson was no technoenthusiast
+on the
+contrary, he astutely
+criticised a
+technologically
+dominated way of
+thinking as mere
+‘cinematographic
+thought’ ([1911)] 1920:
+287ff.), and delivered
+thereby one of the first
+critical analyses of the
+technology and effects
+of cinema
+5.2.4 Determinisms
+92 New media and new technologies
+determinism in 5.2.4. We can immediately note, however, that the qualitative change Ellul
+describes evokes a relationship between what Bergson describes as the scale of a given
+technology once it has left the category of the hand-tool, and that of technology’s environmental
+impact: we hold a hammer, but we work in a printing press. In this sense alone,
+technology clearly changes society, not only in the environmental scale of its impact but in the
+changes to the working relationships between human and machine this entails.
+When McLuhan considers the technological environment, however, he means something
+quite different from the obvious, physical bulk of a factory. This means, in turn, that McLuhan
+does not make any qualitative distinction between tools and systems of machinery. His sense
+of the technological environment remains physical, but in a far more subliminal, hard-toperceive
+way. When writing about the electronic media, McLuhan coins the phrase ‘the
+hidden environment’ (1969: 20–21) to describe the effects of their presence:
+Media of all kinds exert no effect on ordinary perception. They merely serve human ends
+(like chairs!) . . . Media effects are new environments as imperceptible as water to a fish,
+subliminal for the most part.
+(McLuhan 1969: 22)
+In other words, McLuhan’s idea of media effects is not of the tabloid type: Rambo machineguns
+a Vietcong village, therefore an impressionable but disaffected teenager runs amok in
+suburbia. Rather, they subtly alter everything, so that now all human actions take place in a
+technologically saturated environment that has become the natural world, never rising above
+the threshold of perception.
+An excellent illustration of what McLuhan is getting at here can be found in Paul
+Verhoeven’s Robocop (1984). After Murphy (Peter Weller), a cop in soon-to-be New Detroit,
+is gunned down, his dying body is taken to hospital where he is ‘prepped’ for various cybernetic
+implants: titanium-cased arms and legs, capable of exerting enormous pressures, their
+muscular power amplified by servo-motors; a microchip memory, and so on. The last implant
+we witness being fitted is his visual grid, which the viewer sees being bolted down over his
+face plate. The grid itself becomes increasingly visible as it is screwed into place, but disappears
+again once fully fitted. Robocop has utterly absorbed this visual filter, no longer seeing
+it, but actually seeing through it.
+Just as Kapp sought to naturalise the forms of tools and technologies, so McLuhan
+points to the naturalisation of effects: if we want to understand the scale of the impact of
+technological change on culture, we must dig deeper than the content of the media and look
+at the technological effects of the media themselves. This, then, brings us to the third of Saint
+McLuhan’s many virtues: the elevation of the media above the message. Before we move on,
+however, note the difference between the technological environments Marx, Bergson and
+Ellul describe, and that which McLuhan describes: the first is a process that necessarily gets
+out of hand, spiralling beyond human control; the second is like the screen fitted to
+Robocop’s ocular implants – you notice it on its way in, but not once it becomes the preconscious
+experiential filter.
+THE ANTI-CONTENT THESIS: ‘THE MEDIUM IS THE MASSAGE’
+The above phrase is the real title of McLuhan’s often misquoted but most famous work
+(1967). The ‘massage’ brings out the tactile, sensory effects of the media, as discussed
+above. At the beginning of that book, a very hypertextual collage of image and text, he writes,
+New media: determining or determined? 93
+Societies have always been shaped more by the nature of the media by which men communicate
+than by the content of the communication.
+(McLuhan and Fiore 1967a: 1)
+In other words, McLuhan is arguing that it is not the content of the media that matters at all:
+whatever the narrative, representational strategy or the ideological mystifications taking place
+in media narratives, they are decidedly unimportant next to the constant sensory assault
+stemming from radio and television. As he puts it in an interview, the ‘massage’ of his 1964
+work is created by
+the shaping, the twisting, the bending of the whole human environment by technology . . .
+a violent process, like all new technologies, often revolting, as well as revolutionary.
+(McLuhan, in Stearn 1968: 331)
+In contrast to this ‘violent massage’, to pay attention to the content of a medium or a text
+deludes the viewer, reader or listener into a sense of mastery over these machines. McLuhan
+delivers his scornful verdict on those (academics) who practise this: ‘Content analysis
+divorces them from reality’ (in Stearn 1968: 329). In this view, media effects do not so much
+provoke violence in viewers as exert violence on them. The human sensorium is under assault
+from the very media into which it extended itself.
+If we take all three theses together, the same set of concerns emerges: the body is physically
+extended by the media; the senses and the environment they sense undergo a
+‘revolution’ (Stearn 1968: 331) with every new piece of media technology. McLuhan’s analyses
+are based on the body, the senses, and the technological environment. What unites all
+three is what we might call their physicalist emphasis – precisely what humanism in cultural
+and media studies has been unable to address! We will continue our discussion of the physicalism
+of new media and cybercultural studies in Part 5.
+In 5.2.2 we will have one further occasion to return to the McLuhan–Williams problematic,
+in the context of a thorough examination of what is entailed by the idea of technological determinism.
+Since any determinism relies on a conception of causality (to say ‘X is determined by
+Y’, is to argue that X causes Y), and since there are many accounts of causality, we have yet
+to establish what notion of causality Williams ascribes to McLuhan and what notion of causality
+McLuhan is working with.
+1.6.5 The extent of the ‘extensions of man’
+At the root of the McLuhan/Williams debate lies the question of whether it is a machine’s
+users that are in control of what they are using, or whether the machine in some sense determines
+its uses. In the first case, a more or less free human agency governs all historical
+processes, so that any event that takes place can be traced back to the actions of groups
+and individuals holding a certain view of things. Thus how we use technology is the only
+question we need ask of it, creating a gulf between the technology itself and its uses: it is as
+if technology simply does not exist until it is used. We tend, therefore, not to ask what a technology
+is, but what purposes it serves. That a technology is used in a particular way (the
+bomb to kill, television to reproduce the ideological status quo) is an accident of the views
+held by the controlling group. Therefore the point of studying the uses of a technology is not
+to study the technology but to analyse and contest the governing ideology that determines
+its uses. On this view, every technology is a tool.
+McLuhan’s critical
+element is often left out.
+He is not arguing, as do
+Adorno and
+Horkheimer (1996), for
+example, that popular
+media are formally
+repetitive and therefore
+a cultural evil, but that,
+materially, their effects
+constitute a violent
+alteration of the sensory
+environment humans
+inhabit
+5.2.2 Causalities
+94 New media and new technologies
+While such a view works well for individual technologies (especially for isolated communications
+technologies – consider the displacement of the military ARPANET system into the
+Internet), it works less well if we consider the extent to which technology becomes environmental.
+In other words, there are quantitative changes in the scale of the work that can be
+accompished in the shift from the tool to the machine, but as a consequence there are also
+fundamental qualitative shifts that alter the relation of human and machine. Rather than being
+reducible to tools for human purposes, when technology becomes environmental it can no
+longer be localised, isolated from the networks it forms the material basis of. This is the point
+from which McLuhan begins. Moreover, ‘the medium is the massage’ indicates the physical
+basis of the effects of technology: it is less concerned with a specific or isolated medium in
+the classical media studies sense (television, radio, film, etc.) than with the sense in which
+technology becomes the medium we inhabit. Thus, ‘the new media are not bridges between
+man and nature: they are nature’ (McLuhan 1969: 14). Accordingly, we need pay less attention
+to the content of a medium than its physical effects (hence ‘massage’ rather than
+message). These are effects principally on the body, since, beginning from the same toolbased
+conception of technology as does Williams, McLuhan famously views technology as
+‘extensions’ of human capacities and senses. Technology therefore becomes a physical
+medium that alters the physical capacities of the human body. What therefore has traditionally
+within media studies been disparaged as technological determinism turns out merely to
+be taking the physical constitution and effects of a technologically saturated civilisation or culture
+seriously.
+We have thus returned to the point from which section 1.6.4 began: the view that technology
+is an ‘extension’ of human capacities, senses, labour, and so on, a view that has such
+a long history in how human cultures have conceived their technologies. If, however, we seem
+merely to have come full circle, we need to re-examine what we have found out along the
+way. Thus we see that this definition of technology poses increasingly complex questions as
+technology itself becomes more complex. It is worth reiterating the points at which technology
+has become more complex:
+1 Materially: the relation between biological and technological things (between humans and
+machines) gives rise to several questions. Have our interactions with technology become
+so all-pervasive as to produce hybrids of biological and technological components, thus
+unsettling the distinction between the natural and the artificial, or do they result in largescale
+actor-networks that resist reduction either to biological or technological bases?
+2 Causally: if biology is becoming increasingly inseparable from technology (as for example
+in the case of the Human Genome Project), what sort of causality is involved in technology
+producing effects? If in a determinist sense, then how? Does technology now, or will
+it, possess or acquire agency? If so, of what kind?
+3 We have seen that conceiving of technology in this way constitutes a critique of humanism,
+which imagines the agent as separable, isolable from his/her/its physical, causal
+environment. If we do not thus imagine the agent, then in what sense is technology
+reducible to an ‘extension of man’, and at what point does it begin to become ‘self-
+extending’?
+4 We therefore see that studying the question of technology in culture entails opening questions
+regarding what culture is, and whether it is isolable from its physical environment and
+the forces therein, as Williams insists it is.
+1.6.4 The many virtues of
+Saint McLuhan
+New media: determining or determined? 95
+If we answer (4) in the negative, then we see how the question of technology opens onto
+the question of the physical basis of culture. It also therefore opens onto scientific and, in the
+strictest sense, metaphysical issues. One such metaphysical issue, which has enormous
+consequences in the sciences, is causality. We have seen that some forms of determinism (of
+the sort that Williams accused McLuhan of holding) presuppose a linear causality (of the sort
+that McLuhan argues so strenuously against). For Williams, it is essential to pose the problem
+of technological effects on culture in this manner if what he called ‘cultural science’ is to
+be separable from physical science. A second such problem concerns realism and nominalism.
+Generally speaking, nominalists argue that general terms such as ‘technology’
+constitute nothing more than collective names to designate the totality of actually existing
+technological artefacts. This view is called nominalism because it believes that general terms
+such as ‘technology’ are nothing but names for collections of specific individuals. When nominalists
+talk about technology itself (or when they spot others talking in this way), then they say
+this amounts to nothing other than talk about empty names. Some nominalists suggest that
+such terms therefore be eradicated, voided of all but numerical or grammatical sense; others
+accept this lack of reference to the real world as an inescapable condition of human knowledge,
+since it is linguistically mediated, and the reference of a term is merely a structural
+artefact. Realists, by contrast, argue that ‘technology’ as such has characteristics not necessarily
+instantiated in all or even in some individual and actual artefacts. Many things are
+technological: not only mechanical, steam, electrical or digital machines, but also social structures
+or ‘soft technologies’ as Jacques Ellul calls them (Ellul [1954] 1964). Moreover, the
+realist may include in the concept of technology things that do not have any actual instantiation,
+but that remain real in some other form or function (a good example here is Babbage’s
+Difference Engine, which was not fully constructed until 1991: prior to that date, did such
+technology really exist?). The crucial difference, however, is that realists need not view language
+either as simply naming things, or as a screen that either frames or obscures the stuff
+and matter of things and forces: physics.
+Both these issues come clearly into focus when we consider history in general, and the
+history of technology in particular. Before moving on to a discussion of these topics, which
+pick up from sections 1.4 and 1.5, we must also note the consequences of another aspect
+of the extension thesis as regards technology: that is, that as technology becomes simultaneously
+less massive and more environmental, deterministic consequences become
+correspondingly more likely. This is something McLuhan missed, but that Lyotard picks clearly
+up on. This position, known as ‘soft determinism’ (determinist consequences resulting from
+indeterminate causes; see 5.2.4), recognises the difference in outcome of introducing a new
+tool into an agrarian culture, a new power source into an industrial culture, or a new programme
+into a digital culture. Such considerations give rise to the view that technological
+determinism is not a historical constant (as hard determinists, if they exist anywhere, would
+argue), but is historically specific to a degree of technological complexity in a given cultural
+frame. Moreover, it poses the question of what it is that is thus extended: is it the human sensorium,
+will, muscles, or bodies, as Aristotle, McLuhan and Marx say, or is it technology itself,
+as Ellul and Lyotard argue? If the latter, is there any such place as ‘nature’ or ‘culture’ that
+remains exempt from the actions of technology, or do we require, as Latour demands, a new
+constitution for the actor-networks, neither reducibly human nor machinic, but instead, bio-
+socio-technical?
+What then are the consequences of taking the physical effects of technology seriously?
+First, as we shall see in Part 5, it entails that we can no longer separate physical from cultural
+processes, or matter from meaning. We can thus see how in attempting to answer the
+For example, cloning,
+xenotransplantation,
+increasingly
+technological
+reproductive therapies,
+genetic engineering,
+artificial organs,
+genomics in general and
+the human genome in
+particular: the
+biosciences or
+biotechnologies seem to
+produce precisely such
+hybrids, but the
+possibilities go further.
+Cyberneticist Kevin
+Warwick, for example,
+recently conducted a
+year-long experiment
+using subcutaneously
+implanted microchips in
+his own body. Do such
+technologies extend or
+alter biological bodies?
+1.4 What kind of history?
+1.5 Who was dissaatisfied
+with old media?
+5.2.4 Determinisms
+5 Cyberculture: technology,
+nature and culture
+96 New media and new technologies
+question ‘what is technological determinism?’ we are led to pose questions that carry us necessarily
+from the sphere of culture to those of technology and, finally, nature.
+1.6.6. A new focus for old debates: Science and Technology Studies
+[S]cientists shout at sociologists, who shout back. You almost forget that there are issues
+to discuss.
+(Hacking 1999: vii)
+One of the crucial issues to arise from the problems discussed in 1.6 concerns the relation
+between the natural and the human sciences. Broadly speaking, we may characterise the
+issue thus: if Williams’s account is correct, then the cultural sciences focus on different entities
+altogether than the natural sciences; if, conversely, McLuhan’s concerns become the
+model of the cultural analysis of technological entities, then no such division of the ‘natural’
+and ‘cultural’ sciences is viable. Since the 1980s, the character of this division of scientific
+labour has received renewed focus through the field known as Science and Technology
+Studies (STS). This simple fact attests to the crucial relevance of the McLuhan–Williams
+debates, which continue, as we shall see, to map the available positions in this newer field.
+The problem with a media studies that follows Williams’s model of ‘cultural science’ is that
+it eliminates any relationship at all between cultural and natural phenomena. Because STS
+has drawn renewed attention to this problem, it is a corrective to any presumed insulation of
+cultural from natural phenomena.
+This is not to argue, however, that all practitioners of STS occupy the McLuhanite position;
+quite the contrary. The historian Steven Shapin, for instance, a notable participant in the
+STS debates, announces ‘I take it for granted that science is a historically situated and social
+activity’ (Shapin 1996: 7). Although he may take this for granted, Shapin nevertheless
+deemed a statement of this fact to be necessary. It is the fact of the statement that is important
+to the constitution of STS. Accordingly, it will be helpful to characterise STS as that field
+for which the relation of the natural and cultural sciences remains a problem, and STS itself
+therefore as a problem field. A brief examination of how these problems have been discussed
+will therefore provide a useful outline of STS from its inception to its more recent forms.
+STS is generally held to have begun with the journal Radical Science (cf. Haraway 1989:
+7) and the work of the ‘Edinburgh School’ (see Barnes, Bloor and Henry 1996) in the 1970s,
+followed by the ‘Bath School’ of what was called the ‘sociology of scientific knowledge’ in the
+1980s (see Collins and Pinch 1993).
+Although both schools might be broadly characterised as favouring the orientation
+Williams offers towards a specifically cultural science, arguing (again, generally speaking) for
+a species of social constructivism (5.1.9–5.1.10), the two founding schools of STS dispute
+the isolation of cultural from natural science, at least by submitting the latter to cultural analysis.
+Importantly, while thereby relativising the practice of science to historical and social
+locations, neither school advocates the extension of such a constructivism to the conclusions
+reached by those sciences. Rather, they seek to demonstrate that while the social domain
+importantly includes the address to physical nature, and while this fact entails the applicability
+of sociological modes of analysis to scientific practices and institutions, it does not entail
+that natural phenomena are therefore nothing more than cultural products.
+An instructive example of the approach of these schools is provided by Barnes’ Interests
+and the Growth of Knowledge (1977) and Collins and Pinch’s Frames of Meaning: the Social
+Construction of Extraordinary Science (1982). These works follow the philosopher of science
+New media: determining or determined? 97
+Imre Lakatos (1970) in proposing that sociological constraints (teaching and research institutions,
+politics, funding, and so forth) play a decisive role in establishing scientific research
+programmes. This means that there is no such thing as pure research into nature, since such
+research is always conducted under the auspices of social pressures. Facing this problem,
+however, scientists differentiate between what is internal and what external to scientific practice
+and research, insulating a scientific ‘core’ from a social ‘periphery’. What became known,
+following David Bloor (1991: 3–23) as the ‘Strong Programme in the Sociology of Knowledge’
+therefore seeks to demonstrate the socially and scientifically complex ‘framing’ of scientific
+cores, and to draw out what this means for the constitution of scientific knowledge. However,
+acknowledging this social dimension to the construction of scientific research programmes
+is entirely different, as Hacking (1999: 68) notes, to ‘doubting the truth . . . of propositions
+widely received in the natural sciences’. Science studies actual nature, albeit in an irreducibly
+social context.
+Its influence on Cultural Studies in North America is marked (often through the work of
+Donna Haraway), though its emphasis on the operations and agency of technology and other
+material phenomena marks its difference from the articulations of technology and the human
+usually offered by the (social constructionist – see below) humanities and social sciences.
+Anne Balsamo (1998) and Jennifer Slack and J. Macgregor Wise (2002) offer accounts of the
+influence of STS on North American Cultural Studies. It has yet to register significantly in
+British Cultural Studies and has – as yet – had little to say on computers, and next to nothing
+on popular media or media technologies. It does though offer rich theoretical resources
+for theorising relationships and agency in popular new media and technoculture.
+The approach pioneered by these sociologists of scientific knowledge remains very much
+alive, as illustrated by the opening of archaeologist and STS contributor Marcia-Anne Dobres’
+Technology and Social Agency: ‘This is a book about technology. It is therefore, first and
+foremost a book about people’ (Dobres 2000: 1). Just as Dobres’ forerunners did not extend
+the social construction of scientific research programmes to a socially constructed natural
+world, Dobres does not think that the priority she considers must be accorded human actions
+and intentions in the analysis of a technology-rich environment entails that all agents are necessarily
+human. In ‘making and remaking of the material world’ is included the manufacture
+of agents (2000: 3). Similarly, although Dobres is clear that her book is primarily concerned
+with people and their interaction – with, that is, the cultural dimension – this culturalist perspective
+must be augmented, ‘as all archaeologists know’, by the material dimensions of
+culture. In consequence, Dobres’ book ‘places special emphasis on the intertwined sociality
+and materiality of technology’ (2000: 7; emphasis added); she proposes, that is, that
+culture is necessarily informed by its physical (natural and technological) context. Clearly, it is
+the combination of attention to physical and social reality that distinguishes these
+approaches.
+Many notable recent contributions to STS have followed Bruno Latour (1993) in taking as
+their focus the problem of how exactly this combination occurs. Although Latour began his
+contributions to STS with a constructionist focus on the function of inscription in science (cf.
+Latour and Woolgar 1979), in subsequent work he has pursued what he calls ‘a more realistic
+realism’ (1999: 15), developing what has become known as Actor-Network Theory
+(ANT). ANT is premissed on two main points: that social actors are not exclusively human;
+and that it is not things but networks that constitute actors, human and non-human. It is precisely
+because the human and social sciences take it for granted that social agency is
+exclusively human that Latour’s first thesis strikes many in those fields as ‘treacherous’, as he
+puts it (1999: 18). To be a social actor is, for such sciences, to be capable of reason, and
+98 New media and new technologies
+therefore of choice. At root, agency rests on a notion of free will, that is, of a will unconstrained
+by physical causes external to it. Since technological artefacts are incapable of such
+a will, they cannot be social agents. Latour’s counter to this is that social networks, the environments
+in which humans act, are already technological, physical, and cultural, opening We
+Have Never Been Modern with a list of the items singled out for attention in an edition of a
+daily newspaper: strikes, the threats of war and famine, transportation systems, the HIV virus,
+photographs taken from the Hubble Space Telescope, political speeches, sports, arts, and
+so on. Realistically, reality is made up of networks of human and non-human things, rather
+than being divided into entities that are or are not agents regardless of their contexts. Latour’s
+work therefore moves from the constructionist focus of Williams’s cultural science to the
+socially determining pole occupied by McLuhan.
+While ANT proposes that reality is made up of nature and culture, rather than one or the
+other, it arguably does not answer, as Sardar (2000: 41) has noted, the question of ‘the
+degree to which . . . construction’ is constrained by some objective reality ‘out there’. In consequence,
+‘science wars’ still rage, polarising the sciences and the humanities so that, as
+Hacking (1999: vii) sadly notes, ‘you almost forget that there are issues to discuss’ – almost,
+but not quite. STS has become a vibrant critical forum for the important exchanges between
+the natural and the human and social sciences, capable of combining with important phenomena
+such as stem-cell research or the ‘visible human project’ (Biagioli 1999 is a superb
+anthology showing the diversity and energy of contemporary Science Studies) from scientific,
+historical and cultural perspectives
+It is precisely because STS reorients cultural attention towards its forgotten physical
+dimension that it reveals the contemporary impotance of the debate between McLuhan and
+Williams. Rather, therefore, than amounting merely to an interesting historical curiosity, these
+debates are core to the future of cultural and media studies. It is precisely because Williams’s
+account of cultural science crucially informs the settled form of cultural and media studies,
+that STS highlights the ‘blind spots’ (5.1.1) and assumptions inherent in such approaches to
+technology. STS not only provides an important corrective to such approaches, but becomes
+a vital contributor to the cultural study of physical and technological phenomena.
+Among the issues that remain in the light of this brief history of STS, the problem of the
+precise relation between nature and culture remains to be interrogated. If, according to ANT,
+social networks are assembled from technological, physical, political, intentional and discursive
+elements, do these networks themselves owe their existence to nature or to culture? Are
+some elements more essential than others? Even if we assume that networks have priority
+over elements (that is, that elements do not exist without the networks that make them), we
+still do not know whether these networks can be said to exist without culture. Although therefore
+ANT provides what many agree is a ‘realistic’ and thought-provoking description of
+reality, the question Latour’s ‘more realistic realism’ has yet satisfactorily to answer, concerns
+reality itself.
+Bibliography
+Aarseth, Espen Cybertext – Experiments in Ergodic Literature, Baltimore, Md.: Johns Hopkins University Press,
+1997.
+Aarseth, Espen ‘Computer Game Studies Year One’, in Game Studies: The International Journal of Computer Game
+Research, vol. 1, no.1 (2001). Available online at http://gamestudies.org/0101/editorial.html
+Aarseth, Espen ‘We All Want to Change the World: the ideology of innovation in digital media’, in Digital Media
+Revisited, (eds) T. Rasmussen, G. Liestol and A. Morrison, Cambridge, Mass.: MIT Press, 2002.
+Adorno, Theodor and Horkheimer, Max Dialectic of Enlightenment, trans. John Cumming, London: Verso, 1996.
+Bibliography 99
+Balsamo, Anne ‘Introduction’, Cultural Studies 12, London: Routledge, 1998.
+Barnes, Barry Interests and the Growth of Knowledge, London: Routledge, 1977.
+Barnes, Barry, David Bloor and John Henry Scientific Knowledge: A Sociological Analysis, Chicago: University of
+Chicago Press, 1996.
+Barnes, Jonathan The Complete Works of Aristotle, vol 2, Princeton, NJ: Princeton University Press, 1994.
+Batchen, G. Burning with Desire: The Conception of Photography, Cambridge, Mass. and London: MIT Press, 1997.
+Baudrillard, Jean Cool Memories II, trans. Chris Turner, Cambridge: Polity, 1996a.
+Baudrillard, Jean The Perfect Crime, trans. Chris Turner, London: Verso, 1996b.
+Baudrillard, Jean Simulacra and Simulations, trans. Sheila Faria Glaser, Ann Arbor: University of Michigan Press, 1997.
+Benjamin, Walter ‘The work of art in the age of mechanical reproduction’, in Illuminations, ed. H. Arendt, Glasgow:
+Fontana, 1977.
+Benjamin, Walter ‘The Author as Producer’, in Thinking Photography, ed. V. Burgin, London and Basingstoke:
+Macmillan, 1983.
+Bergson, Henri Creative Evolution, trans. Arthur Mitchell, London: Macmillan, [1911] 1920.
+Bergson, Henri The Two Sources of Morality and Religion, trans. R. Ashley Andra and Cloudesley Brereton, London:
+Macmillan, [1932] 1935.
+Berman, Ed The Fun Art Bus – An InterAction Project, London: Methuen, 1973.
+Biagioli, Mario The Science Studies Reader, New York: Routledge, 1999.
+Binkley, T. ‘Reconfiguring culture’ in P. Hayward and T. Wollen, Future Visions: new technologies of the screen,
+London: BFI, 1993.
+Bloor, David Knowledge and Social Imagery, Chicago: University of Chicago Press, 1991.
+Boddy, William ‘Archaeologies of electronic vision and the gendered spectator’, Screen 35.2 (1994): 105–122.
+Bolter, Jay David Writing Space: the computer, hypertext and the history of writing, New York: Lawrence Erlbaum
+Associates, 1991.
+Bolter, J. and Grusin, R. Remediation: understanding new media, Cambridge, Mass. and London: MIT Press, 1999.
+Brecht, Bertolt ‘The radio as an apparatus of communication’, in Video Culture, ed. J. Hanhardt, New York: Visual
+Studies Workshop, 1986.
+Burgin, Victor Thinking Photography, London: Macmillan Press, 1982.
+Bush, Vannevar ‘As we may think’ [Atlantic Monthly, 1945], in P. Mayer, Computer Media and Communication: a
+reader, Oxford: Oxford University Press, 1999.
+Castells, M. The Rise of the Network Society, Oxford: Blackwell, [1996] 2000.
+Chartier, R. The Order of Books, Cambridge: Polity Press, 1994.
+Chesher, C. ‘The ontology of digital domains’, in D. Holmes (ed.) Virtual Politics, London, Thousand Oaks (Calif.),
+New Delhi: Sage, 1997.
+Collins, Harry M. and Pinch, Trevor J. Frames of Meaning: the Social Construction of Extraordinary Science, London:
+Routledge, 1982.
+Collins, Harry and Pinch, Trevor J. The Golem: What Everyone Should Really Know about Science, Cambridge:
+Cambridge University Press, 1993.
+Cornford, J. and Robins, K. ‘New media’, in The Media in Britain, eds J. Stokes and A. Reading, London: Macmillan,
+1999.
+Coyle, Rebecca ‘The genesis of virtual reality’, in Future Visions: new technologies of the screen, eds Philip Hayward
+and Tana Woollen, London: BFI, 1993.
+Crary, Jonathan Techniques of the Observer: on vision and modernity in the nineteenth century, Cambridge, Mass.
+and London: MIT Press, 1993.
+Cubitt, Sean Simulation and Social Theory, London: Sage, 2001.
+Darley, A. ‘Big screen, little screen: the archeology of technology’, Digital Dialogues. Ten 8 2.2 (1991): 78–87.
+Darley, Andrew Visual Digital Culture: surface play and spectacle in new media genres, London and New York:
+Routledge, 2000.
+Debord, Guy The Society of the Spectacle, Detroit: Red and Black, 1967.
+De Kerckhove, Derrick The Skin of Culture, Toronto: Somerville House, 1997.
+De Lauretis, T., Woodward, K. and Huyssen, A. The Technological Imagination: theories and fictions, Madison, Wis.:
+Coda Press, 1980.
+Dobres, Marcia-Anne Technology and Social Agency, Oxford: Blackwell, 2000.
+Dovey, J. ed. Fractal Dreams, London: Lawrence and Wishart, 1995.
+Dovey, J. and Kennedy, H. W. Game Cultures, Maidenhead: McGraw-Hill, 2006.
+Downes, E. J. and McMillan, S. J. ‘Defining Interactivity: A Qualitative Identification of Key Dimensions’, New Media
+and Society 2.2 (2000): 157–179.
+100 New media and new technologies
+Druckrey, T. ed. Ars Electronica Facing the Future, Cambridge, Mass. and London: MIT Press, 1999.
+Duffy, Dennis Marshall McLuhan, Toronto: McClelland and Stuart Ltd, 1969.
+Eastgate Systems. http://www.eastgate.com Hypertext Fiction.
+Eco, Umberto Travels in Hyperreality, London: Pan, 1986.
+Eisenstein, E. The Printing Press as an Agent of Change, Cambridge: Cambridge University Press, 1979.
+Ellul, Jacques The Technological Society, New York: Vintage, [1954] 1964.
+Engelbart, Douglas ‘A conceptual framework for the augmentation of man’s intellect’, in Computer Media and
+Communication, ed. Paul Mayer, Oxford: Oxford University Press, 1999.
+Enzenberger, Hans Magnus ‘Constituents of a theory of mass media’, in Dreamers of the Absolute, London: Radius,
+1988.
+Eskelinen, M. The Gaming Situation in Game Studies: The International Journal of Computer Game Research, vol.
+1, no.1, (2001). Available online at http://gamestudies.org/0101/eskelinen/
+Everson, Stephen ed. Aristotle, The Politics and The Constitution of Athens, Cambridge: Cambridge University
+Press, 1996.
+Featherstone, M. ed. Global Culture, London, Thousand Oaks, New Delhi: Sage, 1990.
+Featherstone, M. and Burrows, R. Cyberspace, Cyberbodies, Cyberpunk: Cultures of Technological Embodiment,
+London, Thousand Oaks, New Delhi: Sage, 1995.
+Flichy, P. ‘The construction of new digital media’, New Media and Society 1.1 (1999): 33–38.
+Foucault, Michel The Archaeology of Knowledge, London: Tavistock, 1972.
+Frasca, Gonzalo ‘Simulation Versus Narrative: An Introduction to Ludology’, in The Video Game Theory Reader, eds
+Mark J. P. Wolf and Bernard Perron, London: Routledge, 2003, pp. 221–235.
+Gane, Mike Baudrillard: critical and fatal theory, London: Routledge, 1991.
+Gauntlett, David Media Studies 2.0 (2007) http://www.theory.org.uk/mediastudies2-print.htm
+Genosko, Gary McLuhan and Baudrillard: the masters of implosion, London: Routledge, 1998.
+Gershuny, J. ‘Postscript: Revolutionary technologies and technological revolutions’, in Consuming Technologies:
+Media and Information in Domestic Spaces, eds R. Silverstone and E. Hirsch, London and New York:
+Routledge, 1992.
+Gibson, W. Neuromancer, London: Grafton, 1986.
+Giddings, Seth ‘Dionysiac machines: videogames and the triumph of the simulacra’, Convergence, 12(4) (2007):
+419–443
+Goldberg, K. ‘Virtual reality in the age of telepresence’, Convergence 4.1 (1998): 33–37.
+Greenberg, Clement ‘Modernist painting’ in Modern Art and Modernism: a critical anthology, eds Francis Frascina
+and Charles Harrisson, London: Harper & Row, [1961] 1982.
+Gunning, Tom ‘Heard over the phone: the lonely villa and the De Lorde tradition of the terrors of technology’, Screen
+32.2 (1991): 184–196.
+Hacking, Ian The Social Construction of What? Cambridge, Mass: Harvard University Press, 1999.
+Hall, S. ‘Television as a Medium and its Relation to Culture’, Occasional Paper No. 34, Birmingham: The Centre for
+Contemporary Cultural Studies, 1975.
+Hanhardt, J. G. Video Culture, Rochester, N.Y.: Visual Studies Workshop Press, 1986.
+Haraway, Donna J. Primate Visions. Gender, Race and Nature in the World of Modern Science, London: Verso,
+1989.
+Haraway, Donna Simians, Cyborgs and Women: the reinvention of nature, London: Free Association, 1991.
+Harrigan, P. and Wardrip-Fruin, N. eds First Person, New Media as Story, Performance and Game, Cambridge,
+Mass.: MIT Press, 2003.
+Harrison, C. and Wood, P. Art in Theory: 1900–1990, Oxford and Cambridge, Mass.: Blackwell, 1992.
+Harvey, D. The Condition of Postmodernity, Oxford: Blackwell, 1989.
+Hayles, N. Katherine ‘Virtual bodies and flickering signifiers’, in How We Became Post-Human, ed. N. Katherine
+Hayles, Chicago and London: University of Chicago Press, 1999.
+Heim, Michael ‘The erotic ontology of cyberspace’, in Cyberspace: the first steps, ed. Michael Benedikt, Cambridge,
+Mass.: MIT Press, 1991.
+Heim, Michael The Metaphysics of Virtual Reality, New York and Oxford: Oxford University Press, 1993.
+Holzmann, Steve Digital Mosaics: the aesthetics of cyberspace, New York: Simon and Schuster, 1997.
+Huhtamo, Erkki ‘From cybernation to interaction: a contribution to an archeology of interactivity’, in The Digital
+Dialectic, ed. P. Lunenfeld, Cambridge, Mass.: MIT Press, 2000.
+Jameson, Fredric Postmodernism, or the cultural logic of late capitalism, London: Verso, 1991.
+Jenkins, H. Interactive Audiences? The ‘Collective Intelligence’ Of Media Fans (2002)
+http://web.mit.edu/cms/People/henry3/collective%20intelligence.html
+Bibliography 101
+Jensen, Jens F. ‘Interactivity – tracking a new concept in media and communication studies’, in Computer Media
+and Communication, ed. Paul Mayer, Oxford: Oxford University Press, 1999.
+Joyce, Michael Of Two Minds: hypertext pedagogy and poetics, Ann Arbor: University of Michigan, 1995.
+Kapp, Ernst Grundlinien einer Philosophie des Technik. Zur Entstehungsgeshichte der Kultur ans neuen
+Gesichtspunkten [Outlines of a Philosophy of Technology: new perspectives on the evolution of culture],
+Braunschweig: Westermann, 1877.
+Kay, Alan and Goldberg, Adele ‘Personal dynamic media’, Computer, 10 March 1977.
+Kay, Alan and Goldberg, Adele ‘A new home for the mind’, in Computer Media and Communication, ed. P. Mayer,
+Oxford: Oxford University Press, 1999.
+Kellner, Douglas Jean Baudrillard: from Marxism to postmodernism and beyond, Cambridge: Polity Press, 1989.
+Klastrup Lisbet Paradigms of interaction conceptions and misconceptions of the field today (2003) (http://www.dich-
+tung-digital.com/2003/issue/4/klastrup/)
+Kroker, Arthur The Possessed Individual, New York: Macmillan, 1992.
+Lakatos, Imre Criticism and the Growth of Knowledge, Cambridge: Cambridge University Press, 1970.
+Landow, George Hypertext: the convergence of contemporary literary theory and technology, Baltimore, Md.: John
+Hopkins University Press, 1992.
+Landow, George ed. Hyper/Text/Theory, Baltimore, Md.: Johns Hopkins University Press, 1994.
+Landow, George and Delaney, Paul eds Hypermedia and Literary Studies, Cambridge, Mass.: MIT Press, 1991.
+Latour, Bruno We Have Never Been Modern, trans. Catherine Porter, Hemel Hempstead: Harvester Wheatsheaf, 1993.
+Latour, Bruno Pandora’s Hope: Essays on the Reality of Science Studies, Cambridge, Mass.: Harvard University
+Press, 1999.
+Latour, Bruno and Woolgar, Steven Laboratory Life. The Social Construction of Scientific Facts, London: Sage, 1979.
+Latour, B. ‘Alternative digitality’ at: http://www.bruno-latour.fr/presse/presse_art/GB-05%20DOMUS%2005-04.html
+Levinson, Paul, Digital McLuhan, London: Routledge, 1999.
+Lévy, Pierre ‘The aesthetics of cyberspace’, in Electronic Culture, ed. T. Druckrey, New York: Aperture, 1997.
+Lévy, Pierre Collective Intelligence: Mankind’s Emerging World in Cyberspace, Cambridge: Perseus, 1997.
+Lévy, Pierre Becoming Virtual: Reality in the Digital Age, New York: Perseus, 1998.
+Licklider, J. C. R. ‘Man computer symbiosis’ in Computer Media and Communication, ed. Paul Mayer, Oxford:
+Oxford University Press, 1999.
+Licklider, J. C. R. and Taylor, R. W. ‘The computer as communication device’, in Computer Media and
+Communication, ed. Paul Mayer, Oxford: Oxford University Press, 1999.
+Lister, M. ‘Introductory essay’, in The Photographic Image in Digital Culture, London and New York: Routledge,
+1995.
+Lister, M., Dovey, J., Giddings, S., Grant, I. and Kelly, K. New Media: A Critical Introduction, (1st edn), London and
+New York: Routledge, 2003.
+Lunenfeld, Peter ‘Digital dialectics: a hybrid theory of computer media’, Afterimage 21.4 (1993).
+Lury, Celia ‘Popular culture and the mass media’, in Social and Cultural Forms of Modernity, eds Bocock and
+Thompson, Cambridge: Polity Press and the Open University, 1992.
+Mackay, H. and O’Sullivan, T. eds The Media Reader: continuity and transformation, London, Thousand Oaks (Calif.),
+New Delhi: Sage, 1999.
+MacKenzie, Donald and Wajcman, Judy The Social Shaping of Technology, Buckingham and Philadelphia: Open
+University Press, 1999.
+Manovich, Lev The Language of New Media, Cambridge, Mass.: MIT Press, 2001.
+Marvin, C. When Old Technologies Were New, New York and Oxford: Oxford University Press, 1988.
+Marx, Karl Grundrisse, trans. Martin Nicolaus, Harmondsworth: Penguin, [1857] 1993.
+Mayer, Paul Computer Media and Communication: a reader, Oxford: Oxford University Press, 1999.
+Maynard, Patrick The Engine of Visualisation, Ithaca, N.Y.: Cornell University Press, 1997.
+McCaffrey, Larry ed. Storming the Reality Studio: a casebook of cyberpunk and postmodernism, Durham, N.C.:
+Duke University Press, 1992.
+McLuhan, Marshall The Gutenberg Galaxy: the making of typographic man, Toronto: University of Toronto Press, 1962.
+McLuhan, Marshall Understanding Media: the extensions of man, Toronto: McGraw Hill, 1964.
+McLuhan, Marshall Understanding Media, London: Sphere, 1968.
+McLuhan, Marshall Counterblast, London: Rapp and Whiting, 1969.
+McLuhan, M. and Carpenter, E. ‘Acoustic space’, in Explorations in Communications, eds M. McLuhan and E.
+Carpenter, Boston: Beacon Press, 1965.
+McLuhan, Marshall and Fiore, Quentin The Medium is the Massage: an inventory of effects, New York, London,
+Toronto: Bantam Books, 1967a.
+102 New media and new technologies
+McLuhan, Marshall and Fiore, Quentin War and Peace in the Global Village, New York, London, Toronto: Bantam
+Books, 1967b.
+Meek, Allen ‘Exile and the electronic frontier’, New Media and Society 2.1 (2000): 85–104.
+Merrin, W. Media Studies 2.0 My Thoughts (2008) http://mediastudies2point0.blogspot.com/
+Miller, J. McLuhan, London: Fontana, 1971.
+Mitcham, Carl Thinking Through Technology, Chicago: University of Chicago Press, 1994.
+Mitchell, W. J. The Reconfigured Eye, Cambridge, Mass.: MIT Press, 1992.
+Mirzoeff, N. An Introduction to Visual Culture, London and New York: Routledge, 1999.
+Moody, Nickianne ‘Interacting with the divine comedy’, in Fractal Dreams: new media in social context, ed. Jon
+Dovey, London: Lawrence and Wishart, 1995.
+Morley, David The Nationwide Audience, London: British Film Institute, 1980.
+Morse, Margaret Virtualities: television, media art, and cyberculture, Bloomington: Indiana University Press, 1998.
+Moulthrop, Stuart ‘Toward a rhetoric of informating texts in hypertext’, Proceedings of the Association for Computing
+Machinery, New York, 1992.
+Moulthrop, Stuart ‘From Work to Play: Molecular Culture in the Time of Deadly Games’, in First Person: New Media
+as Story, Performance and Game, eds P. Harrigan and N. Wardrip-Fruin, Cambridge, Mass. and London: MIT
+Press, 2004.
+Murray, Janet Hamlet on the Holodeck – The Future of Narrative in Cyberspace, Cambridge, Mass. and London: MIT
+Press, 1997.
+Nelson, Ted ‘A new home for the mind’ [1982], in Computer Mediated Communications, ed. P. Mayer, Oxford:
+Oxford University Press, 1999.
+Norman, Donald A. The Design of Everyday Things, New York: Basic Books, 2002.
+Ong, W. Orality and Literacy, London and New York: Routledge, 2002.
+Penny, Simon ‘The Darwin machine: artifical life and interactive art’, New Formations, TechnoScience 29.64 (1966):
+59–68.
+Penny, Simon Critical Issues in Electronic Media, New York: SUNY Press, 1995.
+Poster, Mark The Mode of Information, Cambridge: Polity Press, 1990.
+Poster, Mark ‘Underdetermination’, New Media and Society 1.1 (1999): 12–17.
+Prensky, Marc Digital Games Based Learning, New York: McGraw-Hill, 2001.
+Ragland-Sullivan, Ellie ‘The imaginary’, in Feminism and Psychoanalysis: a critical dictionary, ed. E. Wright, Oxford:
+Basil Blackwell, 1992.
+Rheingold, Howard Virtual Worlds, London: Secker and Warburg, 1991.
+Rieser, M. and Zapp, A. eds Interactivity and Narrative, London: British Film Institute, 2001.
+Rieser, M. and Zapp, A. eds New Screen Media: Cinema/Art/Narrative, London: British Film Institute, 2002.
+Ritchen, Fred In Our Own Image: the coming revolution in photography, New York: Aperture, 1990.
+Robins, K. ‘Into the image’, in PhotoVideo: photography in the age of the computer, ed. P. Wombell, London: River
+Orams Press, 1991.
+Robins, K. ‘Will images move us still?’, in The Photographic Image in Digital Culture, ed. M. Lister, London and New
+York: Routledge, 1995.
+Robins, Kevin Into the Image: Culture and Politics in the Field Of Vision, London and New York: Routledge,
+1996.
+Rubinstein, D. and Sluis, K. ‘A Life More Photographic’, in Photographies, Vol. 1, Issue 1, March 2008, pp. 9–28.
+Rucker, R., Sirius, R. V. and Queen, M. eds Mondo 2000: A User’s Guide to the New Edge, London: Thames and
+Hudson, 1993.
+Ryan, M.-L. Possible Worlds, Artificial Intelligence, and Narrative Theory, Bloomington and Indianapolis: Indiana
+University Press, 1991.
+Ryan, M.-L. Narrative as Virtual Reality: Immersion and Interactivity in Literature and Electronic Media, Baltimore,
+Md.: Johns Hopkins University Press, 2001.
+Sabbah, Françoise ‘The new media’, in High Technology Space and Society, ed. Manuel Castells, Beverly Hills,
+Calif.: Sage, 1985.
+Sardar, Ziauddinn Thomas Kuhn and the Science Wars, London: Icon, 2000.
+Sarup, M. Post-structuralism and Postmodernism, Hemel Hempstead: Harvester Wheatsheaf, 1988.
+Schivelbusch, Wolfgang The Railway Journey: the industrialisation of time and space in the 19th century, Berkeley
+and Los Angeles: University of California Press, 1977.
+Schultz, Tanjev ‘Mass media and the concept of interactivity: an exploratory study of online forums and reader email’,
+Media, Culture and Society 22.2 (2000): 205–221.
+Shapin, S. The Scientific Revolution, Chicago: University of Chicago Press, 1996.
+Bibliography 103
+Shields, R. The Virtual, London and New York: Routledge, 2003
+Silverstone, Roger Why Study the Media, London, Thousand Oaks (Calif.) and New Delhi: Sage, 1999.
+Slack, Jennifer Daryl and Wise, J. Macgregor ‘Cultural studies and technology’, in The Handbook of New Media, eds
+Leah Lievrouw and Sonia Livingstone, London: Sage, 2002, pp. 485–501.
+Spiegel, Lynn Make Room for TV: television and the family ideal in postwar America, Chicago: University of Chicago
+Press, 1992.
+Stafford, Barbara Maria Artful Science: enlightenment entertainment and the eclipse of visual education, Cambridge,
+Mass. and London: MIT Press, 1994.
+Stearn, G. E. McLuhan: hot and cool, Toronto: Signet Books, 1968.
+Steemers J, ‘Broadcasting is dead, long live digital choice’, Convergence 3.1 (1997).
+Stevenson, Nick Understanding Media Cultures: social theory and mass communication, London: Sage, 1995.
+Stone, Roseanne Allucquere ‘Will the real body please stand up’, in Cyberspace: First steps, ed. Michael Benedikt,
+Cambridge, Mass. and London: MIT Press, 1994.
+Stone, Rosanne Allucquere The War of Desire and Technology at the Close of the Mechanical Age, Cambridge,
+Mass.: MIT Press, 1995.
+Strinati, Dominic ‘Mass culture and popular culture and The Frankfurt School and the culture industry’, in An
+Introduction to Theories of Popular Culture, London and New York: Routledge, 1995.
+Tagg, J. The Burden of Representation, London: Macmillan, 1998.
+Taylor, M. C. and Saarinen, E. Imagologies: media philosophy, London and New York: Routledge, 1994.
+Theal, Donald The Medium is the RearView Mirror, Montreal and London: McGill-Queens University Press, 1995.
+Thompson, J. B. The Media and Modernity: a social theory of the media, Cambridge: Polity Press, 1971.
+Wakefield, J. Turn off e-mail and do some work (2007) http://news.bbc.co.uk/1/hi/technology/7049275.stm
+Weibel, Peter ‘The world as interface’, in Electronic Culture, ed. Timothy Druckrey, New York: Aperture, 1996.
+Williams, Raymond The Long Revolution, London: Penguin, 1961.
+Williams, R. Television, Technology and Cultural Form, London: Fontana, 1974.
+Williams, R. Keywords: a vocabulary of culture and society, Glasgow: Fontana, 1976.
+Williams, R. Marxism and Literature, Oxford: Oxford University Press, 1977.
+Williams, R. Culture, London: HarperCollins, 1981.
+Williams, R. Towards 2000, Harmondsworth: Penguin, 1983.
+Williams, R. ‘Means of production’, in Culture, London: Fontana, 1986.
+Winner, Langdon Computers in the human context: information technology, productivity, and people, Cambridge
+Mass.: MIT Press, 1989.
+Winston, Brian ‘The case of HDTV: light, camera, action: Hollywood and Technology’, in Technologies of Seeing:
+photography, cinematography and television, London: BFI, 1996.
+Winston, B. Media, Technology and Society: a history from the telegraph to the internet, London and New York:
+Routledge, 1998.
+Woolley, B. Virtual Worlds: A Journey in Hype and Hyperreality, Oxford and Cambridge, Mass.: Blackwell, 1992.
+Woolgar, S. ‘Configuring the User: The Case of Usability Trials’ in A Sociology of Monsters. Essays on Power,
+Technology and Domination, ed. J. Law, London: Routledge, 1991.
+Youngblood, Gene ‘A medium matures: video and the cinematic enterprise’ in Ars Electronica Facing the Future, ed.
+T. Druckrey, Cambridge, Mass. and London: MIT Press, 1999.
+104 New media and new technologies

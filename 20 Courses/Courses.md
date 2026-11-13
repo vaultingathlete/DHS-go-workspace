@@ -23,6 +23,19 @@ Jeden předmět = jedna složka `20 Courses/<KÓD>/` + stejnojmenná nota. Kód 
 | [[EBA-OA]] | Obchodní angličtina | 3 | zk | Jeřábková |
 | | **celkem** | **30** | | |
 
+## Druhé studium — FF MU ([[MU S1 - ZS 2026-27]], ZS 2026/27)
+
+| Kód | Předmět | Kr. | Ukončení | Garant |
+|---|---|---|---|---|
+| [[PHK0001]] | Filozofie pro posluchače nefilozofických oborů | 4 | zk | Petrželka |
+| [[SUSK_01]] | Úvod do uměnovědných studií | 6 | zk | Bek |
+| [[SUSK_04]] | Úvod do estetiky a obecné teorie umění | 6 | zk | Cseres |
+| [[TIM_BK_001]] | Úvod do studia interaktivních médií I | 5 | zk | Macek |
+| [[TIM_BK_003]] | Proseminář_umění interaktivních médií I | 5 | zk | Flašar |
+| | **celkem** | **26** | | |
+
+MUNI předměty mají vlastní složky `20 Courses/<KÓD>/` i `70 Attachments/<KÓD>/`; materiály se tahají z IS MU přes `.tools/muni-scrape.mjs`.
+
 ## Uzavřené
 
 | Semestr | Kr. | Poznámka |

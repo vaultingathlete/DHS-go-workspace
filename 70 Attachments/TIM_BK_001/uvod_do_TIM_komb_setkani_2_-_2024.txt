@@ -1,0 +1,171 @@
+ÚVOD DO
+STUDIA
+INTERAKTIVNÍCH
+MÉDIÍ I
+Setkání II.
+Témata druhého setkání
+■ Kód / protokol
+– Kód jako netechnologické téma - kód jako regulativ
+– Lessig, Galloway
+■ Hypertext a hypermédia – teorie a historie hypertextu
+– V. Bush, T. H. Nelson, D. Engelbart, G. P. Landow, J. D. Bolter
+■ Kybertext a virtualita
+– Espen Aarseth – teorie kybertextu
+– Pierre Lévy – virtuální, virtualita
+Literatura, kterou máme číst
+■ Galloway, Alexander R. – Thacker, Eugene. 2007. “Nodes” Pp. 25-31 a 42-47
+in The Exploit: A Theory of Networks. Minneapolis – London: University of
+Minnesota Press.
+■ Landow, George P. 1998. „Hypertext a kritická teorie – Hypertextový
+Derrida, poststrukturalista Nelson?“ Pp. 9-21 in Biograph (6).
+■ Lévy, Pierre. 2000. „Digitalizace čili virtualizace informací.“ Pp. 43-69 in
+Kyberkultura. Praha: Karolinum.
+■ Macek, Jakub. 2013. „Artefakt/Text.“ Pp. 107-127 in Poznámky ke studiím
+nových médií. Brno: MUNI Press.
+■ Švelch, Jaroslav. 2008. „Počítačové hry jako nová média.“ Pp. 8-35 in
+Mediální studia, r. 3., č. 1.
+Nová média
+jako kód /
+protokol
+■ V souvislosti s technologickými vlastnostmi
+nových médií hovoříme nejen o vlastnostech
+materiálních, ale i o nemateriálních – o kódu.
+– Složka, jež je s materialitou nového
+média nutně provázaná.
+– Ve vztahu k technologickým vlastnostem
+nových médií hraje stejně konstitutivní
+roli, jako materiální vlastnosti daného
+artefaktu.
+– Určuje, jakým způsobem novomediální
+artefakt dovoluje operovat s daty.
+Role kódu při strukturování užití NM
+Kód na úrovni síťových
+protokolů v zásadě
+definuje, jaké jednání a
+za jakých podmínek je
+umožněno v rámci sítě.
+1
+Kód na úrovni
+operačního systému
+definuje vlastnosti
+například uživatelského
+rozhraní (HCI).
+2
+Kód aplikací určuje,
+jaké konkrétní úkony je
+možno s daty v rámci
+tohoto rozhraní
+vykonávat.
+3
+Model “Open System
+Interconnection”
+1. Aplikační vrstva (web, Whatsapp, Skype)
+2. Transportní vrstva (TCP)
+3. Internetová vrstva (IP)
+4. Fyzická vrstva (Ethernet)
+Role kódu při strukturování užití NM
+■ Manovich – transkódování:
+– kód mimo jiné slouží překladu strojem zpracovávaných dat do podoby kulturních
+objektů, přičemž podoba těchto objektů;
+– kódem definované vztahy mezi nimi vymezují pole uživatelské kontroly nad obsahy
+nových médií a uživatelského jednání.
+Espen Aarseth - Kybertext
+■ Kód je nejen součástí technologické vrstvy média, ale i jeho textuální dimenze.
+■ Text. dimenze je tvořena dvěma vrstvami:
+– Strojovou vrstvou – textonem
+– Čitelnou vrstvou – skriptonem
+Espen Aarseth - Kybertext
+■ Texton jako kód
+– kód / texton hraje je most mezi materialitou nového média a jeho „čitelnou“,
+respektive čistě kulturní textualitou:
+■ ve vztahu k materialitě nového média hraje kód roli instrukčního mechanismu
+■ ve vztahu k uživateli / čtenáři pak roli textonu, konfigurativního rezervoáru, z nějž jsou
+aktualizovnány konkrétní skriptony.
+Espen Aarseth -
+Kybertext
+„Espen Aarseth ve své teorii
+kybertextu rozlišuje řetězce
+znaků podle toho, do které
+ze dvou zmíněných vrstev
+textu patří. Řetězec, který
+‚existuje v textu‘, nazývá
+texton. Řetězec, který je
+‚prezentován‘ čtenáři,
+nazývá skripton.“
+(Švelch 2008: 14)
+Kód jako
+regulační
+mechanismu
+■ Galloway
+■ Lawrence Lessig: kód je zákon.
+– Kód reguluje jednání
+■ a současně je odrazem normativních standardů
+svých tvůrců.
+– Kód je otázkou politickou
+■ a to s ohledem na to, že kód je intencionálně
+vytvářen mimo jiné i s ohledem na zájmy
+formulované politickou, ekonomickou i veřejnou
+sférou.
+– To, zda internet bude spíše „prostorem svobody“,
+„prostorem dohledu“, nebo „prostorem
+komerce“ je určeno právě síťovými protokoly –
+kódem.
+HYPERTEXT
+Hypertext
+■ Diskrétní text skládající se z jednotlivých
+textových bloků (lexií)
+■ Nelineární
+■ Nehierarchický
+■ Decentralizovaný
+■ Čtenář jako organizační princip
+■ Příznaky hypertextu v tištěném textu
+Hypertext
+■ Roland Barthes (S/Z) – pisatelný (scriptible) vs.
+čitatelný (lisible) text
+■ Jacques Derrida – decentrovanost čtení,
+metatext, tkanivo, asambláž
+■ James Joyce – Odysseus
+■ Michail Bachtin – mnohohlasý román
+VANNEVAR
+BUSH
+Vannevar Bush
+■ 1890-1974
+■ Hledal „nový vztah mezi myslícím člověkem a sumou vědění“.
+■ Ve studii As We May Think navrhl systém Memex (1945).
+Vannevar Bush a Memex
+■ Systém poprvé navržen již ve třicátých letech, finální verze studie publikována v roce
+1945.
+■ Memex mělo být mechanické zařízení založené na mikrofilmech a které mělo obsahovat
+i „knihy, nahrávky a komunikace“.
+■ Memex (memory + index) měl být založen na asociativním, spíše než hierarchickém
+řazení knihovních archivů.
+THEODOR H. NELSON
+Theodor H. Nelson
+■ * 1937
+■ Brown University
+■ V r. 1965 přichází s koncepty hypertextu a hyperdmédií
+■ S Adrienem van Damem pracoval na projektech Hypertext Editing System (HES, 1967) a
+File Retrieval and Editing System (FRESS, 1968)
+■ Projekt Xanadu (docuversum) – od roku 1960
+DOUGLAS C.
+ENGELBART
+Douglas C. Engelbart
+■ * 1925, + 2013
+■ Standford Research Institute – Augmentation Research Center
+■ 60. léta 20. stol.
+■ Projekt oN-Line System (NLS) – 1962-1968
+– Hypertext
+– Myš
+– Grafické uživatelské rozhraní
+– Videokonference…
+TIMOTHY
+BERNERS-
+LEE
+Timothy Berners-Lee
+■ * 1955, Velká Británie
+■ 1989 – World Wide Web (CERN) – navázal na svůj starší
+hypertextový projekt ENQUIRE
+■ 1991 – spouští první WWW serveru
+■ 1993 – první grafický prohlížeč Mosaic (Marc
+Andreessen)
+■ HTML – hypertext markup language
