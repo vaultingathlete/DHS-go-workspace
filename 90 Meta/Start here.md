@@ -2,7 +2,7 @@
 type: note
 status: active
 created: 2026-11-02
-updated: 2026-11-02
+updated: 2026-11-13
 lang: en
 tags: [meta, start]
 ---
@@ -14,7 +14,7 @@ The first message of a new chat. Copy one block below into the harness, fill in 
 ## The one to use
 
 ```
-Vault: vaultingathlete/school-vault in /workspace/try (clone in if empty; plain git, no wrapper).
+Vault: vaultingathlete/school-vault in /home/me/Documents/deepseek-harness/default-workspace/school-vault (already cloned on the hub; clone in if empty; plain git, no wrapper).
 1. git pull --rebase — on conflict stop and show me the markers.
 2. Read 90 Meta/Agent brief.md, then 90 Meta/Where we are.md. Nothing else.
 3. Task: <one sentence>
@@ -28,7 +28,7 @@ Line 3 is the only part that changes. For example:
 ## When the task isn't decided yet
 
 ```
-school-vault in /workspace/try (clone if empty). git pull --rebase, read 90 Meta/Agent brief.md
+school-vault in /home/me/Documents/deepseek-harness/default-workspace/school-vault (clone if empty). git pull --rebase, read 90 Meta/Agent brief.md
 and 90 Meta/Where we are.md, stop there. Give me the top "Next" item and your first step;
 wait for my go-ahead before editing.
 ```
@@ -49,5 +49,5 @@ Every turn re-sends the whole chat, so a long session is expensive and dragged d
 
 ## Two traps this note prevents
 
-- ~~`tools/gh/git.sh pull`~~ — that script was never committed. Plain `git` works; the token lives in `~/.config/gh/hosts.yml` behind `~/.git-credentials`. Fix on the spot: [[Setup]] §6.
+- ~~`tools/gh/git.sh pull`~~ — that script was never committed. Plain `git` works; on the hub the token is `.config-gh/hosts.yml` beside the clone ([[Setup]] §8), on other machines `~/.config/gh/hosts.yml` behind `~/.git-credentials`. Fix on the spot: [[Setup]] §6.
 - **A hard-coded commit hash** in [[Where we are]] goes stale the moment it is pushed — a note that describes state must be checkable, not remembered. Cross-check `git log --oneline -1` and `git status` instead.

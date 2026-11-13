@@ -2,7 +2,7 @@
 type: note
 status: active
 created: 2026-10-31
-updated: 2026-11-02
+updated: 2026-11-13
 lang: en
 tags: [meta, setup]
 ---
@@ -13,7 +13,7 @@ Fifteen minutes, once. The vault is already populated — this is about making O
 
 ## 1. Open the vault
 
-Obsidian → **Open folder as vault** → pick `School Vault`.
+Obsidian → **Open folder as vault** → pick `school-vault` — on the hub that is `/home/me/Documents/deepseek-harness/default-workspace/school-vault` ([[Setup]] §8).
 
 First launch will show a "trust this vault" prompt; accept it, otherwise plugins and CSS stay off.
 
@@ -81,7 +81,7 @@ The vault is a git repo on branch `main`, pushed to the **private** repo [vaulti
 git clone https://github.com/vaultingathlete/school-vault.git "School Vault"
 ```
 
-Pushing needs a token — never commit one and never paste one into a note. There is **no wrapper script** in this repo (`tools/gh/git.sh` was never committed), so use plain `git`; it takes the token from `~/.config/gh/hosts.yml` through the credential store:
+Pushing needs a token — never commit one and never paste one into a note. There is **no wrapper script** in this repo (`tools/gh/git.sh` was never committed), so use plain `git`. Where the token comes from depends on the machine: on the **hub** it is `.config-gh/hosts.yml` beside the clone, read by the repo-local `credential.helper` (§8), so the three commands below just work; on a machine with a normal `gh` install it is `~/.config/gh/hosts.yml` behind `~/.git-credentials`:
 
 ```bash
 git status
@@ -89,7 +89,7 @@ git pull --rebase
 git push
 ```
 
-If a machine has no credentials yet it fails with `could not read Username for 'https://github.com'`. Register them once, from outside the vault — the token still never enters the vault:
+If a machine has no credentials yet it fails with `could not read Username for 'https://github.com'`. On a machine with a system `gh`, register them once, from outside the vault — the token still never enters the vault:
 
 ```bash
 TOKEN=$(grep -m1 'oauth_token:' ~/.config/gh/hosts.yml | sed 's/.*oauth_token:[[:space:]]*//')
@@ -98,7 +98,7 @@ chmod 600 ~/.git-credentials
 git config --global credential.helper store
 ```
 
-In this workspace the repo root is `/workspace/try`, not `School Vault`.
+On the hub the repo root is `/home/me/Documents/deepseek-harness/default-workspace/school-vault`, not `School Vault` — and the hub needs neither snippet above: its `gh` and its token are already in place (§8).
 
 Tracked: every note and every PDF. Ignored: `.obsidian/workspace.json` (pane layout — it changes on every click and would conflict hourly), `.obsidian/cache`, `.trash/`, anything Syncthing leaves behind (`.stversions/`, `.stfolder/`, `.stignore`) if it ever reappears, and OS cruft. **`70 Attachments` is versioned on purpose** — a backup that skips the PDFs is not a backup, and 38 MB is nothing. Keep the repo private: it holds lecture material and a CV with phone and address.
 
@@ -119,8 +119,8 @@ What was left behind was cleaned up on the same day: the stale `.stfolder` and `
 3. **Commit, then push.** A commit is local; only the push exists anywhere else.
 
 ```bash
-cd /workspace/try
-git pull --rebase                 # plain git; credentials come from ~/.git-credentials
+cd /home/me/Documents/deepseek-harness/default-workspace/school-vault
+git pull --rebase                 # plain git; credentials come from the repo-local helper
 # ... work ...
 git add -A
 git commit -m "EBC-ST: lecture 3 notes"
@@ -160,3 +160,22 @@ the phone's line
 2. I commit in steps while I work, so the diff stays readable.
 3. I push when the pass is done. Until then you don't have it.
 4. Don't edit on the phone mid-pass — a phone commit during my run becomes a rebase conflict, and I'd rather finish and let you pull.
+
+## 8. The hub — this Linux machine (2026-11-13)
+
+This box is the **main hub**: the clone every other device syncs through, and the machine the assistant works on directly. Two constraints define it.
+
+- **No root.** `sudo` fails with `no_new_privs`, so `apt` and `snap` cannot install anything and there is no system `gh`.
+- **The sandbox is the folder above the vault.** The session workspace is `/home/me/Documents/deepseek-harness/default-workspace`; the vault is `school-vault/` inside it. The assistant can only write there without a per-command approval, which is why the clone stays where it is rather than under `~/Documents` as a separate folder.
+
+| Thing | Where |
+|---|---|
+| Vault clone | `/home/me/Documents/deepseek-harness/default-workspace/school-vault` |
+| `gh` CLI, no root | `.tools/gh_2.104.0_linux_amd64/bin/gh` |
+| Token (0600) | `.config-gh/hosts.yml`, scopes `repo` + `read:org` |
+| git credential helper | `.tools/gh-credential.sh`, set locally in the clone's `.git/config` |
+| Login helper, if ever needed again | `.tools/gh-device-login.sh` — device-code flow, works without a TTY |
+
+These paths are siblings of the vault inside the workspace, not inside the repo, so the token can never be committed by accident. If the login ever breaks: delete `.config-gh/hosts.yml`, run `.tools/gh-device-login.sh`, enter its code at `github.com/login/device`, then `git pull` — the helper picks up the new token with no git config change.
+
+Obsidian on the hub is expected to be an **AppImage** (root-only installs are impossible here); open the clone folder directly as the vault. The phone keeps Obsidian Git and its own fine-grained token — nothing about the hub changes the phone loop.

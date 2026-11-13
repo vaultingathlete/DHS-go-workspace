@@ -52,7 +52,7 @@ The vault travels through GitHub and nothing else. That makes three things part 
 
 If the pull conflicts, I stop and tell you which file has which markers. I never resolve a conflict by discarding the other side, and I never `push --force`.
 
-There is **no wrapper script** — `tools/gh/git.sh` was never committed, so use plain `git`. The token lives outside the vault, in `~/.config/gh/hosts.yml`, and git reads it through the credential store. If a fresh machine reports `could not read Username for 'https://github.com'`, register the credential once with the snippet in [[Setup]] §6. Never put a token in a note or a commit.
+There is **no wrapper script** — `tools/gh/git.sh` was never committed, so use plain `git`. Where the token lives depends on the machine: on the hub it is `.config-gh/hosts.yml` beside the clone, read through the repo-local `credential.helper` (`.tools/gh-credential.sh`), because there is no system `gh` and no root there — [[Setup]] §8. On a machine with a normal `gh` install it is `~/.config/gh/hosts.yml` behind `~/.git-credentials`. If a clone reports `could not read Username for 'https://github.com'`, register the credential once with the snippet in [[Setup]] §6. Never put a token in a note or a commit.
 
 Syncthing is gone — stopped on every device on 2026-11-02 and replaced by this loop. Don't propose it, install it, or set up a folder for it again. If a Syncthing marker (`DO_NOT_DELETE`, `.stversions`, `~Syncthing~*.tmp`) shows up in the vault, it is a stray, not a sync. Chats in `95 Chats/` written before that date may still recommend it; those are transcripts and stay as written.
 
