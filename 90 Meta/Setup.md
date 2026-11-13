@@ -175,6 +175,13 @@ This box is the **main hub**: the clone every other device syncs through, and th
 | Token (0600) | `.config-gh/hosts.yml`, scopes `repo` + `read:org` |
 | git credential helper | `.tools/gh-credential.sh`, set locally in the clone's `.git/config` |
 | Login helper, if ever needed again | `.tools/gh-device-login.sh` — device-code flow, works without a TTY |
+| `pnpm` for plugin installs | `.tools/pnpm/node_modules/.bin/pnpm` (12.18.0), named by `plugin-manager.pnpmCommand` in the web profile patch |
+| `pandoc` 3.14 | `.tools/bin/pandoc` — Markdown ↔ DOCX/PPTX, `--citeproc` |
+| Python venv | `.venv/bin/python` — pip 26.3, `python-docx`, `openpyxl`, `pypdf`; the system `python3` has **no pip** |
+| Zotero | `~/.local/opt/zotero`, launcher `~/.local/bin/zotero`, app-grid entry |
+| Claude Code / Codex subagents | DSH bundles enabled; CLIs at `.tools/claude-code` and `.tools/codex`; credentials go to `~/.claude` and `~/.codex` |
+
+**Reading PDFs:** use `pdftotext -layout` (poppler 26.01), not the old JS inflater — and normalize to NFC before searching Czech text, because the output is decomposed. `soffice --headless -env:UserInstallation=file://<writable dir> --convert-to pdf` handles docx/pptx; the `-env:` flag is required because the sandbox's `$HOME` is read-only for it.
 
 These paths are siblings of the vault inside the workspace, not inside the repo, so the token can never be committed by accident. If the login ever breaks: delete `.config-gh/hosts.yml`, run `.tools/gh-device-login.sh`, enter its code at `github.com/login/device`, then `git pull` — the helper picks up the new token with no git config change.
 
