@@ -183,6 +183,8 @@ This box is the **main hub**: the clone every other device syncs through, and th
 
 **Reading PDFs:** use `pdftotext -layout` (poppler 26.01), not the old JS inflater — and normalize to NFC before searching Czech text, because the output is decomposed. `soffice --headless -env:UserInstallation=file://<writable dir> --convert-to pdf` handles docx/pptx; the `-env:` flag is required because the sandbox's `$HOME` is read-only for it.
 
-These paths are siblings of the vault inside the workspace, not inside the repo, so the token can never be committed by accident. If the login ever breaks: delete `.config-gh/hosts.yml`, run `.tools/gh-device-login.sh`, enter its code at `github.com/login/device`, then `git pull` — the helper picks up the new token with no git config change.
+These paths are siblings of the vault inside the workspace, not inside the repo, so the token can never be committed by accident.
+
+**Kept on disk on purpose (2026-11-13):** the two disabled subagent CLIs, `.tools/claude-code` (679 MB) and `.tools/codex` (404 MB) — 1.06 GB together. Both bundles are off because they need a paid plan, but the CLIs stay so that a plan needs only a login, not a reinstall. They are safe to delete at any time (`rm -rf .tools/claude-code .tools/codex`); the DSH plugins ship their own binaries, and reinstalling the CLIs takes about 20 seconds. If the login ever breaks: delete `.config-gh/hosts.yml`, run `.tools/gh-device-login.sh`, enter its code at `github.com/login/device`, then `git pull` — the helper picks up the new token with no git config change.
 
 Obsidian on the hub is expected to be an **AppImage** (root-only installs are impossible here); open the clone folder directly as the vault. The phone keeps Obsidian Git and its own fine-grained token — nothing about the hub changes the phone loop.

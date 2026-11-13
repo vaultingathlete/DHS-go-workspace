@@ -31,7 +31,7 @@ Question: *„lets do all of the suggestions in order from 1 to 8"* — tooling 
 - **Harness:** enabled `session-search` (agents can search earlier sessions), `session-titles`, and persistent terminals. Installed the **Claude Code** and **Codex** subagent backends. Plugin installs were blocked because `pnpm` does not exist on this box — fixed by installing pnpm 12.18.0 into `.tools/` and setting `plugin-manager.pnpmCommand` in the web profile patch.
 - **Machine:** `pandoc 3.14` at `.tools/bin/pandoc` (Markdown ↔ DOCX), a `.venv/` with pip 26.3 + `python-docx`, `openpyxl`, `pypdf` (system python3 ships no pip), and **Zotero** in the app grid (`~/.local/opt/zotero`).
 - **Correction:** the PDF-extraction bullet under *Settled* said this machine had no `pdftotext` — it does. Fixed there, with the NFD gotcha and the workable LibreOffice invocation.
-- **Reversed the same day:** Claude Code needs a **paid** Claude plan (Pro/Max, or API credits) and Codex needs a paid ChatGPT plan — a free Claude account covers neither. Both bundles are installed but **switched off**, and the CLIs stay in `.tools/` for the day a plan exists; [[Setup]] §8 has the two-step re-enable.
+- **Reversed the same day:** Claude Code needs a **paid** Claude plan (Pro/Max, or API credits) and Codex needs a paid ChatGPT plan — a free Claude account covers neither. Both bundles are installed but **switched off**, and the CLIs stay in `.tools/` (1.06 GB, kept deliberately, cheap to delete) for the day a plan exists; [[Setup]] §8 has the two-step re-enable.
 - **Not touched:** courses, PDFs, deadlines. [[EBC-ST]] test (16.–22. 11.) is still the next prep target.
 
 ## Earlier pass (2026-11-13, 8th)
