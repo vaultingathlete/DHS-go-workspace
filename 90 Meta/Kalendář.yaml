@@ -1,0 +1,99 @@
+# Kalendář — jediný zdroj pro school-calendar.ics
+# Generuje: python3 .tools/vault-ics.py  (výstup: 90 Meta/school-calendar.ics)
+# Datum = ISO (2026-11-18), čas = Europe/Prague. all_day: true = bez času.
+# UID musí zůstat stabilní, jinak import vytvoří duplicity místo aktualizace.
+timezone: Europe/Prague
+
+events:
+  - uid: st-zapocet-2026-11-18
+    title: "EBC-ST zápočtový test (30 b, min. 15)"
+    start: 2026-11-18T08:20
+    end: 2026-11-18T09:20
+    course: EBC-ST
+    location: Studovna PEF (ČP)
+    note: "Přihláška potvrzena studentem 13. 11. Délka testu v IS neuvedena — čas je začátek srazu."
+
+  - uid: st-opravne-2026-12-04
+    title: "EBC-ST zápočtový test — opravný termín (60 míst)"
+    start: 2026-12-04T09:00
+    end: 2026-12-04T10:00
+    course: EBC-ST
+    location: Studovna PEF (ČP)
+    note: "Nouzový termín, jen pokud 18. 11. nevyjde. V IS bylo 13. 11. volných 60 míst."
+
+  - uid: st-opravne-2026-12-11
+    title: "EBC-ST zápočtový test — opravný termín (40 míst)"
+    start: 2026-12-11T09:00
+    end: 2026-12-11T10:00
+    course: EBC-ST
+    location: Studovna PEF (ČP)
+    note: "Druhý náhradní termín. V IS bylo 13. 11. volných 40 míst."
+
+  - uid: seminar-clanky-2026-11-30
+    title: "Seminář: diskuze dvou článků z reading week"
+    start: 2026-11-30
+    end: 2026-12-06
+    all_day: true
+    course: EBC-MA
+    note: "Týden 30. 11.–6. 12. — přesný termín ověřit u vyučujícího."
+
+  - uid: fu-etest-2026-12-07
+    title: "EBC-FU zápočtový e-test (dobrovolný termín)"
+    start: 2026-12-07
+    end: 2026-12-13
+    all_day: true
+    course: EBC-FU
+    note: "Okno 7.–13. 12. Termín v UIS. V IS vypsán i 8. 12. a 11. 12."
+
+  - uid: ma-pisemka-2-2026-12-16
+    title: "EBC-MA 2. zápočtová písemka"
+    start: 2026-12-16
+    all_day: true
+    course: EBC-MA
+    note: "Datum z UIS. Čas neuveden — ověřit v semináři."
+
+  - uid: ds-zapocet-2026-12-14
+    title: "EBC-DS zápočtová písemka + e-test + závěrečný test"
+    start: 2026-12-14
+    end: 2026-12-20
+    all_day: true
+    course: EBC-DS
+    note: "Okno 14.–20. 12. (13. týden)."
+
+  - uid: azd-projekt-2026-12-14
+    title: "EBC-AZD projekt — odevzdání (20 b, min. 10)"
+    start: 2026-12-14
+    end: 2026-12-20
+    all_day: true
+    course: EBC-AZD
+    note: "Okno 14.–20. 12. (13. týden)."
+
+  - uid: fu-predtermin-2026-12-18
+    title: "EBC-FU předtermín zkoušky"
+    start: 2026-12-18
+    all_day: true
+    course: EBC-FU
+    note: "Předtermín 18. 12."
+
+  - uid: fu-predtermin-2026-12-21
+    title: "EBC-FU předtermín zkoušky"
+    start: 2026-12-21
+    all_day: true
+    course: EBC-FU
+    note: "Předtermín 21. 12."
+
+  - uid: st-zkouska-2026-12-17
+    title: "EBC-ST zkouška — volný termín 07:30 (39 míst)"
+    start: 2026-12-17T07:30
+    end: 2026-12-17T10:00
+    course: EBC-ST
+    location: Studovna PEF (ČP)
+    note: "16. 12. 07:30 koliduje s MA písemkou — proto 17. 12. Volno dle IS 13. 11."
+
+  - uid: st-zkouska-2026-12-22
+    title: "EBC-ST zkouška — volný termín 07:30 (40 míst)"
+    start: 2026-12-22T07:30
+    end: 2026-12-22T10:00
+    course: EBC-ST
+    location: Studovna PEF (ČP)
+    note: "Poslední listopadový/prosincový termín před Vánoci. Volno dle IS 13. 11."
