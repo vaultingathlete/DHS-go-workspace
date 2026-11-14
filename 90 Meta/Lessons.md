@@ -31,6 +31,12 @@ Read §Standing before a pass. Append to §Log only when something broke or surp
 
 ## Log
 
+### 2026-11-14 · Dashboard
+
+- **What:** `90 Meta/tools/dashboard.py` renders `school-dashboard.html` beside the vault — what needs you, the next 7 days, the next 30, and one next step per area.
+- **Learned:** six waiting bullets read as six crises. The first screen has to cap at four and hide the rest behind a toggle, or the page becomes one more list to avoid.
+- **Rule:** a dashboard answers "what now" above the fold; everything under it is reference. If it needs scrolling to be useful, it is a report, not a dashboard.
+
 ### 2026-11-14 · Termíny rendered, not typed
 
 - **What:** `90 Meta/Termíny.yaml` as the single source, `90 Meta/tools/deadlines.py` as the renderer; the tables in [[Home]] and [[S3 - ZS 2026-27]] are generated blocks now.
