@@ -146,6 +146,7 @@ Vše v `70 Attachments/EBC-ST/`. P03 (Bodové odhady, kombinovaná forma), P08, 
 - [[ST - Sbírka - Testy dobré shody.pdf]]
 - [[ST - Cvičebnice - Statistika pro ekonomické profesní programy.pdf]]
 - [[ST - Vzorce.pdf]] — povolený vzorcový list
+- [[ST - Vzorce - přehled pro tisk.pdf]] — 3stranný přehled všech vzorců na tisk (není oficiální pomůcka k testu)
 
 **Videa**
 - [[Zdroje - videa a podcasty]] — celý kurz 4ST201 z FIS VŠE po blocích testu, s délkami
