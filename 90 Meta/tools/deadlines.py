@@ -95,7 +95,7 @@ def cell(event: dict, column: str, where: str) -> str:
     die(f"neznámý sloupec {column!r}")
 
 
-def render(attrs: dict[str, str], events: list[dict], today: date) -> str:
+def render(attrs: dict[str, str], events: list[dict], today: date, source_date: str = "") -> str:
     semester = attrs.get("semester", "all").replace("MU-S1", "MU S1")
     columns = [c.strip() for c in attrs.get("columns", ",".join(HEADERS)).split(",") if c.strip()]
     for column in columns:
@@ -119,7 +119,8 @@ def render(attrs: dict[str, str], events: list[dict], today: date) -> str:
     for event in rows:
         lines.append("| " + " | ".join(cell(event, c, "") for c in columns) + " |")
     lines.append("")
-    lines.append(f"*Z {GENERATED} · needituj uvnitř bloku, přepíše se*")
+    origin = f"*Z {GENERATED}" + (f" (aktualizováno {source_date})" if source_date else "") + " · needituj uvnitř bloku, přepíše se*"
+    lines.append(origin)
     return "\n".join(lines)
 
 
@@ -135,6 +136,8 @@ def main() -> int:
             die(f"event #{index} nemá what")
 
     today = date.today()
+    stamp = data.get("updated")
+    source_date = f"{stamp.day}. {stamp.month}. {stamp.year}" if isinstance(stamp, date) else ""
     check = "--check" in sys.argv[1:]
     changed: list[Path] = []
 
@@ -147,7 +150,7 @@ def main() -> int:
 
         def replace(match: re.Match) -> str:
             attrs = parse_attrs(match.group("attrs"))
-            body = render(attrs, events, today)
+            body = render(attrs, events, today, source_date)
             return (
                 f"<!-- generated:deadlines{match.group('attrs')}-->\n"
                 f"{body}\n"

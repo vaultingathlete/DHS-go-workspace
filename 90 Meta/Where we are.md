@@ -13,7 +13,7 @@ Cross-cutting state only. Overwritten at the end of every session; the state of 
 
 Reading order for a cold session: [[Agent brief]] → this → [[Lessons]] §Standing → the one area state you were given.
 
-**Rewritten:** 2026-11-14 (thirteenth pass) · six commits: `Meta: Lessons — findings, standing list, log`, `Meta: per-area state — Courses, Writing, Research, Career`, `Meta: Where we are — thirteenth pass, index only`, `Meta: Agent brief, Start here, Conventions, Home follow the split`, `Meta: Termíny.yaml + deadlines renderer, Home and S3 generated`, `Meta: docs for the renderer`.
+**Rewritten:** 2026-11-14 (thirteenth pass) · seven commits: `Meta: Lessons — findings, standing list, log`, `Meta: per-area state — Courses, Writing, Research, Career`, `Meta: Where we are — thirteenth pass, index only`, `Meta: Agent brief, Start here, Conventions, Home follow the split`, `Meta: Termíny.yaml + deadlines renderer, Home and S3 generated`, `Meta: docs for the renderer`, `Meta: renderer footer names the source date`.
 
 ## Area state
 

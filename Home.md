@@ -33,7 +33,7 @@ tags: [home]
 | 14.–20. 12. (13. týden) | **Projekt** — 20 b, min. 10, odevzdání | [[EBC-AZD]] |
 | 18. a 21. 12. | Předtermíny zkoušky | [[EBC-FU]] |
 
-*Z `90 Meta/Termíny.yaml` · needituj uvnitř bloku, přepíše se*
+*Z `90 Meta/Termíny.yaml` (aktualizováno 14. 11. 2026) · needituj uvnitř bloku, přepíše se*
 <!-- /generated:deadlines -->
 
 Celý semestr včetně týdenního rozvrhu: [[S3 - ZS 2026-27]].
