@@ -23,13 +23,19 @@ Read §Standing before a pass. Append to §Log only when something broke or surp
 | L4 | Calendar has one source: `90 Meta/Kalendář.yaml` → `school-calendar.ics` + `.json` → Google `School – DSH`. Registered sittings only. The app-created scope cannot touch personal events. A Testing-mode refresh token dies after 7 days → `node .tools/gcal-auth.mjs`. | 2026-11-13 |
 | L5 | `70 Attachments` is versioned on purpose (~265 MB). One 123 MB lecture MP3 stays outside git in `.tools/cache/muni/media/`. | 2026-11-13 |
 | L6 | Obsidian has **no Dataview**. A commented `dataview` block renders as nothing; any dashboard must be plain Markdown or generated between markers. | 2026-10-31 |
-| L7 | Hand-typed tables go stale in days: [[Home]]'s deadline table was written 10. 11. and was already wrong on 14. 11. Derived facts have to be generated, not typed. | 2026-11-14 |
+| L7 | Hand-typed tables go stale in days: [[Home]]'s deadline table was written 10. 11. and was already wrong on 14. 11. Deadlines are now rendered from `90 Meta/Termíny.yaml`; derived facts get generated, not typed. | 2026-11-14 |
 | L8 | School PDFs contradict each other and UIS — ST is 18. 11. 08:20 in UIS but 20. 11. in the dálkaři conditions; AZD has one corrective term in one document and two in another. UIS registration is binding, the conflict is flagged, never silently resolved. | 2026-11-13 |
 | L9 | MUNI deadlines come from course materials. The syllabus page carries none, so an empty *Konec semestru* is not "no deadlines". | 2026-11-13 |
 | L10 | A commit hash written into a state note is stale the moment it is pushed. Cross-check `git log --oneline -1` and `git status` instead. | 2026-11-02 |
 | L11 | `Where we are` at its twelfth rewrite had become three things at once — state, environment findings, open items — and re-explained the same hub quirks every pass. State is now split per area; findings live here. | 2026-11-14 |
 
 ## Log
+
+### 2026-11-14 · Termíny rendered, not typed
+
+- **What:** `90 Meta/Termíny.yaml` as the single source, `90 Meta/tools/deadlines.py` as the renderer; the tables in [[Home]] and [[S3 - ZS 2026-27]] are generated blocks now.
+- **Learned:** the two hand tables had already diverged — Home said `16.–22. 11.` for the ST test, S3 said `18. 11. 08:20`, and each had rows the other lacked. Not carelessness: duplication.
+- **Rule:** a fact that has to appear twice gets one source and a renderer. Generated blocks are never edited; `--check` is how you find out someone did.
 
 ### 2026-11-14 · Lessons file and per-area state
 

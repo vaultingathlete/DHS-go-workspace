@@ -102,6 +102,14 @@ Dates are always ISO (`2026-10-31`), never `31. 10.` — so sorting works and no
 - Four sections, always in this order: **in flight**, **waiting on**, **next step**, **don't reopen**. Overwritten, never appended.
 - A state note holds only what changes. Findings that stay true for weeks go to [[Lessons]]; rules go to [[Agent brief]]. If a line would still be true next month, it is in the wrong file.
 
+## Generated blocks
+
+Some tables are generated, not typed. A generated block is bounded by `<!-- generated:<name> -->` and `<!-- /generated:<name> -->`, and carries its own config in the opening marker. Today that means the deadline tables, from `90 Meta/Termíny.yaml` via `90 Meta/tools/deadlines.py`.
+
+- **Never edit inside a block.** The next render overwrites it; the YAML is the thing to change.
+- The block's last line says where it came from and that it is generated. That footer is part of the block, not decoration.
+- `--check` leaves the files alone and exits non-zero when a block is out of date. That is the signal that someone hand-edited, or that the source moved on since the last render.
+
 ## Grades
 
 MENDELU grades A–F, with a 60 % threshold for E and most courses requiring a minimum on each component. Store the letter, not the percentage:

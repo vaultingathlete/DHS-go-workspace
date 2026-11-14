@@ -13,7 +13,7 @@ Cross-cutting state only. Overwritten at the end of every session; the state of 
 
 Reading order for a cold session: [[Agent brief]] → this → [[Lessons]] §Standing → the one area state you were given.
 
-**Rewritten:** 2026-11-14 (thirteenth pass) · four commits: `Meta: Lessons — findings, standing list, log`, `Meta: per-area state — Courses, Writing, Research, Career`, `Meta: Where we are — thirteenth pass, index only`, `Meta: Agent brief, Start here, Conventions, Home follow the split`.
+**Rewritten:** 2026-11-14 (thirteenth pass) · six commits: `Meta: Lessons — findings, standing list, log`, `Meta: per-area state — Courses, Writing, Research, Career`, `Meta: Where we are — thirteenth pass, index only`, `Meta: Agent brief, Start here, Conventions, Home follow the split`, `Meta: Termíny.yaml + deadlines renderer, Home and S3 generated`, `Meta: docs for the renderer`.
 
 ## Area state
 
@@ -31,7 +31,7 @@ A state note whose `verified:` is more than ~30 days old is suspect — re-verif
 
 - **18. 11. 08:20 — EBC-ST zápočtový test** (30 b, min. 15), Studovna PEF. The only thing with a hard edge this week.
 - Two MUNI deadlines inside the next three days: 15. 11. title for SUSK_01, 17. 11. rešerše for TIM_BK_003.
-- [[Home]]'s deadline table is hand-typed and already drifting (L7). Unresolved: generate it, or delete it and link the area state.
+- Deadlines are generated now: `90 Meta/Termíny.yaml` → [[Home]] and [[S3 - ZS 2026-27]], via `90 Meta/tools/deadlines.py`. The other hand-typed tables (credits, points, the weekly plan) are still typed — L7 applies to them too.
 
 ## Settled — don't reopen
 
@@ -44,6 +44,7 @@ A state note whose `verified:` is more than ~30 days old is suspect — re-verif
 ## Open across areas
 
 - **13 credits above the plan** (154 + 13 povinně volitelných = 167 of 180). Verify in UIS which courses fill it; don't leave it to S6.
+- **The renderer runs on the hub only.** A phone edit to `Termíny.yaml` waits for the next hub render; the block footer names its source, so the wait is visible rather than silent.
 - **The state split is new.** Watch for two failure modes: an area state that nobody overwrites (stale), and an area state that grows into a second [[Where we are]]. If a third happens, fold that area back in.
 - Nothing is half-written. The crash on 14. 11. happened before the first write, tree was clean, and the pass was re-run from `af45436`.
 

@@ -15,6 +15,8 @@ Stav práce v předmětech, ne úložiště termínů. Body, kredity a oficiáln
 
 ## Rozpracované
 
+*Termíny v tabulce jsou orientační — zdroj je `90 Meta/Termíny.yaml`, ze kterého se generují [[S3 - ZS 2026-27]] a [[Home]].*
+
 | Předmět | Co běží | Termín | Detail |
 |---|---|---|---|
 | [[EBC-ST]] | test: plán, rozhodovací strom a vzorcový list hotové | **18. 11. 08:20** | [[Z01 - Zápočtový test]], [[Z01 - Rozhodovací strom a vzorce]] |
