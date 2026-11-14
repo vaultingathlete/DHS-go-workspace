@@ -80,6 +80,7 @@ Bakalářský seminář je v [[S5 - ZS 2027-28]], projekt v [[S6 - LS 2027-28]].
 - [[Start here]] — první zpráva do nového chatu; zkopíruj a doplň úkol
 - [[Agent brief]] — co od tebe potřebuju, než se dotknu souboru
 - [[Where we are]] — rozcestník stavu; přepisuje se na konci session
+- [[Dnes]] — dnešní přehled; přepisuje se každé ráno
 - [[Lessons]] — co už jednou selhalo a proč
 
 ## Tento týden
