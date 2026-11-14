@@ -17,6 +17,8 @@ tags: [home]
 
 ## Nejbližší termíny
 
+*Ručně psaná tabulka, naposledy 10. 11. — než podle ní něco uděláš, ověř [[Where we are - Courses]] a [[S3 - ZS 2026-27]].*
+
 | Datum | Co | Předmět |
 |---|---|---|
 | 2.–8. 11. | Reading week, autokorekční test v UIS | [[EBC-MA]] |
@@ -74,7 +76,8 @@ Bakalářský seminář je v [[S5 - ZS 2027-28]], projekt v [[S6 - LS 2027-28]].
 - [[Conventions]] — pravidla vaultu
 - [[Start here]] — první zpráva do nového chatu; zkopíruj a doplň úkol
 - [[Agent brief]] — co od tebe potřebuju, než se dotknu souboru
-- [[Where we are]] — stav jedním oknem; přepisuje se na konci každé session
+- [[Where we are]] — rozcestník stavu; přepisuje se na konci session
+- [[Lessons]] — co už jednou selhalo a proč
 
 ## Tento týden
 

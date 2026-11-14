@@ -75,7 +75,7 @@ No `final-final-v2`. If versions matter, a date does the job, and the old one go
 Every note carries at least three:
 
 ```yaml
-type: moc | semester | course | lecture | assignment | exam | reading | research | career | application | interview | note
+type: moc | semester | course | lecture | assignment | exam | reading | research | career | application | interview | state | note
 status: inbox | active | draft | submitted | graded | planned | archived | dormant
 created: 2026-10-31
 ```
@@ -92,6 +92,15 @@ due: 2027-01-15
 ```
 
 Dates are always ISO (`2026-10-31`), never `31. 10.` — so sorting works and nothing is ambiguous across locales.
+
+## State notes
+
+`type: state` — one per area that carries work across sessions: `20 Courses`, `30 Writing`, `40 Research`, `80 Career`, plus [[Where we are]] for the cross-cutting layer. Not every folder earns one; a folder whose state is always "empty" gets a two-line note or nothing.
+
+- **Named `Where we are - <Area>.md`**, never a second bare `Where we are`. Wikilinks resolve by name, and five identical names are a footgun.
+- Frontmatter carries `area:` and `verified:` — the date the content was last *checked*, not the last time a character changed. A `verified:` older than ~30 days means suspect, not proven.
+- Four sections, always in this order: **in flight**, **waiting on**, **next step**, **don't reopen**. Overwritten, never appended.
+- A state note holds only what changes. Findings that stay true for weeks go to [[Lessons]]; rules go to [[Agent brief]]. If a line would still be true next month, it is in the wrong file.
 
 ## Grades
 

@@ -15,9 +15,9 @@ Read this before touching anything. It is the contract between you (the human) a
 
 The mobile harness gives one chat per project, and a long chat is expensive: every new turn re-sends every earlier turn, relevant or not. So the **chat is not the memory — the vault is.** A session should be able to start cold, in a new chat, with no history.
 
-1. **Start:** pull, then read this file and [[Where we are]]. Nothing else unless the task needs it — don't tour the vault to look thorough. The first message of a new chat is boilerplate; [[Start here]] has it ready to paste.
+1. **Start:** pull, then read this file, [[Where we are]], [[Lessons]] §Standing, and the one area state that covers the task (`Where we are - Courses` and friends). Nothing else unless the task needs it — don't tour the vault to look thorough. The first message of a new chat is boilerplate; [[Start here]] has it ready to paste.
 2. **Work:** the one task you named. If the topic changes, that is a new chat, not a longer one.
-3. **End:** overwrite [[Where we are]] — date, commit, what changed, what's next — then commit and push.
+3. **End:** overwrite the area state you touched — date, what changed, what's next — and [[Where we are]] only if something cross-cutting moved. Append to [[Lessons]] only if something failed or surprised you; a pass that went as expected teaches nothing. Then commit in named steps and push.
 
 If a chat is getting long, ask me to write the handoff and start fresh. Nothing is lost: [[Where we are]] carries the state, and the older sessions are already in `95 Chats`. That is also why the full transcript notes there are not worth reading unless something specific in them matters.
 
@@ -41,6 +41,7 @@ I cannot: log into UENDY, your school email, or anything without a saved session
 2. Check `status:`. If a note is `submitted` or `graded`, ask before changing content — that version is evidence.
 3. For any note over a paragraph, create `<name> - backup.md` first.
 4. Make changes in one pass where possible, and list what changed at the end.
+5. State notes (`type: state`) are **overwritten**; [[Lessons]] is the opposite — **append-only**, newest first. Don't mix the two.
 
 ## Sync — pull first, push last
 
