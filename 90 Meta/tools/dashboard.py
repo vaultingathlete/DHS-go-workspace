@@ -2,10 +2,13 @@
 """Jednostránkový dashboard ze `90 Meta/Termíny.yaml` a stavových not.
 
 Použití:
-    python3 "90 Meta/tools/dashboard.py"          # zapíše ../school-dashboard.html
-    python3 "90 Meta/tools/dashboard.py" --open   # navíc ho otevře v prohlížeči
+    python3 "90 Meta/tools/dashboard.py"              # zapíše ../school-dashboard.html
+    python3 "90 Meta/tools/dashboard.py" --open       # navíc ho otevře v prohlížeči
+    python3 "90 Meta/tools/dashboard.py" --serve      # http://127.0.0.1:8765/ , render na každý request
 
 Výstup leží vedle vaultu, ne v gitu — je odvozený a při každém běhu jiný.
+V `--serve` režimu se stránka sama obnoví každých 60 s a server ji při každém
+requestu vyrenderuje znovu, takže otevřený tab je vždy aktuální.
 """
 
 from __future__ import annotations
@@ -170,7 +173,7 @@ def event_row(event: dict, today: date) -> str:
     )
 
 
-def build(today: date) -> str:
+def build(today: date, live: bool = False) -> str:
     data = yaml.safe_load(SOURCE.read_text(encoding="utf-8")) or {}
     events = data.get("events") or []
     start = data.get("semester_start")
@@ -252,6 +255,10 @@ def build(today: date) -> str:
         badge = f"<b>{top_count}</b> věcí čeká na tebe"
 
     stamp = f"{updated.day}. {updated.month}. {updated.year}" if isinstance(updated, date) else "—"
+
+    refresh = """<script>
+  setTimeout(() => location.reload(), 60000);
+</script>""" if live else ""
 
     return f"""<!doctype html>
 <html lang="cs">
@@ -372,9 +379,35 @@ def build(today: date) -> str:
     <span><code>python3 "90 Meta/tools/dashboard.py"</code></span>
   </footer>
 </div>
+{refresh}
 </body>
 </html>
 """
+
+
+def serve(port: int) -> int:
+    from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+
+    class Handler(BaseHTTPRequestHandler):
+        def do_GET(self):  # noqa: N802
+            if self.path.split("?")[0] not in ("/", "/index.html"):
+                self.send_error(404)
+                return
+            body = build(date.today(), live=True).encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Length", str(len(body)))
+            self.send_header("Cache-Control", "no-store")
+            self.end_headers()
+            self.wfile.write(body)
+
+        def log_message(self, *args):
+            pass
+
+    with ThreadingHTTPServer(("127.0.0.1", port), Handler) as httpd:
+        print(f"http://127.0.0.1:{port}/", flush=True)
+        httpd.serve_forever()
+    return 0
 
 
 def main() -> int:
@@ -384,6 +417,12 @@ def main() -> int:
         state = parse_state(path)
         if not state["waiting"] and not state["next"]:
             print(f"warning: {path.name} nemá sekci Čeká na ani Další krok", file=sys.stderr)
+    if "--serve" in sys.argv[1:]:
+        port = 8765
+        if "--port" in sys.argv[1:]:
+            port = int(sys.argv[sys.argv.index("--port") + 1])
+        return serve(port)
+
     today = date.today()
     OUT.write_text(build(today), encoding="utf-8")
     print(f"written: {OUT}")

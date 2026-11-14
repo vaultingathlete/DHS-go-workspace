@@ -186,7 +186,7 @@ This box is the **main hub**: the clone every other device syncs through, and th
 | Google kalendář | `School – DSH` (kalendář vytvořený aplikací), zdroj dat `90 Meta/Kalendář.yaml` → `school-calendar.ics` + `.json`; sync `node .tools/gcal-sync.mjs` |
 | Google OAuth | `.secrets/google-client.json` (client id/secret) + `.secrets/google-token.json` (refresh token, 0600); scopes: `calendar.app.created`, `calendar.events.owned.readonly`, `calendar.calendarlist.readonly` |
 | Termíny (deadliny) | `90 Meta/Termíny.yaml` je jediný zdroj; `python3 "90 Meta/tools/deadlines.py"` přepíše bloky v [[Home]] a v [[S3 - ZS 2026-27]]; `--check` nic nezapíše a skončí 1, když je blok zastaralý |
-| Dashboard | `python3 "90 Meta/tools/dashboard.py" [--open]` — jedna stránka `school-dashboard.html` vedle vaultu: co potřebuje tebe, 7 dní, 30 dní, další krok. Čte `Termíny.yaml` + stavové noty; output není v gitu |
+| Dashboard | `python3 "90 Meta/tools/dashboard.py" [--open]` — jedna stránka `school-dashboard.html` vedle vaultu: co potřebuje tebe, 7 dní, 30 dní, další krok. Čte `Termíny.yaml` + stavové noty; output není v gitu. `--serve` (port 8765) renderuje při každém requestu a stránka se sama obnoví po 60 s, takže otevřený tab je vždy aktuální |
 
 **Reading PDFs:** use `pdftotext -layout` (poppler 26.01), not the old JS inflater — and normalize to NFC before searching Czech text, because the output is decomposed. `soffice --headless -env:UserInstallation=file://<writable dir> --convert-to pdf` handles docx/pptx; the `-env:` flag is required because the sandbox's `$HOME` is read-only for it.
 
