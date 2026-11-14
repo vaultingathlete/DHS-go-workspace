@@ -10,6 +10,7 @@
 # course      kód předmětu, renderer z něj udělá [[odkaz]]
 # status      stav jen pro semestrální tabulku
 updated: 2026-11-14
+semester_start: 2026-09-21
 
 events:
   - semester: S3
