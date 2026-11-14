@@ -2,7 +2,7 @@
 type: moc
 status: active
 created: 2026-10-31
-updated: 2026-11-10
+updated: 2026-11-14
 lang: cs
 tags: [home]
 ---
@@ -17,21 +17,24 @@ tags: [home]
 
 ## Nejbližší termíny
 
-*Ručně psaná tabulka, naposledy 10. 11. — než podle ní něco uděláš, ověř [[Where we are - Courses]] a [[S3 - ZS 2026-27]].*
-
+<!-- generated:deadlines semester=all columns=date,what,course from=today limit=12 -->
 | Datum | Co | Předmět |
 |---|---|---|
-| 2.–8. 11. | Reading week, autokorekční test v UIS | [[EBC-MA]] |
-| 9.–15. 11. | 1. zápočtová písemka | [[EBC-MA]] |
-| 9. 11. | Průběžný test (40 b, min. 20) — neúčast, čeká opravný | [[EBC-AZD]] |
-| **15. 11.** | Návrh titulu recenze do ISu | [[SUSK_01]] |
-| **17. 11.** | Rešerše — odevzdání PDF (min. 3 zdroje) | [[TIM_BK_003]] |
-| 16.–22. 11. | Zápočtový test (30 b, min. 15) | [[EBC-ST]] |
-| 7.–13. 12. | Zápočtový e-test, dobrovolný termín | [[EBC-FU]] |
-| 14.–20. 12. | Zápočtová písemka + e-test + závěrečný test OA | [[EBC-DS]] |
-| 14.–20. 12. | 2. zápočtová písemka | [[EBC-MA]] |
-| 14.–20. 12. | Projekt — odevzdání (20 b, min. 10) | [[EBC-AZD]] |
+| 15. 11. | **SUSK_01: návrh titulu recenze** — cizojazyčná odborná kniha (EN/DE/FR) | [[SUSK_01]] |
+| 17. 11. | **Rešerše** — 2–3 NS, min. 3 zdroje, komentář, PDF | [[TIM_BK_003]] |
+| 18. 11. (9. týden) | **Zápočtový test** — 30 b, min. 15 b, 08:20, Studovna PEF; přihlášeno v UIS | [[EBC-ST]] |
+| 23. 11.–13. 12. (10.–12. týden) | Prezentace — nepovinná, 1–5 b | [[EBA-OA]] |
+| 30. 11.–13. 12. (11.–13. týden) | Opravné termíny zápočtového testu | [[EBC-ST]] |
+| 7.–13. 12. (12. týden) | Zápočtový e-test — dobrovolný termín, počítá se do 3 pokusů | [[EBC-FU]] |
+| 14.–20. 12. (13. týden) | **Zápočtová písemka** — 40 min, 2 příklady | [[EBC-DS]] |
+| 14.–20. 12. (13. týden) | Zápočtový e-test — **řádný termín** | [[EBC-FU]] |
+| 14.–20. 12. (13. týden) | Závěrečný test — 50 otázek, 40 min | [[EBA-OA]] |
+| 14.–20. 12. (13. týden) | **2. zápočtová písemka** — v semináři | [[EBC-MA]] |
+| 14.–20. 12. (13. týden) | **Projekt** — 20 b, min. 10, odevzdání | [[EBC-AZD]] |
 | 18. a 21. 12. | Předtermíny zkoušky | [[EBC-FU]] |
+
+*Z `90 Meta/Termíny.yaml` · needituj uvnitř bloku, přepíše se*
+<!-- /generated:deadlines -->
 
 Celý semestr včetně týdenního rozvrhu: [[S3 - ZS 2026-27]].
 
