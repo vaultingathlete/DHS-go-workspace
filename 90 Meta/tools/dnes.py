@@ -11,6 +11,7 @@ Běží z timeru, ne z chatu — nespoléhá na to, že je otevřené GUI harnes
 
     python3 "90 Meta/tools/dnes.py"          # naostro
     python3 "90 Meta/tools/dnes.py" --dry    # jen vypíše, co by poslal
+    python3 "90 Meta/tools/dnes.py" --force  # pošle i když dnes už odesláno
 """
 
 from __future__ import annotations
@@ -38,6 +39,7 @@ RENDERED = [VAULT / "10 Semesters" / "S3 - ZS 2026-27.md", VAULT / "Home.md"]
 
 CREDENTIALS = Path.home() / ".dsh" / ".credentials.yaml"
 TOPIC_CACHE = VAULT.parent / ".tools" / "cache" / "dnes-topic.json"
+SENT_CACHE = VAULT.parent / ".tools" / "cache" / "dnes-sent.json"
 TELEGRAM_CHAT = -1004396870904
 TOPIC_NAME = "Denní přehled"
 TELEGRAM_MAX_LINES = 18
@@ -153,6 +155,24 @@ def send_telegram(text: str) -> str | None:
 
 # ---------------------------------------------------------------- pipeline
 
+def sent_today(day: date) -> bool:
+    """Jeden přehled denně. Bez toho každé ruční spuštění pošle další kopii."""
+    try:
+        seen = json.loads(SENT_CACHE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    return seen.get("date") == day.isoformat()
+
+
+def mark_sent(day: date) -> None:
+    from datetime import datetime
+    SENT_CACHE.parent.mkdir(parents=True, exist_ok=True)
+    SENT_CACHE.write_text(
+        json.dumps({"date": day.isoformat(), "sentAt": datetime.now().isoformat(timespec="seconds")}),
+        encoding="utf-8",
+    )
+
+
 def sync() -> str | None:
     pull = run("git", "pull", "--rebase", "--autostash")
     if pull.returncode != 0:
@@ -213,6 +233,7 @@ def commit_and_push(day: date, rendered: bool) -> str | None:
 
 def main() -> int:
     dry = "--dry" in sys.argv[1:]
+    force = "--force" in sys.argv[1:]
     day = date.today()
 
     error = None if dry else sync()
@@ -220,7 +241,15 @@ def main() -> int:
     brief_error = None if dry else build_brief()
 
     remote = telegram_text(day)
-    send_error = None if dry else send_telegram(remote)
+    send_error = None
+    skipped = False
+    if not dry:
+        if sent_today(day) and not force:
+            skipped = True
+        else:
+            send_error = send_telegram(remote)
+            if not send_error:
+                mark_sent(day)
 
     if send_error and not brief_error:
         append_marker(send_error)
@@ -241,7 +270,8 @@ def main() -> int:
     if git_error:
         print(git_error, file=sys.stderr)
         return 1
-    print(f"dnes: ok ({day.isoformat()}, commit, push{'' if send_error else ', telegram'})")
+    telegram = "už odesláno dřív" if skipped else ("chyba" if send_error else "odesláno")
+    print(f"dnes: ok ({day.isoformat()}, commit, push, telegram: {telegram})")
     return 0
 
 
