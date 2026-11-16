@@ -12,10 +12,10 @@ tags: [meta, daily]
 ## Hoří
 
 - **EBC-AZD** — **Průběžný test** — 40 b, min. 20 — `neúčast — řešit opravný termín`
-- **SUSK_01** — **SUSK_01: návrh titulu recenze** — cizojazyčná odborná kniha (EN/DE/FR) — `odevzdáno 15. 11.`
 - **ST** — potvrzení rozsahu: oficiální rozpis 30 b končí intervalovými odhady a testování hypotéz v něm není.
 - **ST** — rozpor termínu: UIS 18. 11. vs dálkaři 20. 11. Plán jede podle UIS, ověřit u Blaškové.
 - **MA** — co se stalo s 1. písemkou.
+- **MUNI** — zkouškové termíny nejsou vypsané (stav 13. 11.), zkontrolovat v prosinci.
 
 ## Dnes a zítra
 
