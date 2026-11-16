@@ -31,6 +31,12 @@ Read §Standing before a pass. Append to §Log only when something broke or surp
 
 ## Log
 
+### 2026-11-16 · Pět kopií přehledu
+
+- **What:** při vývoji dnes vzniklo šest commitů `Dnes: 2026-11-16` a každé spuštění poslalo na Telegram další kopii. Doručení neznalo pojem „už odesláno".
+- **Learned:** „spustit znovu" a „poslat znovu" nejsou totéž; dokud si doručovatel nepamatuje den, je každé ruční spuštění nová zpráva.
+- **Rule:** doručovatel si drží stav posledního odeslání (`.tools/cache/dnes-sent.json`) a opakuje jen s `--force`; záložní plán začíná kontrolou toho stavu, aby timer a chat neposlaly dvakrát.
+
 ### 2026-11-16 · Denní rutina tiše nestartovala
 
 - **What:** plán na 07:00 se 15. i 16. 11. nespustil. Dnešní occurrence se doručil až v 08:11 — ve chvíli, kdy jsem na schedule sáhl jinou akcí. Ranní běh pak spadl hned na kroku 1: `git pull --rebase` odmítl necommitnutou práci ve stromu.
