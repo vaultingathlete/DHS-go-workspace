@@ -73,21 +73,45 @@ def brief_body(day: date) -> str:
     return text.strip()
 
 
-def telegram_text(day: date) -> str:
-    lines = [plain(line) for line in brief_body(day).splitlines()]
-    out: list[str] = []
-    for line in lines:
-        if not line.strip():
-            if out and out[-1] != "":
-                out.append("")
+def telegram_blocks(day: date) -> list[tuple[str | None, list[str]]]:
+    """brief.md → [(nadpis, řádky)]; H1 s názvem dne má nadpis None."""
+    blocks: list[tuple[str | None, list[str]]] = []
+    for line in brief_body(day).splitlines():
+        text = line.strip()
+        if not text:
             continue
-        if line.startswith("- "):
-            line = "• " + line[2:]
-        out.append(line)
-    while out and out[-1] == "":
-        out.pop()
-    if len(out) > TELEGRAM_MAX_LINES:
-        out = out[:TELEGRAM_MAX_LINES] + ["…"]
+        if text.startswith("## "):
+            blocks.append((plain(text[3:]), []))
+            continue
+        if not blocks:
+            blocks.append((None, []))
+        blocks[-1][1].append(plain(text[2:] if text.startswith("- ") else text))
+    return blocks
+
+
+def telegram_text(day: date) -> str:
+    """Krátká verze krájí po sekcích, ne uprostřed: sekce je celá, nebo není."""
+    out: list[str] = []
+    truncated = False
+    for heading, items in telegram_blocks(day):
+        if heading is None:  # H1 s názvem dne, ne odrážka
+            chunk = [item for item in items]
+        else:
+            chunk = [heading] + [f"• {item}" for item in items]
+        if not chunk:
+            continue
+        if not out and len(chunk) > TELEGRAM_MAX_LINES:
+            out = chunk[: TELEGRAM_MAX_LINES - 1] + ["…"]
+            truncated = False
+            break
+        if len(out) + 1 + len(chunk) > TELEGRAM_MAX_LINES:
+            truncated = True
+            break
+        if out:
+            out.append("")
+        out += chunk
+    if truncated:
+        out += ["", "…"]
     return "\n".join(out)
 
 
