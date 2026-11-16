@@ -31,6 +31,12 @@ Read §Standing before a pass. Append to §Log only when something broke or surp
 
 ## Log
 
+### 2026-11-16 · Denní rutina tiše nestartovala
+
+- **What:** plán na 07:00 se 15. i 16. 11. nespustil. Dnešní occurrence se doručil až v 08:11 — ve chvíli, kdy jsem na schedule sáhl jinou akcí. Ranní běh pak spadl hned na kroku 1: `git pull --rebase` odmítl necommitnutou práci ve stromu.
+- **Learned:** (1) plán žije v procesu harnessu. Když app neběží, nedoručí se nic, a po restartu se časovač znovu nenastaví, dokud se seznamem plánů nepohne jiná akce. (2) Rutina, která nepřežije špinavý strom, není rutina — a `git add -A` by v takovém stromu commitl cizí rozdělanou práci.
+- **Rule:** spouštěč automatizace nesmí záviset na otevřeném GUI. Automat, který commituje, smí sáhnout jen na svoje soubory.
+
 ### 2026-11-14 · Dashboard
 
 - **What:** `90 Meta/tools/dashboard.py` renders `school-dashboard.html` beside the vault — what needs you, the next 7 days, the next 30, and one next step per area. `--serve` renders on every request, so an open tab cannot go stale.
