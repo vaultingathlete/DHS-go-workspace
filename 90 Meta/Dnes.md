@@ -12,7 +12,7 @@ tags: [meta, daily]
 ## Hoří
 
 - **EBC-AZD** — **Průběžný test** — 40 b, min. 20 — `neúčast — řešit opravný termín`
-- **SUSK_01** — **SUSK_01: návrh titulu recenze** — cizojazyčná odborná kniha (EN/DE/FR) — `neoznačeno — ověřit`
+- **SUSK_01** — **SUSK_01: návrh titulu recenze** — cizojazyčná odborná kniha (EN/DE/FR) — `odevzdáno 15. 11.`
 - **ST** — potvrzení rozsahu: oficiální rozpis 30 b končí intervalovými odhady a testování hypotéz v něm není.
 - **ST** — rozpor termínu: UIS 18. 11. vs dálkaři 20. 11. Plán jede podle UIS, ověřit u Blaškové.
 - **MA** — co se stalo s 1. písemkou.
@@ -32,7 +32,5 @@ tags: [meta, daily]
 - **Texty:** Do 17. 11. nic — rešerše je zadání s PDF výstupem, ne próza. První skutečný text je recenze, a ta začíná návrhem titulu.
 - **Výzkum:** Nothing this semester. A topic idea goes into [[Topics]] as a single line — that is the whole job for now. The first real work is S5.
 - **Kariéra:** Až po 18. 11. (ST test): vybrat 3–5 firem z [[Targets]] do shortlistu a jednu oslovit. Do té doby nic.
-
-<!-- Telegram: Telegram: topic "Denní přehled" chybí -->
 
 <!-- Přepisuje denní rutina každé ráno kolem 07:00. Neupravuj ručně — změny patří do Termíny.yaml nebo do stavových not. -->
