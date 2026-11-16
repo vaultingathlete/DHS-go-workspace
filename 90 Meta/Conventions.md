@@ -124,6 +124,8 @@ grade: B
 
 Percentages go in the course note if you want them; the letter is what the transcript says.
 
+Where results actually live — partial points, final letters, and the automatic UIS mail: [[Grades and points - where to look]].
+
 ## Links
 
 - Wikilinks by note name: `[[EBC-MA]]`, never a relative path.

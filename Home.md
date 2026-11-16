@@ -75,6 +75,7 @@ Bakalářský seminář je v [[S5 - ZS 2027-28]], projekt v [[S6 - LS 2027-28]].
 - [[References]] — zdroje a citace
 - [[Inbox]] — rychlý sběr, čistí se v pátek
 - [[Email triage]] — návrhy e-mailů, nikdy se neodesílají
+- [[Grades and points - where to look]] — kde hledat známky a body (UIS + mail)
 - [[Chats]] — přepis konverzací, čitelný na telefonu
 - [[Conventions]] — pravidla vaultu
 - [[Start here]] — první zpráva do nového chatu; zkopíruj a doplň úkol

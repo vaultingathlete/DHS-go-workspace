@@ -10,7 +10,7 @@ completion: zk
 garant: Petr Rozmahel
 lang: cs
 created: 2026-10-31
-updated: 2026-11-09
+updated: 2026-11-16
 tags: [course]
 ---
 
@@ -51,6 +51,7 @@ Podle [[MA - A - Požadavky na ukončení.pdf]] pro ZS 2026/27.
 
 **Zápočet**
 - Dvě zápočtové písemky: **8. týden (9.–15. 11.)** a **13. týden (14.–20. 12.)**, dohromady max. 50 b. Píše se v semináři, na který jsi zapsaný.
+- **Výsledek 1. písemky:** 9 b (UIS, 11. 11. 2026); do 30 b chybí 21. Kde výsledky hledat: [[Grades and points - where to look]].
 - Aktivita na semináři 0–6 b: 1 b za plnou docházku (max. 3 absence), 0,5 b za aktivitu, max. 5 b.
 - Pro zápočet je potřeba **aspoň 30 b** z průběžné práce celkem.
 - Kdo nedosáhne: jedna opravná písemka z celé látky v **prvním lednovém týdnu**; pustí tě na ni jen 10+ bodů z průběžných písemek.
