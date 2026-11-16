@@ -2,7 +2,7 @@
 type: note
 status: active
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-11-16
 lang: en
 tags: [meta]
 ---
@@ -24,7 +24,7 @@ Short enough to actually follow. If a rule here stops making sense, change the r
 | `60 Email` | triage log and reply drafts | sent mail |
 | `70 Attachments` | PDFs, images, syllabi, data files | anything that is also a note |
 | `80 Career` | CV, targets, applications, interviews, internship | coursework |
-| `90 Meta` | conventions, templates, agent brief, setup, session state | coursework |
+| `90 Meta` | conventions, templates, agent brief, setup, session state, `calendar/` per-day briefs | coursework |
 | `95 Chats` | generated mirror of assistant conversations, readable on mobile | anything edited by hand — it is regenerated |
 | `99 Trash` | things being retired this month | permanent deletion |
 
@@ -109,6 +109,10 @@ Some tables are generated, not typed. A generated block is bounded by `<!-- gene
 - **Never edit inside a block.** The next render overwrites it; the YAML is the thing to change.
 - The block's last line says where it came from and that it is generated. That footer is part of the block, not decoration.
 - `--check` leaves the files alone and exits non-zero when a block is out of date. That is the signal that someone hand-edited, or that the source moved on since the last render.
+
+## Calendar
+
+`90 Meta/calendar/<YYYY-MM-DD>/` — one folder per day: `brief.md` (that day's four-section brief) and `data.json` (the inputs it was built from). Written by `90 Meta/tools/brief.py`, which also publishes `90 Meta/Dnes.md`. A day folder is a record, not a draft: it is never edited by hand, and older days are not rewritten. See `calendar/README.md`.
 
 ## Grades
 
