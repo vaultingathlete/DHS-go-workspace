@@ -34,6 +34,17 @@ Jedna složka = jeden den, `YYYY-MM-DD`. Sem denní rutina ukládá, z čeho př
 - `10 Semesters/S3 - ZS 2026-27.md` — tabulka `## Rozvrh` (Po–Pá, bloky s časem, místností a vyučujícím).
 - `10 Semesters/MU S1 - ZS 2026-27.md` — sloupec `Rozvrh` v tabulce `## Předměty`: výuka v pátek, jednou za měsíc, s konkrétními daty. Den se do briefu dostane jen tehdy, když v seznamu datum opravdu je.
 - Rozvrh se **nepíše ručně do briefu** — čte se z těch tabulek. Když se formát tabulky změní, `brief.py` spadne nahlas, místo aby rozvrh tiše vynechal.
+
+## Kdy rozvrh platí
+
+Tabulka v semestrální notě je **vzor, ne kalendář**. Každý týden se může lišit — svátek, reading week, přesun bloku, zkouškové. Co platí, drží `90 Meta/Rozvrh.yaml`:
+
+- `semester.from/to` — mimo rozsah brief píše `Mimo výuku` a důvod.
+- `no_teaching` — svátky a reading week; den dostane `Volno — důvod`.
+- `overrides` — jednorázová změna dne: `teach_as: "Po"` (učí se podle pondělí), `volno: true`, nebo vlastní `blocks`; `reason` se ukáže v přehledu.
+- `verified_through` — poslední den, do kterého je vzor ověřený. Pozdější den se ukáže, ale s řádkem `⚠ Neověřeno pro tento týden`; kdo týden ověří v IS/UIS, posune tohle datum a `updated`.
+
+Když se do `no_teaching` nebo `overrides` přidá den, není to ruční zásah do přehledu — je to vstup, ze kterého se příště počítá.
 - `Hoří` má strop 5 řádků; co se nevejde, zůstává ve stavových notách.
 
 ## Jak to měnit

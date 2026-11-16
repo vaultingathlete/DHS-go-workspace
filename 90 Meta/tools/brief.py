@@ -13,6 +13,8 @@ Odkud se bere:
     - `Where we are - <Oblast>.md` — odrážky sekce „Čeká na" a text „Další krok"
     - `10 Semesters/*.md` — tabulky rozvrhu: `S3` (týdenní bloky) a `MU S1`
       (výuka v pátek, jednou za měsíc)
+    - `90 Meta/Rozvrh.yaml` — kdy ten rozvrh platí: semestr, svátky, reading week,
+      jednorázové přesuny a do kdy je ověřený
 
 Co se zapíše:
     90 Meta/calendar/<YYYY-MM-DD>/data.json   — vstupy, ze kterých přehled vznikl
@@ -49,6 +51,8 @@ DNES = VAULT / "90 Meta" / "Dnes.md"
 
 CZ_DAYS = ["po", "út", "st", "čt", "pá", "so", "ne"]
 CZ_DAY_INDEX = {name: index for index, name in enumerate(CZ_DAYS)}
+
+ROZVRH = VAULT / "90 Meta" / "Rozvrh.yaml"
 
 SEMESTER_NOTES = {
     "S3": VAULT / "10 Semesters" / "S3 - ZS 2026-27.md",
@@ -195,8 +199,8 @@ def start_minutes(when: str) -> int:
     return int(hours) * 60 + int(minutes or 0)
 
 
-def pef_blocks(day: date) -> list[dict]:
-    """Týdenní rozvrh PEF: Po–Pá, pravidelné bloky."""
+def pef_blocks(weekday: int) -> list[dict]:
+    """Týdenní rozvrh PEF: Po–Pá, pravidelné bloky (vzor, ne kalendář)."""
     path = SEMESTER_NOTES["S3"]
     if not path.exists():
         die(f"chybí {path.relative_to(VAULT)}")
@@ -205,7 +209,7 @@ def pef_blocks(day: date) -> list[dict]:
         if len(cells) < 6:
             die(f"rozvrh S3: neočekávaný řádek {' | '.join(cells)}")
         when, room, course, kind, teacher = cells[1], cells[2], strip_links(cells[3]), cells[4], cells[5]
-        if CZ_DAY_INDEX.get(cells[0].lower()) != day.weekday():
+        if CZ_DAY_INDEX.get(cells[0].lower()) != weekday:
             continue
         blocks.append({
             "school": "PEF", "time": when, "course": course, "room": room,
@@ -245,9 +249,62 @@ def muni_blocks(day: date) -> list[dict]:
     return blocks
 
 
-def schedule_for(day: date) -> list[dict]:
-    blocks = pef_blocks(day) + muni_blocks(day)
-    return sorted(blocks, key=lambda block: block["start"])
+def load_rozvrh() -> dict:
+    if not ROZVRH.exists():
+        die(f"chybí {ROZVRH.relative_to(VAULT)}")
+    try:
+        meta = yaml.safe_load(ROZVRH.read_text(encoding="utf-8")) or {}
+    except yaml.YAMLError as error:
+        die(f"{ROZVRH.name}: {error}")
+    for key in ("semester", "verified_through"):
+        if key not in meta:
+            die(f"{ROZVRH.name} neobsahuje {key}")
+    return meta
+
+
+def schedule_for(day: date) -> dict:
+    """Rozvrh na konkrétní den — jen když pro ten den opravdu platí.
+
+    Vzorová tabulka z noty je platná jen v ověřeném týdnu; svátky, reading week
+    a přesuny ji přebíjejí. Neověřený týden se zobrazí s upozorněním, ne potichu.
+    """
+    meta = load_rozvrh()
+    first = as_date(meta["semester"]["from"], "Rozvrh.yaml")
+    last = as_date(meta["semester"]["to"], "Rozvrh.yaml")
+    verified_through = as_date(meta["verified_through"], "Rozvrh.yaml")
+    label = f"{verified_through.day}. {verified_through.month}."
+    if verified_through.year != day.year:
+        label += f" {verified_through.year}"
+    state = {"verified_through": verified_through.isoformat(), "verified_through_label": label,
+             "verified": True, "reason": "", "blocks": []}
+
+    if day < first:
+        return {**state, "status": "mimo", "verified": False,
+                "reason": f"semestr začíná {first.day}. {first.month}."}
+    if day > last:
+        return {**state, "status": "mimo", "verified": False,
+                "reason": f"výuka skončila {last.day}. {last.month}."}
+
+    for exception in meta.get("no_teaching") or []:
+        low = as_date(exception["date"], "Rozvrh.yaml")
+        high = as_date(exception.get("date_end") or exception["date"], "Rozvrh.yaml")
+        if low <= day <= high:
+            return {**state, "status": "volno",
+                    "reason": str(exception.get("reason") or "volno")}
+
+    weekday = day.weekday()
+    for override in meta.get("overrides") or []:
+        if as_date(override["date"], "Rozvrh.yaml") != day:
+            continue
+        if override.get("volno") or override.get("blocks") == []:
+            return {**state, "status": "volno",
+                    "reason": str(override.get("reason") or "výuka odpadá")}
+        if override.get("teach_as"):
+            weekday = CZ_DAY_INDEX[str(override["teach_as"]).lower()]
+
+    blocks = sorted(pef_blocks(weekday) + muni_blocks(day), key=lambda block: block["start"])
+    return {**state, "status": "standard", "blocks": blocks,
+            "verified": day <= verified_through}
 
 
 def collect(today: date) -> dict:
@@ -313,6 +370,20 @@ def collect(today: date) -> dict:
     }
 
 
+def schedule_lines(schedule: dict) -> list[str]:
+    if schedule["status"] == "volno":
+        return [f"- Volno — {schedule['reason']}"]
+    if schedule["status"] == "mimo":
+        return [f"- Mimo výuku — {schedule['reason']}"]
+    lines = [row["line"] for row in schedule["blocks"]] or ["Nic"]
+    if not schedule["verified"]:
+        lines.append(
+            f"- ⚠ Neověřeno pro tento týden — rozvrh se mohl změnit "
+            f"(ověřeno k {schedule['verified_through_label']})."
+        )
+    return lines
+
+
 def render(data: dict, today: date, created: str) -> str:
     hot = ([row["line"] for row in data["overdue"]] + [row["line"] for row in data["waiting"]])[:HOT_LIMIT]
 
@@ -337,7 +408,7 @@ def render(data: dict, today: date, created: str) -> str:
         "",
         "## Rozvrh",
         "",
-        *block([row["line"] for row in data["schedule"]]),
+        *schedule_lines(data["schedule"]),
         "",
         "## Dnes a zítra",
         "",

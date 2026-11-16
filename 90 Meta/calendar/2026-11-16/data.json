@@ -8,44 +8,51 @@
     "10 Semesters/S3 - ZS 2026-27.md",
     "10 Semesters/MU S1 - ZS 2026-27.md"
   ],
-  "schedule": [
-    {
-      "school": "PEF",
-      "time": "11.00–11.50",
-      "course": "EBC-AZD",
-      "room": "Q08",
-      "teacher": "J. Třináctý",
-      "start": 660,
-      "line": "- **11.00–11.50** EBC-AZD — seminář, Q08 (J. Třináctý)"
-    },
-    {
-      "school": "PEF",
-      "time": "13.00–13.50",
-      "course": "EBA-OA",
-      "room": "Q26",
-      "teacher": "M. Bednář",
-      "start": 780,
-      "line": "- **13.00–13.50** EBA-OA — seminář, Q26 (M. Bednář)"
-    },
-    {
-      "school": "PEF",
-      "time": "15.00–15.50",
-      "course": "EBC-MA",
-      "room": "Q44",
-      "teacher": "R. Náplava",
-      "start": 900,
-      "line": "- **15.00–15.50** EBC-MA — seminář, Q44 (R. Náplava)"
-    },
-    {
-      "school": "PEF",
-      "time": "17.00–17.50",
-      "course": "EBC-AZD",
-      "room": "Q01",
-      "teacher": "J. Turčínek",
-      "start": 1020,
-      "line": "- **17.00–17.50** EBC-AZD — přednáška, Q01 (J. Turčínek)"
-    }
-  ],
+  "schedule": {
+    "verified_through": "2026-11-22",
+    "verified_through_label": "22. 11.",
+    "verified": true,
+    "reason": "",
+    "blocks": [
+      {
+        "school": "PEF",
+        "time": "11.00–11.50",
+        "course": "EBC-AZD",
+        "room": "Q08",
+        "teacher": "J. Třináctý",
+        "start": 660,
+        "line": "- **11.00–11.50** EBC-AZD — seminář, Q08 (J. Třináctý)"
+      },
+      {
+        "school": "PEF",
+        "time": "13.00–13.50",
+        "course": "EBA-OA",
+        "room": "Q26",
+        "teacher": "M. Bednář",
+        "start": 780,
+        "line": "- **13.00–13.50** EBA-OA — seminář, Q26 (M. Bednář)"
+      },
+      {
+        "school": "PEF",
+        "time": "15.00–15.50",
+        "course": "EBC-MA",
+        "room": "Q44",
+        "teacher": "R. Náplava",
+        "start": 900,
+        "line": "- **15.00–15.50** EBC-MA — seminář, Q44 (R. Náplava)"
+      },
+      {
+        "school": "PEF",
+        "time": "17.00–17.50",
+        "course": "EBC-AZD",
+        "room": "Q01",
+        "teacher": "J. Turčínek",
+        "start": 1020,
+        "line": "- **17.00–17.50** EBC-AZD — přednáška, Q01 (J. Turčínek)"
+      }
+    ],
+    "status": "standard"
+  },
   "overdue": [],
   "waiting": [
     {

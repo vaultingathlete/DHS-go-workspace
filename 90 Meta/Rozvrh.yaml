@@ -1,0 +1,33 @@
+# Rozvrh jako zdroj faktů o tom, které dny se učí a podle čeho.
+#
+# Týdenní tabulka v `10 Semesters/S3 - ZS 2026-27.md` je jen vzor: platí v týdnu,
+# který je tu označený jako ověřený. Každý týden se může lišit — svátky, reading
+# week, zkouškové, přesuny bloků.
+#
+# `brief.py` bere tenhle soubor jako pravdu:
+#   - den mimo `semester`        → „Mimo výuku"
+#   - den v `no_teaching`        → „Volno — důvod"
+#   - den v `overrides`          → jiné bloky, nebo `volno: true`
+#   - den > `verified_through`   → standardní tabulka + upozornění „neověřeno"
+#
+# Když se rozvrh na další týden ověří (IS/UIS), posune se `verified_through`
+# a dnešní datum do `updated`. Nic jiného se needituje ručně.
+
+updated: 2026-11-16
+verified_through: 2026-11-22      # konec 9. týdne; 10.–13. týden je v notě „orientační"
+semester:
+  from: 2026-09-21                # 1. týden
+  to: 2026-12-20                  # 13. týden
+
+no_teaching:
+  - date: 2026-10-28
+    reason: "státní svátek"
+  - date: 2026-11-02
+    date_end: 2026-11-08
+    reason: "reading week — celouniverzitní pauza, žádná výuka"
+  - date: 2026-11-17
+    reason: "státní svátek"
+
+# Jednorázové změny konkrétního dne. `teach_as` říká „učí se podle <dne>",
+# `blocks: []` (nebo `volno: true`) den ruší, `reason` se ukáže v přehledu.
+overrides: []
