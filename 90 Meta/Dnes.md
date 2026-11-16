@@ -11,20 +11,20 @@ tags: [meta, daily]
 
 ## Hoří
 
-- **EBC-AZD** — **Průběžný test** — 40 b, min. 20 — `neúčast — řešit opravný termín`
-- **ST** — potvrzení rozsahu: oficiální rozpis 30 b končí intervalovými odhady a testování hypotéz v něm není.
-- **ST** — rozpor termínu: UIS 18. 11. vs dálkaři 20. 11. Plán jede podle UIS, ověřit u Blaškové.
-- **MA** — co se stalo s 1. písemkou.
+- **EBC-AZD** — opravný termín v UIS a odpověď Třináctého, jestli je jeden, nebo dva.
+- **EBC-ST** — potvrzení rozsahu: oficiální rozpis 30 b končí intervalovými odhady a testování hypotéz v něm není.
+- **EBC-ST** — rozpor termínu: UIS 18. 11. vs dálkaři 20. 11. Plán jede podle UIS, ověřit u Blaškové.
+- **EBC-MA** — co se stalo s 1. písemkou.
 - **MUNI** — zkouškové termíny nejsou vypsané (stav 13. 11.), zkontrolovat v prosinci.
 
 ## Dnes a zítra
 
-- **17. 11.** **Rešerše** — 2–3 NS, min. 3 zdroje, komentář, PDF
-- **18. 11.** **Zápočtový test** — 30 b, min. 15 b, 08:20, Studovna PEF; přihlášeno v UIS
+- **17. 11.** TIM_BK_003 — **Rešerše** — 2–3 NS, min. 3 zdroje, komentář, PDF
+- **18. 11.** EBC-ST — **Zápočtový test** — 30 b, min. 15 b, 08:20, Studovna PEF; přihlášeno v UIS
 
 ## Týden
 
-- **23. 11.–13. 12.** Prezentace — nepovinná, 1–5 b
+- **23. 11.–13. 12.** EBA-OA — Prezentace — nepovinná, 1–5 b
 
 ## Další krok
 
@@ -34,3 +34,5 @@ tags: [meta, daily]
 - **Kariéra:** Až po 18. 11. (ST test): vybrat 3–5 firem z [[Targets]] do shortlistu a jednu oslovit. Do té doby nic.
 
 <!-- Přepisuje denní rutina každé ráno kolem 07:00. Neupravuj ručně — změny patří do Termíny.yaml nebo do stavových not. -->
+
+<!-- Telegram: topic "Denní přehled" chybí -->
