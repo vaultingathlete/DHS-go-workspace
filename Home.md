@@ -20,7 +20,6 @@ tags: [home]
 <!-- generated:deadlines semester=all columns=date,what,course from=today limit=12 -->
 | Datum | Co | Předmět |
 |---|---|---|
-| 15. 11. | **SUSK_01: návrh titulu recenze** — cizojazyčná odborná kniha (EN/DE/FR) | [[SUSK_01]] |
 | 17. 11. | **Rešerše** — 2–3 NS, min. 3 zdroje, komentář, PDF | [[TIM_BK_003]] |
 | 18. 11. (9. týden) | **Zápočtový test** — 30 b, min. 15 b, 08:20, Studovna PEF; přihlášeno v UIS | [[EBC-ST]] |
 | 23. 11.–13. 12. (10.–12. týden) | Prezentace — nepovinná, 1–5 b | [[EBA-OA]] |
@@ -32,6 +31,7 @@ tags: [home]
 | 14.–20. 12. (13. týden) | **2. zápočtová písemka** — v semináři | [[EBC-MA]] |
 | 14.–20. 12. (13. týden) | **Projekt** — 20 b, min. 10, odevzdání | [[EBC-AZD]] |
 | 18. a 21. 12. | Předtermíny zkoušky | [[EBC-FU]] |
+| 20. 12. | **Téma proseminární práce** + návrh literatury | [[TIM_BK_003]] |
 
 *Z `90 Meta/Termíny.yaml` (aktualizováno 14. 11. 2026) · needituj uvnitř bloku, přepíše se*
 <!-- /generated:deadlines -->
