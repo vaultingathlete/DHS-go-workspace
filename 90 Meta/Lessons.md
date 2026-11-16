@@ -36,6 +36,7 @@ Read §Standing before a pass. Append to §Log only when something broke or surp
 - **What:** plán na 07:00 se 15. i 16. 11. nespustil. Dnešní occurrence se doručil až v 08:11 — ve chvíli, kdy jsem na schedule sáhl jinou akcí. Ranní běh pak spadl hned na kroku 1: `git pull --rebase` odmítl necommitnutou práci ve stromu.
 - **Learned:** (1) plán žije v procesu harnessu. Když app neběží, nedoručí se nic, a po restartu se časovač znovu nenastaví, dokud se seznamem plánů nepohne jiná akce. (2) Rutina, která nepřežije špinavý strom, není rutina — a `git add -A` by v takovém stromu commitl cizí rozdělanou práci.
 - **Rule:** spouštěč automatizace nesmí záviset na otevřeném GUI. Automat, který commituje, smí sáhnout jen na svoje soubory.
+- **Resolution (16. 11., on request):** cizí rozpracovaná práce šla do dvou samostatných commitů (`Meta: Obsidian — ribbon zapnutý`, `SUSK_01: návrh titulu recenze — Crary, odevzdáno 15. 11.`), teprve pak `git pull --rebase` a vlastní `Dnes:`. Špinavý strom se tedy řeší commitem po jednotlivých věcech, ne `git add -A` přes cizí soubory — a až po výslovném pokynu, ne z vlastní iniciativy.
 
 ### 2026-11-14 · Dashboard
 
