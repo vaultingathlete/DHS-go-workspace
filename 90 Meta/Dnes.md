@@ -17,6 +17,13 @@ tags: [meta, daily]
 - **EBC-MA** — co se stalo s 1. písemkou.
 - **MUNI** — zkouškové termíny nejsou vypsané (stav 13. 11.), zkontrolovat v prosinci.
 
+## Rozvrh
+
+- **11.00–11.50** EBC-AZD — seminář, Q08 (J. Třináctý)
+- **13.00–13.50** EBA-OA — seminář, Q26 (M. Bednář)
+- **15.00–15.50** EBC-MA — seminář, Q44 (R. Náplava)
+- **17.00–17.50** EBC-AZD — přednáška, Q01 (J. Turčínek)
+
 ## Dnes a zítra
 
 - **17. 11.** TIM_BK_003 — **Rešerše** — 2–3 NS, min. 3 zdroje, komentář, PDF

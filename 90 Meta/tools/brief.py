@@ -11,6 +11,8 @@ Odkud se bere:
     - `90 Meta/Termíny.yaml` — termíny v oknech; propadlé jen ty se stavem,
       který není hotový (termín bez stavu je kalendářní fakt, ne závazek)
     - `Where we are - <Oblast>.md` — odrážky sekce „Čeká na" a text „Další krok"
+    - `10 Semesters/*.md` — tabulky rozvrhu: `S3` (týdenní bloky) a `MU S1`
+      (výuka v pátek, jednou za měsíc)
 
 Co se zapíše:
     90 Meta/calendar/<YYYY-MM-DD>/data.json   — vstupy, ze kterých přehled vznikl
@@ -19,6 +21,7 @@ Co se zapíše:
 
 Okna (dnes = den přehledu):
     Hoří         propadlé termíny bez hotového stavu + „Čeká na", max 5
+    Rozvrh        bloky výuky na ten den z obou škol
     Dnes a zítra dnešek až +2 dny
     Týden        dalších 7 dní po tomto okně
 """
@@ -45,6 +48,12 @@ CALENDAR = VAULT / "90 Meta" / "calendar"
 DNES = VAULT / "90 Meta" / "Dnes.md"
 
 CZ_DAYS = ["po", "út", "st", "čt", "pá", "so", "ne"]
+CZ_DAY_INDEX = {name: index for index, name in enumerate(CZ_DAYS)}
+
+SEMESTER_NOTES = {
+    "S3": VAULT / "10 Semesters" / "S3 - ZS 2026-27.md",
+    "MU S1": VAULT / "10 Semesters" / "MU S1 - ZS 2026-27.md",
+}
 HOT_LIMIT = 5
 
 # (oblast, popisek v přehledu, nota) — popisky drží pořadí z Where we are.
@@ -160,6 +169,87 @@ def is_done(event: dict) -> bool:
     return any(word in status for word in ("proběhl", "hotovo", "splněno", "odevzdáno"))
 
 
+def strip_links(text: str) -> str:
+    return re.sub(r"\[\[([^\]|#]+)[^\]]*\]\]", r"\1", text).strip()
+
+
+def table_rows(body: str) -> list[list[str]]:
+    """Řádky markdown tabulky bez hlavičky a oddělovače."""
+    out: list[list[str]] = []
+    for line in body.splitlines():
+        line = line.strip()
+        if not line.startswith("|"):
+            continue
+        cells = [cell.strip() for cell in line.strip("|").split("|")]
+        if not any(cells) or all(set(cell) <= set("-: ") for cell in cells):
+            continue
+        if cells[0].lower() in ("den", "kód"):
+            continue
+        out.append(cells)
+    return out
+
+
+def start_minutes(when: str) -> int:
+    start = when.split("–")[0].replace(":", ".").lstrip("0") or "0"
+    hours, _, minutes = start.partition(".")
+    return int(hours) * 60 + int(minutes or 0)
+
+
+def pef_blocks(day: date) -> list[dict]:
+    """Týdenní rozvrh PEF: Po–Pá, pravidelné bloky."""
+    path = SEMESTER_NOTES["S3"]
+    if not path.exists():
+        die(f"chybí {path.relative_to(VAULT)}")
+    blocks = []
+    for cells in table_rows(sections(path).get("Rozvrh", "")):
+        if len(cells) < 6:
+            die(f"rozvrh S3: neočekávaný řádek {' | '.join(cells)}")
+        when, room, course, kind, teacher = cells[1], cells[2], strip_links(cells[3]), cells[4], cells[5]
+        if CZ_DAY_INDEX.get(cells[0].lower()) != day.weekday():
+            continue
+        blocks.append({
+            "school": "PEF", "time": when, "course": course, "room": room,
+            "teacher": teacher, "start": start_minutes(when),
+            "line": f"- **{when}** {course} — {kind}, {room} ({teacher})",
+        })
+    return blocks
+
+
+def muni_blocks(day: date) -> list[dict]:
+    """MU S1: výuka v pátek, jednou za měsíc; v tabulce jsou konkrétní data."""
+    path = SEMESTER_NOTES["MU S1"]
+    if not path.exists():
+        die(f"chybí {path.relative_to(VAULT)}")
+    year = int(re.search(r"ZS (\d{4})", path.name).group(1))
+    blocks = []
+    for cells in table_rows(sections(path).get("Předměty", "")):
+        if len(cells) < 6 or not cells[0].startswith("[["):
+            continue
+        match = re.match(r"^(\S+)\s+(.+?)\s+(\d{1,2}:\d{2})$", cells[5])
+        if not match:
+            die(f"rozvrh MU S1: nerozpoznaný čas {cells[5]!r}")
+        if CZ_DAY_INDEX.get(match.group(1).lower()) != day.weekday():
+            continue
+        days = [(int(d), int(m)) for d, m in re.findall(r"(\d{1,2})\.\s*(\d{1,2})\.", match.group(2))]
+        if not any((year if month >= 8 else year + 1, month, d) == (day.year, day.month, day.day)
+                   for d, month in days):
+            continue
+        when = match.group(3).replace(":", ".").lstrip("0")
+        course = strip_links(cells[0])
+        teachers = cells[4]
+        blocks.append({
+            "school": "MUNI", "time": when, "course": course, "room": "",
+            "teacher": teachers, "start": start_minutes(when),
+            "line": f"- **{when}** {course} — MUNI, {teachers}",
+        })
+    return blocks
+
+
+def schedule_for(day: date) -> list[dict]:
+    blocks = pef_blocks(day) + muni_blocks(day)
+    return sorted(blocks, key=lambda block: block["start"])
+
+
 def collect(today: date) -> dict:
     events = load_events()
     codes = expand_codes(events)
@@ -212,7 +302,9 @@ def collect(today: date) -> dict:
 
     return {
         "date": today.isoformat(),
-        "sources": [str(path.relative_to(VAULT)) for _, _, path in AREAS],
+        "sources": [str(path.relative_to(VAULT)) for _, _, path in AREAS]
+        + [str(path.relative_to(VAULT)) for path in SEMESTER_NOTES.values()],
+        "schedule": schedule_for(today),
         "overdue": overdue,
         "waiting": waiting,
         "today_tomorrow": window(today, today + timedelta(days=2)),
@@ -242,6 +334,10 @@ def render(data: dict, today: date, created: str) -> str:
         "## Hoří",
         "",
         *block(hot),
+        "",
+        "## Rozvrh",
+        "",
+        *block([row["line"] for row in data["schedule"]]),
         "",
         "## Dnes a zítra",
         "",
