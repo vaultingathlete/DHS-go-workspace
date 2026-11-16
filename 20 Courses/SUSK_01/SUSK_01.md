@@ -2,7 +2,7 @@
 type: course
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-11-15
 lang: cs
 semester: MU S1
 course: SUSK_01
@@ -33,6 +33,14 @@ Zápočet = **recenze cizojazyčné odborné knihy** (EN/DE/FR) z teorie a ději
 - Není to výtah ani oslava; bez hodnocení se zápočet neuděluje.
 
 Zdroj: poslední strana [UUS_07 — Co je umělecká kritika](<../../70 Attachments/SUSK_01/UUS_07_Co_je_umelecka_kritika.pdf>).
+
+## Recenze — zvolený titul
+
+**Jonathan Crary, *Techniques of the Observer: On Vision and Modernity in the Nineteenth Century***. Cambridge, MA: MIT Press, 1990. 171 s. ISBN 0-262-03169-8.
+
+- **Návrh titulu odevzdán do IS: 15. 11. 2026** (e-learning → Týden 9 → „Návrhy knižních titulů k recenzi“).
+- Text návrhu: [SUSK_01_navrh_titulu_Crary.txt](SUSK_01_navrh_titulu_Crary.txt).
+- Zaměření recenze: teze o zlomu ve vidění kolem 1820–1840; metodický důsledek (dějiny vidění bez uměleckých děl); komparace s Manovichem a Friedbergovou.
 
 ## Témata
 1. Uměnovědná studia 2. Estetický soud 3. Estetická funkce 4. Co je umění? 5. Co je umělecké dílo? 6. Umělecké dílo jako znak 7. Umělecká kritika 8. Co je vkus? 9. Co je kultura? 10. Masová kultura 11. Populární kultura 12. Postmoderní kultura

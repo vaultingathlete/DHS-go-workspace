@@ -3,7 +3,7 @@ type: state
 area: writing
 status: active
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-11-15
 verified: 2026-11-14
 lang: cs
 tags: [meta, state]
@@ -17,7 +17,7 @@ Prázdné záměrně, ne nedodělané. V S3 nekončí žádný předmět esejí 
 
 | Text | Předmět | Stav | Termín |
 |---|---|---|---|
-| recenze — SUSK_01 | MUNI | nezaloženo; návrh titulu 15. 11., finální text 2. 1. 2027 (5 000 znaků ±10 %, cizojazyčná kniha) | 2. 1. 2027 |
+| recenze — SUSK_01 | MUNI | návrh titulu odevzdán 15. 11. (Crary, *Techniques of the Observer*); finální text 2. 1. 2027 (5 000 znaků ±10 %, cizojazyčná kniha) | 2. 1. 2027 |
 | rešerše — TIM_BK_003 | MUNI | nezaloženo; PDF, min. 3 zdroje | 17. 11. |
 
 ## Co sem patří
