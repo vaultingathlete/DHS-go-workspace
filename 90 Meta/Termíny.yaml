@@ -139,6 +139,7 @@ events:
     date: 2026-11-15
     what: "**SUSK_01: návrh titulu recenze** — cizojazyčná odborná kniha (EN/DE/FR)"
     course: SUSK_01
+    status: "odevzdáno 15. 11."
 
   - semester: MU S1
     date: 2026-11-17

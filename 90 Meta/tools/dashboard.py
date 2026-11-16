@@ -99,8 +99,11 @@ def range_label(event: dict) -> str:
     return czech_date(start)
 
 
+DONE_STATUS = re.compile(r"proběh|odevzd|splněno|hotovo", re.I)
+
+
 def is_done(event: dict) -> bool:
-    return "proběh" in str(event.get("status", ""))
+    return bool(DONE_STATUS.search(str(event.get("status", ""))))
 
 
 def overdue(event: dict, today: date) -> bool:

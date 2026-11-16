@@ -37,3 +37,6 @@ Thumbs.db
 70 Attachments/**/*.mp4
 70 Attachments/**/*.wav
 70 Attachments/**/*.video5
+
+# Python bytecode z 90 Meta/tools/
+__pycache__/
