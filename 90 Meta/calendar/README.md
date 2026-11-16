@@ -36,3 +36,7 @@ Jedna složka = jeden den, `YYYY-MM-DD`. Sem denní rutina ukládá, z čeho př
 ## Jak to měnit
 
 `brief.md` ani `data.json` se needitují ručně — přepíše je příští běh. Mění se vstup: `Termíny.yaml` nebo stavová nota. Staré dny se nepřepisují ani nemažou; jsou to důkazy, co se ten den vědělo.
+
+## Telegram
+
+`Dnes.md` nese na konci komentáře o tom, co se nepovedlo — typicky `<!-- Telegram: topic "Denní přehled" chybí -->`. `brief.py` je při přepisu zachová jen pro tentýž den a bez duplicit; ráno zmizí, aby se v notě nehromadily. Doručení a zakládání topicu řeší `90 Meta/tools/dnes.py` (běží z timeru, ne z chatu).

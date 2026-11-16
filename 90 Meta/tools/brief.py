@@ -267,8 +267,13 @@ def frontmatter_value(text: str, key: str) -> str | None:
     return match.group(1) if match else None
 
 
-def trailing_comments(text: str) -> list[str]:
-    """Komentáře na konci Dnes.md (např. chybějící Telegram téma) přežijí přepis."""
+def trailing_comments(text: str, today: date) -> list[str]:
+    """Komentáře na konci Dnes.md (např. chybějící Telegram téma) přežijí přepis.
+
+    Jen pro tentýž den: ráno se včerejší poznámky zahodí, ať se v notě nehromadí.
+    """
+    if frontmatter_value(text, "updated") != today.isoformat():
+        return []
     keep: list[str] = []
     for line in reversed(text.splitlines()):
         stripped = line.strip()
@@ -278,7 +283,8 @@ def trailing_comments(text: str) -> list[str]:
             break
         if stripped == FOOTER:
             break
-        keep.append(stripped)
+        if stripped not in keep:
+            keep.append(stripped)
     return list(reversed(keep))
 
 
@@ -294,7 +300,7 @@ def publish(data: dict, today: date) -> tuple[str, str]:
     created = frontmatter_value(old, "created") or today.isoformat()
     brief = render(data, today, today.isoformat())
     dnes = render(data, today, created).rstrip("\n")
-    extra = trailing_comments(old)
+    extra = trailing_comments(old, today)
     if extra:
         dnes += "\n\n" + "\n\n".join(extra)
     return brief, dnes + "\n"
