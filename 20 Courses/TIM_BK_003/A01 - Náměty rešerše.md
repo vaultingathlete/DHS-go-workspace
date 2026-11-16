@@ -2,7 +2,7 @@
 type: assignment
 status: draft
 created: 2026-11-15
-updated: 2026-11-15
+updated: 2026-11-16
 lang: cs
 semester: MU S1
 course: TIM_BK_003
@@ -16,7 +16,19 @@ tags: [muni, assignment, reserse]
 
 **Co text musí mít**, aby prošel: téma formulované jako otázka (ne „budu psát o…“), tři a víc zdrojů s plnou citací, komentář k tomu, proč právě tyto zdroje a co z nich pro otázku plyne. Celkem tedy **3600–5400 znaků** i s bibliografií — každá věta navíc musí něco dělat.
 
-## Tři náměty
+## Rychlý výběr
+
+| # | Téma | Otázka v jedné větě | Zdroje | Náročnost |
+|---|---|---|---|---|
+| 1 | Interaktivita | Je to vlastnost média, nebo diskurzivní rámec? | 4 | teorie, střední |
+| 2 | Glitch | Kritická metoda, nebo už jen styl? | 4 | open access, nízká |
+| 3 | AI a autorství | Co zbývá z autorství, když obraz vzniká z promptu? | 3 | aktuální, střední |
+| 4 | Zvuk | Kdy se ze zvuku stalo médium? | 3 | čtecí, střední |
+| 5 | Archiv | Jak uchovat dílo na mrtvém softwaru? | 3 | abstraktní, vyšší |
+| 6 | Participace | Je publikum emancipované, nebo zaměstnané? | 3 | teorie, vyšší |
+| 7 | Imerze | Je VR stará touha po iluzi v novém hardwaru? | 3 | přístupné, nízká |
+
+## Náměty
 
 ### 1. Interaktivita: vlastnost média, nebo diskurzivní rámec?
 
@@ -68,9 +80,75 @@ tags: [muni, assignment, reserse]
 
 **Riziko:** nejvíc láká k obecné úvaze. Bez konkrétní otázky se rozpadne.
 
+### 4. Zvuk jako nové médium
+
+**Otázka:** Kdy se ze zvuku stalo médium — a potřebuje zvukové umění vůbec pojem „nová média“?
+
+**Proč sedí:** Kurs vede Flašar a zvuk je jeho téma. Otázka se navíc dá číst i poslouchat.
+
+**Zdroje:**
+
+1. LABELLE, Brandon. *Background Noise: Perspectives on Sound Art*. New York: Continuum, 2006.
+2. KAHN, Douglas. *Noise, Water, Meat: A History of Sound in the Arts*. Cambridge, MA: MIT Press, 1999.
+3. COX, Christoph – WARNER, Daniel (eds.). *Audio Culture: Readings in Modern Music*. New York: Continuum, 2004.
+
+**Komentář:** LaBelle líčí přesun zvuku z koncertního sálu do prostoru a instalace; Kahn ukazuje, že zvuk byl uměleckým materiálem dávno před počítačem; Cox s Warnerem z toho dělají kánon. Zbývá otázka, jestli „novomediální“ není jen zastřešující slovo pro něco, co má vlastní dějiny.
+
+**Riziko:** text bez poslechu. Držet se pojmů — prostor, materialita, pozornost — ne dojmů.
+
+### 5. Archiv: dílo, které závisí na mrtvém softwaru
+
+**Otázka:** Jak uchovat dílo, jehož médium přestalo existovat?
+
+**Proč sedí:** Monoskop, runme.org i domácí scéna — téma, které se v kursu vrací jako praktický problém, ne jen teoretický.
+
+**Zdroje:**
+
+1. ERNST, Wolfgang. *Digital Memory and the Archive*. Minneapolis: University of Minnesota Press, 2013.
+2. RINEHART, Richard – IPPOLITO, Jon. *Re-Collection: Art, New Media, and Social Memory*. Cambridge, MA: MIT Press, 2014.
+3. KIRSCHENBAUM, Matthew G. *Mechanisms: New Media and the Forensic Imagination*. Cambridge, MA: MIT Press, 2008.
+
+**Komentář:** Ernst říká, že archiv není sklad, ale proces; Rinehart s Ippolitem nabízejí „variable media“ — dílo přežije, když se zachová jeho chování, ne nosič; Kirschenbaum ukazuje, že digitální objekt má hmotnou stopu. Z toho jde postavit tvrzení, že konzervace nových médií je kurátorská interpretace, ne technický úkon.
+
+**Riziko:** hodně abstrakce. Vybrat jeden případ (Monoskop nebo konkrétní net-art dílo) a na něm to ukázat.
+
+### 6. Participace: emancipované publikum, nebo jen zaměstnané?
+
+**Otázka:** Je interaktivní publikum emancipované, nebo jen zapojené do práce?
+
+**Proč sedí:** Dotýká se přímo „interaktivních médií“ a přitom to není technologická otázka.
+
+**Zdroje:**
+
+1. BISHOP, Claire. Digital Divide. *Artforum International*, září 2012.
+2. RANCIÈRE, Jacques. *The Emancipated Spectator*. London: Verso, 2009.
+3. BOURRIAUD, Nicolas. *Relational Aesthetics*. Dijon: Les presses du réel, 1998 (angl. 2002).
+
+**Komentář:** Bishop je skeptická k participaci jako hodnotě; Rancière tvrdí, že divák je aktivní i bez klikání; Bourriaud obhajuje umění jako vztah. Spor: je „interaktivita“ osvobození, nebo nová forma práce publika?
+
+**Riziko:** hodně teorie na 2 NS. Možná jen Bishop + Rancière + jeden konkrétní projekt.
+
+### 7. Imerze: je VR dědicem panoramatu?
+
+**Otázka:** Je VR nový obraz, nebo stará touha po iluzi v novém hardwaru?
+
+**Proč sedí:** Navazuje na Craryho, kterého už čteš kvůli SUSK_01 — čtení se nezdvojuje.
+
+**Zdroje:**
+
+1. GRAU, Oliver. *Virtual Art: From Illusion to Immersion*. Cambridge, MA: MIT Press, 2003.
+2. CRARY, Jonathan. *Techniques of the Observer: On Vision and Modernity in the Nineteenth Century*. Cambridge, MA: MIT Press, 1990.
+3. BOLTER, Jay David – GRUSIN, Richard. *Remediation: Understanding New Media*. Cambridge, MA: MIT Press, 1999.
+
+**Komentář:** Grau vidí VR jako pokračování panoramatu a iluzionistických prostorů; Crary ukazuje, že „pozorovatel“ je historicky zkonstruovaný; Bolter s Grusinem dodávají, že nové médium staré neopouští, ale předělává. Otázka: mění VR pozorovatele, nebo vrací starý model v dražším provedení?
+
+**Riziko:** sklouznutí k popisu headsetů. Držet se dějin vidění.
+
 ## Doporučení
 
-Na 2–3 NS bych vzal **námět 2 (glitch)** — zdroje jsou krátké, z velké části open access a spor mezi nimi je vidět na pár odstavcích. Námět 1 je „bezpečná klasika“, ale čtyři knihy se do rozsahu nevejdou bez zkratkovitosti. Námět 3 je nejaktuálnější, ale potřebuje pevnou ruku, aby to nebyla esej o etice AI.
+Na zítřejší deadline bych bral **2 (glitch)** nebo **7 (imerze)**. Dvojka je nejrychlejší — čtyři krátké texty, tři z nich open access. Sedmička je výhodná, protože Craryho už máš načteného kvůli SUSK_01, takže ušetříš půl dne; jen se musíš držet dějin vidění, ne popisu VR.
+
+Čtyřka je nejvíc „Flašarovská“, ale chce poslech a víc místa, než kolik máš do zítra. Šestka je nejambicióznější — tři teoretici, každý s jiným jazykem. Pětka je dobrá, ale snadno se v ní utopíš v abstrakci.
 
 ## Navržená osnova (2–3 NS)
 
@@ -83,6 +161,6 @@ Cílová délka: ~4800 znaků (2,7 NS), ať je rezerva na citace.
 
 ## Další krok
 
-- [ ] Vybrat námět (1/2/3) a potvrdit, že sedí i pro pozdější téma proseminárky (do 20. 12.).
+- [ ] Vybrat námět (1–7) a potvrdit, že sedí i pro pozdější téma proseminárky (do 20. 12.).
 - [ ] Rozjet draft ve `30 Writing/TIM_BK_003/` — 2 NS, česky, s průběžnou kontrolou rozsahu.
 - [ ] Zkontrolovat v IS, jestli je předepsaný citační styl; jinak jednotně autor–rok.
