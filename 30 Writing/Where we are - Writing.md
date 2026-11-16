@@ -3,8 +3,8 @@ type: state
 area: writing
 status: active
 created: 2026-11-14
-updated: 2026-11-15
-verified: 2026-11-14
+updated: 2026-11-16
+verified: 2026-11-16
 lang: cs
 tags: [meta, state]
 ---
@@ -18,7 +18,7 @@ Prázdné záměrně, ne nedodělané. V S3 nekončí žádný předmět esejí 
 | Text | Předmět | Stav | Termín |
 |---|---|---|---|
 | recenze — SUSK_01 | MUNI | návrh titulu odevzdán 15. 11. (Crary, *Techniques of the Observer*); finální text 2. 1. 2027 (5 000 znaků ±10 %, cizojazyčná kniha) | 2. 1. 2027 |
-| rešerše — TIM_BK_003 | MUNI | nezaloženo; PDF, min. 3 zdroje | 17. 11. |
+| rešerše — TIM_BK_003 | MUNI | draft 16. 11. — [[Rešerše - imerze a VR]] (2,3 NS, 3 zdroje); čeká kontrola a PDF | 17. 11. |
 
 ## Co sem patří
 
@@ -26,7 +26,7 @@ Text sám — přepsaný tolikrát, kolik je potřeba. Zadání, termín a zázn
 
 ## Další krok
 
-Do 17. 11. nic — rešerše je zadání s PDF výstupem, ne próza. První skutečný text je recenze, a ta začíná návrhem titulu.
+Do 17. 11. doladit rešerši a vyexportovat PDF. Pak recenze — Crary je už zvolený, text do 2. 1. 2027.
 
 ## Neotvírat
 

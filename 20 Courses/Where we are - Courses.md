@@ -23,7 +23,7 @@ Stav práce v předmětech, ne úložiště termínů. Body, kredity a oficiáln
 | [[EBC-AZD]] | průběžný test 9. 11. propadl, čeká se na opravný; projekt 20 b | 14.–20. 12. | [[EBC-AZD]] |
 | [[EBC-MA]] | 2. písemka, okruhy 6–12; výsledek 1. písemky neznámý | 16. 12. | [[Přehled témat - Makroekonomie 1]] |
 | [[EBC-DS]], [[EBC-FU]], [[EBA-OA]] | materiály z IS hotové, nic otevřeného do prosince | prosinec | [[EBC-DS]] · [[EBC-FU]] · [[EBA-OA]] |
-| MUNI | SUSK_01 titul odeslán 15. 11.; TIM_BK_003 rešerše — náměty se zdroji | 17. 11. | [[A01 - Náměty rešerše]] · [[MU S1 - ZS 2026-27]] |
+| MUNI | SUSK_01 titul odeslán 15. 11.; TIM_BK_003 rešerše — draft hotov 16. 11. | 17. 11. | [[Rešerše - imerze a VR]] · [[MU S1 - ZS 2026-27]] |
 
 ## Čeká na
 
@@ -35,7 +35,7 @@ Stav práce v předmětech, ne úložiště termínů. Body, kredity a oficiáln
 
 ## Další krok
 
-Do úterý **17. 11. rešerše TIM_BK_003** — vybrat námět z [[A01 - Náměty rešerše]] a napsat draft. Pak **18. 11. 08:20 ST**; první blok k jistotě = normální rozdělení + intervalové odhady (16 b); minimum 20 minut denně je záložní varianta.
+Do úterý **17. 11. rešerše TIM_BK_003** — draft hotov ([[Rešerše - imerze a VR]]), doladit a vyexportovat PDF. Pak **18. 11. 08:20 ST**; první blok k jistotě = normální rozdělení + intervalové odhady (16 b); minimum 20 minut denně je záložní varianta.
 
 ## Neotvírat
 

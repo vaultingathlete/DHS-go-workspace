@@ -2,7 +2,7 @@
 type: course
 status: active
 created: 2026-11-13
-updated: 2026-11-13
+updated: 2026-11-16
 lang: cs
 semester: MU S1
 course: TIM_BK_003
@@ -29,7 +29,8 @@ K získaniu zápočtu je nutné:
 2. **Rešerše výskumnej témy — do 17. 11. 2026**, do odevzdávárne „1. Úkol - Rešerše“. Rozsah **2–3 normostrany** (1 NS = 1800 znakov, vrátane zdrojov), **min. 3 zdroje**, komentár k téme a výberu zdrojov, **PDF**.
 3. **Téma proseminárnej práce — do 20. 12. 2026**, vrátane návrhu použitej literatúry.
 
-K rešerši: [[A01 - Náměty rešerše]] — tři témata s otázkou, zdroji a navrženou osnovou.
+K rešerši: [[A01 - Náměty rešerše]] — sedm témat s otázkou, zdroji a osnovou; vybráno téma 7 (imerze / VR).
+Draft: [[Rešerše - imerze a VR]] (2,3 NS, 3 zdroje).
 
 Zdroje: [sylabus](<../../70 Attachments/TIM_BK_003/ProseminarI_sylabus_PS_kombi2026.docx.pdf>) · [zadání rešerše](<../../70 Attachments/TIM_BK_003/Reserse.pdf>).
 
