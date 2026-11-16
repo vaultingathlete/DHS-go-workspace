@@ -34,5 +34,3 @@ tags: [meta, daily]
 - **Kariéra:** Až po 18. 11. (ST test): vybrat 3–5 firem z [[Targets]] do shortlistu a jednu oslovit. Do té doby nic.
 
 <!-- Přepisuje denní rutina každé ráno kolem 07:00. Neupravuj ručně — změny patří do Termíny.yaml nebo do stavových not. -->
-
-<!-- Telegram: topic "Denní přehled" chybí -->
