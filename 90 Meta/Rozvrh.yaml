@@ -13,8 +13,8 @@
 # Když se rozvrh na další týden ověří (IS/UIS), posune se `verified_through`
 # a dnešní datum do `updated`. Nic jiného se needituje ručně.
 
-updated: 2026-11-16
-verified_through: 2026-11-22      # konec 9. týdne; 10.–13. týden je v notě „orientační"
+updated: 2026-11-18
+verified_through: 2026-12-18      # UIS „Moje rozvrh" dává konkrétní data do 18. 12. (poslední výuka)
 semester:
   from: 2026-09-21                # 1. týden
   to: 2026-12-20                  # 13. týden

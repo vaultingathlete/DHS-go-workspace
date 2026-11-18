@@ -9,46 +9,37 @@
     "10 Semesters/MU S1 - ZS 2026-27.md"
   ],
   "schedule": {
-    "verified_through": "2026-11-22",
-    "verified_through_label": "22. 11.",
+    "verified_through": "2026-12-18",
+    "verified_through_label": "18. 12.",
     "verified": true,
     "reason": "",
     "blocks": [
       {
         "school": "PEF",
-        "time": "10.00–10.50",
+        "time": "11.00–12.50",
         "course": "EBC-MA",
         "room": "Q01",
         "teacher": "P. Rozmahel",
-        "start": 600,
-        "line": "- **10.00–10.50** EBC-MA — přednáška, Q01 (P. Rozmahel)"
+        "start": 660,
+        "line": "- **11.00–12.50** EBC-MA — přednáška, Q01 (P. Rozmahel)"
       },
       {
         "school": "PEF",
-        "time": "14.00–14.50",
-        "course": "EBC-DS",
-        "room": "Q02",
-        "teacher": "M. Otavová",
-        "start": 840,
-        "line": "- **14.00–14.50** EBC-DS — přednáška, Q02 (M. Otavová)"
-      },
-      {
-        "school": "PEF",
-        "time": "15.00–15.50",
+        "time": "15.00–16.50",
         "course": "EBC-FU",
         "room": "Q44",
         "teacher": "J. Gláserová",
         "start": 900,
-        "line": "- **15.00–15.50** EBC-FU — seminář, Q44 (J. Gláserová)"
+        "line": "- **15.00–16.50** EBC-FU — seminář, Q44 (J. Gláserová)"
       },
       {
         "school": "PEF",
-        "time": "17.00–17.50",
+        "time": "17.00–18.50",
         "course": "EBC-DS",
         "room": "Q28",
         "teacher": "P. David",
         "start": 1020,
-        "line": "- **17.00–17.50** EBC-DS — seminář, Q28 (P. David)"
+        "line": "- **17.00–18.50** EBC-DS — seminář, Q28 (P. David)"
       }
     ],
     "status": "standard"

@@ -199,11 +199,21 @@ def start_minutes(when: str) -> int:
     return int(hours) * 60 + int(minutes or 0)
 
 
-def pef_blocks(weekday: int) -> list[dict]:
-    """Týdenní rozvrh PEF: Po–Pá, pravidelné bloky (vzor, ne kalendář)."""
+def week_number(day: date, semester_start: date) -> int:
+    """1 = první týden semestru."""
+    return (day - semester_start).days // 7 + 1
+
+
+def pef_blocks(day: date, weekday: int, semester_start: date) -> list[dict]:
+    """Týdenní rozvrh PEF: Po–Pá, pravidelné bloky (vzor, ne kalendář).
+
+    Typ může nést „(liché týdny)" / „(sudé týdny)" — takový blok se v opačném
+    týdnu semestru vynechá (v UIS jsou to kurzy s OW „odd week").
+    """
     path = SEMESTER_NOTES["S3"]
     if not path.exists():
         die(f"chybí {path.relative_to(VAULT)}")
+    week = week_number(day, semester_start)
     blocks = []
     for cells in table_rows(sections(path).get("Rozvrh", "")):
         if len(cells) < 6:
@@ -211,6 +221,12 @@ def pef_blocks(weekday: int) -> list[dict]:
         when, room, course, kind, teacher = cells[1], cells[2], strip_links(cells[3]), cells[4], cells[5]
         if CZ_DAY_INDEX.get(cells[0].lower()) != weekday:
             continue
+        parity = "liché" if "liché týdny" in kind else "sudé" if "sudé týdny" in kind else None
+        if parity and (week % 2 == 0 if parity == "liché" else week % 2 == 1):
+            continue
+        if "nechodím" in kind:  # blok existuje, ale student ho nenavštěvuje
+            continue
+        kind = kind.split(" (")[0].strip()
         blocks.append({
             "school": "PEF", "time": when, "course": course, "room": room,
             "teacher": teacher, "start": start_minutes(when),
@@ -302,7 +318,7 @@ def schedule_for(day: date) -> dict:
         if override.get("teach_as"):
             weekday = CZ_DAY_INDEX[str(override["teach_as"]).lower()]
 
-    blocks = sorted(pef_blocks(weekday) + muni_blocks(day), key=lambda block: block["start"])
+    blocks = sorted(pef_blocks(day, weekday, first) + muni_blocks(day), key=lambda block: block["start"])
     return {**state, "status": "standard", "blocks": blocks,
             "verified": day <= verified_through}
 

@@ -18,10 +18,9 @@ tags: [meta, daily]
 
 ## Rozvrh
 
-- **10.00–10.50** EBC-MA — přednáška, Q01 (P. Rozmahel)
-- **14.00–14.50** EBC-DS — přednáška, Q02 (M. Otavová)
-- **15.00–15.50** EBC-FU — seminář, Q44 (J. Gláserová)
-- **17.00–17.50** EBC-DS — seminář, Q28 (P. David)
+- **11.00–12.50** EBC-MA — přednáška, Q01 (P. Rozmahel)
+- **15.00–16.50** EBC-FU — seminář, Q44 (J. Gláserová)
+- **17.00–18.50** EBC-DS — seminář, Q28 (P. David)
 
 ## Dnes a zítra
 
