@@ -2,12 +2,12 @@
 type: note
 status: active
 created: 2026-11-14
-updated: 2026-11-18
+updated: 2026-11-21
 lang: cs
 tags: [meta, daily]
 ---
 
-# Dnes — st 18. 11.
+# Dnes — so 21. 11.
 
 ## Hoří
 
@@ -18,17 +18,15 @@ tags: [meta, daily]
 
 ## Rozvrh
 
-- **11.00–12.50** EBC-MA — přednáška, Q01 (P. Rozmahel)
-- **15.00–16.50** EBC-FU — seminář, Q44 (J. Gláserová)
-- **17.00–18.50** EBC-DS — seminář, Q28 (P. David)
+Nic
 
 ## Dnes a zítra
 
-- **18. 11.** EBC-ST — **Zápočtový test** — 30 b, min. 15 b, 08:20, Studovna PEF; přihlášeno v UIS
+- **23. 11.–13. 12.** EBA-OA — Prezentace — nepovinná, 1–5 b
 
 ## Týden
 
-- **23. 11.–13. 12.** EBA-OA — Prezentace — nepovinná, 1–5 b
+- **30. 11.–13. 12.** EBC-ST — Opravné termíny zápočtového testu
 
 ## Další krok
 
