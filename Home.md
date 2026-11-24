@@ -20,8 +20,6 @@ tags: [home]
 <!-- generated:deadlines semester=all columns=date,what,course from=today limit=12 -->
 | Datum | Co | Předmět |
 |---|---|---|
-| 18. 11. (9. týden) | **Zápočtový test** — 30 b, min. 15 b, 08:20, Studovna PEF; přihlášeno v UIS | [[EBC-ST]] |
-| 23. 11.–13. 12. (10.–12. týden) | Prezentace — nepovinná, 1–5 b | [[EBA-OA]] |
 | 30. 11.–13. 12. (11.–13. týden) | Opravné termíny zápočtového testu | [[EBC-ST]] |
 | 7.–13. 12. (12. týden) | Zápočtový e-test — dobrovolný termín, počítá se do 3 pokusů | [[EBC-FU]] |
 | 14.–20. 12. (13. týden) | **Zápočtová písemka** — 40 min, 2 příklady | [[EBC-DS]] |
@@ -32,6 +30,8 @@ tags: [home]
 | 18. a 21. 12. | Předtermíny zkoušky | [[EBC-FU]] |
 | 20. 12. | **Téma proseminární práce** + návrh literatury | [[TIM_BK_003]] |
 | 2. 1. | **Finální recenze** — 5 000 znaků ±10 %, struktura záhlaví → kontext → teze → kritická evaluace | [[SUSK_01]] |
+| 1. týden ledna 2027 | Opravná zápočtová písemka (přístup od 10 b z průběžných) | [[EBC-MA]] |
+| 1.–3. týden ledna 2027 | Opravné termíny zápočtu, 2 pokusy | [[EBC-DS]] |
 
 *Z `90 Meta/Termíny.yaml` (aktualizováno 14. 11. 2026) · needituj uvnitř bloku, přepíše se*
 <!-- /generated:deadlines -->
