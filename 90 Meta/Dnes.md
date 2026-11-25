@@ -2,12 +2,12 @@
 type: note
 status: active
 created: 2026-11-14
-updated: 2026-11-24
+updated: 2026-11-25
 lang: cs
 tags: [meta, daily]
 ---
 
-# Dnes — út 24. 11.
+# Dnes — st 25. 11.
 
 ## Hoří
 
@@ -18,8 +18,7 @@ tags: [meta, daily]
 
 ## Rozvrh
 
-- **11.00–12.50** EBC-ST — přednáška, Q01 (V. Blašková)
-- **15.00–16.50** EBC-ST — seminář, Q36 (J. Šácha)
+- **11.00–12.50** EBC-MA — přednáška, Q01 (P. Rozmahel)
 
 ## Dnes a zítra
 
