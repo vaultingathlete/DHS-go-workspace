@@ -2,12 +2,12 @@
 type: note
 status: active
 created: 2026-11-14
-updated: 2026-11-25
+updated: 2026-11-26
 lang: cs
 tags: [meta, daily]
 ---
 
-# Dnes — st 25. 11.
+# Dnes — čt 26. 11.
 
 ## Hoří
 
@@ -18,7 +18,7 @@ tags: [meta, daily]
 
 ## Rozvrh
 
-- **11.00–12.50** EBC-MA — přednáška, Q01 (P. Rozmahel)
+Nic
 
 ## Dnes a zítra
 
