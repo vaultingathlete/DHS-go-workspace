@@ -2,12 +2,12 @@
 type: note
 status: active
 created: 2026-11-14
-updated: 2026-11-26
+updated: 2026-11-30
 lang: cs
 tags: [meta, daily]
 ---
 
-# Dnes — čt 26. 11.
+# Dnes — po 30. 11.
 
 ## Hoří
 
@@ -18,15 +18,18 @@ tags: [meta, daily]
 
 ## Rozvrh
 
-Nic
+- **11.00–12.50** EBC-AZD — seminář, Q08 (J. Třináctý)
+- **13.00–14.50** EBA-OA — seminář, Q26 (M. Bednář)
+- **15.00–16.50** EBC-MA — seminář, Q44 (R. Náplava)
+- **17.00–18.50** EBC-AZD — přednáška, Q01 (J. Turčínek)
 
 ## Dnes a zítra
 
-Nic
+- **30. 11.–13. 12.** EBC-ST — Opravné termíny zápočtového testu
 
 ## Týden
 
-- **30. 11.–13. 12.** EBC-ST — Opravné termíny zápočtového testu
+- **7.–13. 12.** EBC-FU — Zápočtový e-test — dobrovolný termín, počítá se do 3 pokusů
 
 ## Další krok
 
