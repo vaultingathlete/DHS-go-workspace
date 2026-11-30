@@ -25,6 +25,11 @@ tags: [weekly]
 
 - [ ] 
 
+## Follow-upy
+
+- [ ] `80 Career/Pipeline.yaml` zkontrolovaný: každý otevřený záznam má `due` a `next_action`
+- [ ] Žádný follow-up není po termínu bez rozhodnutí
+
 ## Inbox vyčištěný?
 
 - [ ] Ano — `00 Inbox` prázdný nebo vytříděný

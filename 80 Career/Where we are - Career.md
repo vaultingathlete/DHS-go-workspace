@@ -3,8 +3,8 @@ type: state
 area: career
 status: active
 created: 2026-11-14
-updated: 2026-11-14
-verified: 2026-11-14
+updated: 2026-11-30
+verified: 2026-11-30
 lang: cs
 tags: [meta, state]
 ---
@@ -16,6 +16,7 @@ Hledání brigády a příprava praxe. V tomhle semestru nic nehoří — a to j
 ## Stav
 
 - **Žádná přihláška odeslaná.** [[Applications]] má prázdnou pipeline, [[Targets]] prázdný shortlist.
+- **Pipeline je strukturovaná:** `80 Career/Pipeline.yaml` je jediný zdroj; tabulka v [[Applications]] se generuje přes `90 Meta/tools/followups.py`. Otevřený záznam musí mít `due` a `next_action`.
 - **CV:** master v [[CV]], varianta Populo v [[CV - Populo]]. `CV - backup.md` je záloha před úpravou, ne třetí verze.
 - **Praxe `EBC-P15`** (15 kr.) je v [[S6 - LS 2027-28]]. Firmu je potřeba mít domluvenou **během S5, na podzim 2027** — blíž, než to vypadá.
 - **Kapacita:** dvě školy současně, takže brigáda/DPP, max. ~10–20 h týdně, technický nebo kancelářský obor.
@@ -26,7 +27,7 @@ Hledání brigády a příprava praxe. V tomhle semestru nic nehoří — a to j
 
 ## Další krok
 
-Až po 18. 11. (ST test): vybrat 3–5 firem z [[Targets]] do shortlistu a jednu oslovit. Do té doby nic.
+Po zkouškovém (leden 2027): vybrat 3–5 firem z [[Targets]], jednu oslovit a založit první záznam v `Pipeline.yaml`. Do té doby jen shortlist bez závazku.
 
 ## Neotvírat
 

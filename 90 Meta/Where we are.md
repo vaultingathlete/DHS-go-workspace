@@ -2,7 +2,7 @@
 type: note
 status: active
 created: 2026-11-02
-updated: 2026-11-14
+updated: 2026-11-30
 lang: en
 tags: [meta, state]
 ---
@@ -13,7 +13,7 @@ Cross-cutting state only. Overwritten at the end of every session; the state of 
 
 Reading order for a cold session: [[Agent brief]] → this → [[Lessons]] §Standing → the one area state you were given.
 
-**Rewritten:** 2026-11-14 (thirteenth pass). This pass added [[Lessons]], four area states, generated deadlines from `90 Meta/Termíny.yaml`, and a one-page dashboard (`python3 "90 Meta/tools/dashboard.py"`). Commits are all named `Meta: …` — `git log` is the list, not this note (L10).
+**Rewritten:** 2026-11-30 (fourteenth pass). This pass added the follow-up ledger (`80 Career/Pipeline.yaml`), its renderer (`90 Meta/tools/followups.py`), stale-state warnings in the daily brief, and a wider Telegram budget so the brief is not cut mid-section. Commits are all named `Meta: …` — `git log` is the list, not this note (L10).
 
 ## Area state
 
@@ -25,13 +25,14 @@ Reading order for a cold session: [[Agent brief]] → this → [[Lessons]] §Sta
 | Career | [[Where we are - Career]] | 2026-11-14 |
 | Meta and tooling | this note | 2026-11-14 |
 
-A state note whose `verified:` is more than ~30 days old is suspect — re-verify before trusting it.
+A state note whose `verified:` is older than ~14 days is flagged in [[Dnes]]; older than ~30 days is suspect — re-verify before trusting it.
 
 ## Now
 
-- **18. 11. 08:20 — EBC-ST zápočtový test** (30 b, min. 15), Studovna PEF. The only thing with a hard edge this week.
-- Two MUNI deadlines inside the next three days: 15. 11. title for SUSK_01, 17. 11. rešerše for TIM_BK_003.
+- **Zkouškové období:** 30. 11.–13. 12. opravné termíny EBC-ST; 7.–13. 12. EBC-FU e-test; 14.–20. 12. zápočty a závěrečné testy. Detaily v [[Home]].
+- **Follow-upy:** `80 Career/Pipeline.yaml` je jediný zdroj; `90 Meta/tools/followups.py` generuje tabulku v [[Applications]] a řádky do [[Dnes]]. Otevřený záznam bez `due`/`next_action` neprojde.
 - Deadlines are generated now: `90 Meta/Termíny.yaml` → [[Home]] and [[S3 - ZS 2026-27]], via `90 Meta/tools/deadlines.py`. The other hand-typed tables (credits, points, the weekly plan) are still typed — L7 applies to them too.
+- Stale state notes are marked in [[Dnes]] with `(stav k …, N dní)`; a 14-day-old `verified:` is enough to flag it.
 
 ## Settled — don't reopen
 

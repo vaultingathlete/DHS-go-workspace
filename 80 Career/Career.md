@@ -2,7 +2,7 @@
 type: moc
 status: active
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-11-30
 lang: cs
 tags: [career, moc]
 ---
@@ -46,6 +46,7 @@ Firmu na praxi potřebuješ mít domluvenou **během S5, tedy na podzim 2027**. 
 ## Odkazy
 
 - [[Targets]] — firmy a role, o které stojí za to stát
+- `80 Career/Pipeline.yaml` — strukturované přihlášky a follow-upy; zdroj pro [[Applications]]
 - [[CV]] — jediná pravda o tom, co umím
 - [[Applications]] — co jsem kam poslal
 - [[Interviews]] — příprava na pohovor

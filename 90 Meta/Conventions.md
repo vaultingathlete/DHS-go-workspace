@@ -98,13 +98,13 @@ Dates are always ISO (`2026-10-31`), never `31. 10.` — so sorting works and no
 `type: state` — one per area that carries work across sessions: `20 Courses`, `30 Writing`, `40 Research`, `80 Career`, plus [[Where we are]] for the cross-cutting layer. Not every folder earns one; a folder whose state is always "empty" gets a two-line note or nothing.
 
 - **Named `Where we are - <Area>.md`**, never a second bare `Where we are`. Wikilinks resolve by name, and five identical names are a footgun.
-- Frontmatter carries `area:` and `verified:` — the date the content was last *checked*, not the last time a character changed. A `verified:` older than ~30 days means suspect, not proven.
+- Frontmatter carries `area:` and `verified:` — the date the content was last *checked*, not the last time a character changed. The daily brief flags `verified:` older than 14 days; older than ~30 days means suspect, not proven.
 - Four sections, always in this order: **in flight**, **waiting on**, **next step**, **don't reopen**. Overwritten, never appended.
 - A state note holds only what changes. Findings that stay true for weeks go to [[Lessons]]; rules go to [[Agent brief]]. If a line would still be true next month, it is in the wrong file.
 
 ## Generated blocks
 
-Some tables are generated, not typed. A generated block is bounded by `<!-- generated:<name> -->` and `<!-- /generated:<name> -->`, and carries its own config in the opening marker. Today that means the deadline tables, from `90 Meta/Termíny.yaml` via `90 Meta/tools/deadlines.py`.
+Some tables are generated, not typed. A generated block is bounded by `<!-- generated:<name> -->` and `<!-- /generated:<name> -->`, and carries its own config in the opening marker. Today that means the deadline tables, from `90 Meta/Termíny.yaml` via `90 Meta/tools/deadlines.py`, and the application pipeline, from `80 Career/Pipeline.yaml` via `90 Meta/tools/followups.py`.
 
 - **Never edit inside a block.** The next render overwrites it; the YAML is the thing to change.
 - The block's last line says where it came from and that it is generated. That footer is part of the block, not decoration.
