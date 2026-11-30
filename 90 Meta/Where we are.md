@@ -13,7 +13,7 @@ Cross-cutting state only. Overwritten at the end of every session; the state of 
 
 Reading order for a cold session: [[Agent brief]] → this → [[Lessons]] §Standing → the one area state you were given.
 
-**Rewritten:** 2026-11-30 (fourteenth pass). This pass added the follow-up ledger (`80 Career/Pipeline.yaml`), its renderer (`90 Meta/tools/followups.py`), stale-state warnings in the daily brief, a wider Telegram budget so the brief is not cut mid-section, and the job-search playbook/skill with a posting sanitizer. Commits are all named `Meta: …` — `git log` is the list, not this note (L10).
+**Rewritten:** 2026-11-30 (fourteenth pass). This pass added the follow-up ledger (`80 Career/Pipeline.yaml`), its renderer (`90 Meta/tools/followups.py`), stale-state warnings in the daily brief, a wider Telegram budget so the brief is not cut mid-section, and the job-search playbook/skill with a posting sanitizer and a read-only jobs.cz/prace.cz radar. Commits are all named `Meta: …` — `git log` is the list, not this note (L10).
 
 ## Area state
 

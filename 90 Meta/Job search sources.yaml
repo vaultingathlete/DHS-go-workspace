@@ -1,0 +1,65 @@
+# Jediný zdroj pro hledání inzerátů na jobs.cz a prace.cz.
+#
+# `python3 "90 Meta/tools/jobsearch.py"` přečte tento soubor, stáhne první stránky
+# výsledků, zapíše nové inzeráty do `80 Career/Job radar.md` a označí je jako
+# viděné v `90 Meta/job-radar-seen.json`.
+#
+# Co se nikdy neděje: žádné přihlašování, žádné odesílání, žádné vyplňování
+# formulářů. Radar jen sbírá; rozhodnutí je na tobě.
+#
+# Keywordy jsou záměrně úzké. Široké „práce" nebo „brigáda" přinesou stovky
+# nesouvisejících věcí. Uprav je, když se změní cíl.
+
+location: brno
+max_pages: 2
+# Kolik inzerátů na jedno klíčové slovo a zdroj se má vůbec ukázat.
+max_per_keyword: 6
+max_results: 40
+
+# Hrubý filtr titulku: co má vůbec smysl ukázat. Popis se hodnotí až potom.
+# Když je seznam prázdný, filtr se vypne.
+title_terms:
+  - audit
+  - ucet
+  - account
+  - kontrol
+  - control
+  - financ
+  - report
+  - analy
+  - data
+  - plc
+  - automat
+  - dan
+  - tax
+  - valuation
+  - ocen
+  - kvalit
+  - quality
+  - ekonom
+sources:
+  - jobscz
+  - pracecz
+# Tituly, které pro part-time studenta nemají smysl. Filtruje se před zápisem.
+exclude:
+  - senior
+  - lead
+  - manager
+  - director
+  - head
+  - principal
+  - architect
+  - manažer
+  - hlavní
+  - vedoucí
+  - ředitel
+  - "10 let"
+  - "8 let"
+  - "5 let"
+keywords:
+  - audit
+  - kontroling
+  - účetní
+  - datový analytik
+  - PLC
+  - automatizace

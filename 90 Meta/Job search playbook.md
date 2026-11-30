@@ -104,7 +104,26 @@ unrelated to the direction.
 
 ## Workflow
 
-### 0. Capture the posting
+### 0. Scan (optional)
+
+Run the read-only radar when the user wants new candidates rather than a specific posting:
+
+```bash
+python3 "90 Meta/tools/jobsearch.py" --json
+```
+
+It reads `90 Meta/Job search sources.yaml`, fetches public jobs.cz (`/prace/`) and
+prace.cz (`/nabidky/`) listing pages, respects `robots.txt`, waits between requests, and
+writes new items to [[Job radar]]. Seen items are kept in
+`90 Meta/job-radar-seen.json`.
+
+Present the numbered shortlist and ask which numbers to evaluate. **The user approves
+which postings move forward; nothing is applied to automatically.** Do not scan with a
+keyword list broad enough to turn the radar into a spam feed. `exclude` and
+`title_terms` in the YAML are coarse filters — they decide what is worth showing, not
+whether a job is a good fit.
+
+### 1. Capture the posting
 
 1. Ask for the URL or pasted text if the message does not contain one.
 2. If it is a URL, fetch it with `web_fetch`. If the fetch is blocked or returns a login
@@ -132,7 +151,7 @@ unrelated to the direction.
    Use a lowercase ASCII slug: `bdo_audit-assistant`, `pwc-tax-intern`. Keep it stable;
    it is the folder name and the link target.
 
-### 1. Evaluate
+### 2. Evaluate
 
 Write `fit.md` from [[Job fit]]:
 
@@ -144,13 +163,13 @@ Write `fit.md` from [[Job fit]]:
 If the fit is below 45, stop and report. Do not draft an application for a role the
 user should not take.
 
-### 2. Decide
+### 3. Decide
 
 Ask the user: **"Should I draft the CV tailoring and cover letter for this role?"**
 Do not start drafting before the answer is yes. This is the same human checkpoint the
 repo uses.
 
-### 3. Draft
+### 4. Draft
 
 Read [[CV]] and [[CV - Populo]]. Do not invent; do not copy the posting's voice.
 
@@ -164,7 +183,7 @@ Read [[CV]] and [[CV - Populo]]. Do not invent; do not copy the posting's voice.
   (`../.tools/bin/pandoc` when you are inside the vault) or build a DOCX with
   `python-docx`; use LibreOffice for PDF. Do not install LaTeX for this.
 
-### 4. Review
+### 5. Review
 
 Spawn a reviewer subagent with a fresh context. Give it the posting, the fit evaluation,
 the drafts, and the CV facts inline; tell it to critique only, never to invent. Ask for:
@@ -178,7 +197,7 @@ the drafts, and the CV facts inline; tell it to critique only, never to invent. 
 Apply the edits, then write `review.md` with what changed and what was rejected. If the
 reviewer suggests a fact the user has not confirmed, ask the user; do not add it.
 
-### 5. Export and check
+### 6. Export and check
 
 - Cover letter: one page, PDF or DOCX, matching the posting language.
 - CV: one page; use the existing master as the base, not a rewrite.
@@ -186,7 +205,7 @@ reviewer suggests a fact the user has not confirmed, ask the user; do not add it
   garbled characters, reading order sane.
 - Name files clearly: `CV - <Company> - <Role>.pdf`, `Cover letter - <Company> - <Role>.pdf`.
 
-### 6. Record
+### 7. Record
 
 Add the application to `Pipeline.yaml` when the pack is created:
 
@@ -213,7 +232,7 @@ python3 "90 Meta/tools/followups.py" --check
 When the outcome arrives, update the status (`replied`, `interview`, `offer`, `rejected`,
 `ghosted`) and write `outcome.md` with what happened and what to learn from it.
 
-### 7. Interview
+### 8. Interview
 
 If an interview is scheduled, create `interview-prep.md` in the pack:
 
@@ -231,6 +250,7 @@ Do not invent company facts. If a claim cannot be verified, leave it out.
 80 Career/
   Pipeline.yaml                 # source of truth
   Applications.md               # generated table
+  Job radar.md                  # generated candidate list
   Applications/
     bdo_audit-assistant/
       posting.md                # cleaned posting + metadata
@@ -251,6 +271,9 @@ Run these from the vault (`school-vault/`). If you are at the workspace root, `c
 school-vault` first.
 
 ```bash
+# find new candidates (read-only)
+python3 "90 Meta/tools/jobsearch.py" --json
+
 # sanitize a posting
 python3 "90 Meta/tools/jobpost.py" --in posting.html --out posting.txt --json
 
@@ -268,8 +291,10 @@ soffice --headless --convert-to pdf "Cover letter - BDO - Audit Assistant.docx"
 
 ## What this does not do
 
-- It does not scrape job boards automatically. Search with `web_search`, `jobs.cz`,
-  `prace.cz`, `kariera.mendelu.cz`, and LinkedIn; paste the posting here.
+- It does not scan LinkedIn, `kariera.mendelu.cz`, or company career pages. The radar
+  covers public jobs.cz and prace.cz listing pages; use `web_search` for the rest and
+  paste the posting here.
+- It does not bypass a login, CAPTCHA, or `robots.txt`, and it does not apply to anything.
 - It does not fill application forms or press Submit.
 - It does not replace [[Interviews]] or the user's judgement.
 - It does not use Claude Code, LaTeX, or Bun.

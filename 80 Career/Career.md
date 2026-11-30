@@ -47,6 +47,7 @@ Firmu na praxi potřebuješ mít domluvenou **během S5, tedy na podzim 2027**. 
 
 - [[Targets]] — firmy a role, o které stojí za to stát
 - [[Job search playbook]] — gates, fit rubric a workflow pro jeden inzerát
+- [[Job radar]] — generovaný seznam nových inzerátů z jobs.cz a prace.cz
 - `80 Career/Pipeline.yaml` — strukturované přihlášky a follow-upy; zdroj pro [[Applications]]
 - [[CV]] — jediná pravda o tom, co umím
 - [[Applications]] — co jsem kam poslal

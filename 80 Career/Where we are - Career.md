@@ -17,6 +17,7 @@ Hledání brigády a příprava praxe. V tomhle semestru nic nehoří — a to j
 
 - **Žádná přihláška odeslaná.** [[Applications]] má prázdnou pipeline, [[Targets]] prázdný shortlist.
 - **Pipeline je strukturovaná:** `80 Career/Pipeline.yaml` je jediný zdroj; tabulka v [[Applications]] se generuje přes `90 Meta/tools/followups.py`. Otevřený záznam musí mít `due` a `next_action`.
+- **Radar:** [[Job radar]] generuje `90 Meta/tools/jobsearch.py` z veřejných jobs.cz a prace.cz. Jen sbírá; žádná žádost se neodesílá.
 - **CV:** master v [[CV]], varianta Populo v [[CV - Populo]]. `CV - backup.md` je záloha před úpravou, ne třetí verze.
 - **Praxe `EBC-P15`** (15 kr.) je v [[S6 - LS 2027-28]]. Firmu je potřeba mít domluvenou **během S5, na podzim 2027** — blíž, než to vypadá.
 - **Kapacita:** dvě školy současně, takže brigáda/DPP, max. ~10–20 h týdně, technický nebo kancelářský obor.
