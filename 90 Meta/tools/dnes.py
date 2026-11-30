@@ -44,7 +44,7 @@ TOPIC_CACHE = VAULT.parent / ".tools" / "cache" / "dnes-topic.json"
 SENT_CACHE = VAULT.parent / ".tools" / "cache" / "dnes-sent.json"
 TELEGRAM_CHAT = -1004396870904
 TOPIC_NAME = "Denní přehled"
-TELEGRAM_MAX_LINES = 32
+TELEGRAM_MAX_LINES = 40
 
 
 # ---------------------------------------------------------------- helpers

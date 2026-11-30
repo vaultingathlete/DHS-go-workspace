@@ -42,4 +42,10 @@ Nic
 - **Výzkum:** Nothing this semester. A topic idea goes into [[Topics]] as a single line — that is the whole job for now. The first real work is S5. (stav k 14. 11., 16 dní)
 - **Kariéra:** Po zkouškovém (leden 2027): vybrat 3–5 firem z [[Targets]], jednu oslovit a založit první záznam v `Pipeline.yaml`. Do té doby jen shortlist bez závazku.
 
+## Health
+
+- ⚠️ **IS MENDELU** — session 17 dní stará · obnov session
+- ⚠️ **OWA MENDELU** — soubor 14 dní starý · obnov přístup
+- ✅ 11/13 v pořádku
+
 <!-- Přepisuje denní rutina každé ráno kolem 07:00. Neupravuj ručně — změny patří do Termíny.yaml nebo do stavových not. -->

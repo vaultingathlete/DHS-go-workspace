@@ -45,6 +45,7 @@ except ModuleNotFoundError:  # pragma: no cover
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from deadlines import as_date  # noqa: E402  (stejné hlášky a kontrola datumů)
 import followups  # noqa: E402  (stejná složka; drží Pipeline.yaml)
+import health as healthcheck  # noqa: E402  (stejná složka; health toolů a přístupů)
 
 VAULT = Path(__file__).resolve().parents[2]
 SOURCE = VAULT / "90 Meta" / "Termíny.yaml"
@@ -408,6 +409,7 @@ def collect(today: date) -> dict:
         "overdue": overdue,
         "waiting": waiting,
         "followups": followups.brief_lines(today),
+        "health": healthcheck.brief_lines(),
         "today_tomorrow": window(today, today + timedelta(days=2)),
         "week": window(today + timedelta(days=3), today + timedelta(days=9)),
         "next_steps": next_steps,
@@ -469,6 +471,10 @@ def render(data: dict, today: date, created: str) -> str:
         "## Další krok",
         "",
         *block([f"- **{step['label']}:** {step['text']}" for step in data["next_steps"]]),
+        "",
+        "## Health",
+        "",
+        *block(data["health"]),
         "",
         FOOTER,
         "",
