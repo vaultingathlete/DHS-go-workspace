@@ -2,7 +2,7 @@
 type: moc
 status: active
 created: 2026-10-31
-updated: 2026-11-14
+updated: 2026-11-30
 lang: cs
 tags: [home]
 ---
@@ -82,6 +82,7 @@ Bakalářský seminář je v [[S5 - ZS 2027-28]], projekt v [[S6 - LS 2027-28]].
 - [[Agent brief]] — co od tebe potřebuju, než se dotknu souboru
 - [[Where we are]] — rozcestník stavu; přepisuje se na konci session
 - [[Dnes]] — dnešní přehled; přepisuje se každé ráno
+- [[Phone calendar]] — termíny a fokus bloky v telefonu
 - [[Lessons]] — co už jednou selhalo a proč
 
 ## Tento týden
