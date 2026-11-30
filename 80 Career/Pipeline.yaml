@@ -1,0 +1,28 @@
+# Jediný zdroj dat pro přihlášky a follow-upy.
+# Renderer: `python3 "90 Meta/tools/followups.py"` — tabulka v Applications.md
+# a řádky do denního přehledu.
+#
+# Pravidla:
+#   - id je stabilní a unikátní; nový záznam = nové id.
+#   - status je jeden z: target, applied, replied, interview, task, offer,
+#     accepted, rejected, ghosted, paused.
+#   - otevřený záznam (target/applied/replied/interview/task/offer) musí mít
+#     `due` a `next_action`; jinak se na něj zapomene.
+#   - accepted, rejected, ghosted a paused se už do přehledu nepočítají.
+#
+# Příklad záznamu (odkomentuj a uprav):
+#
+# entries:
+#   - id: 2026-11-30-bdo-audit
+#     company: BDO
+#     role: Audit Assistant
+#     source: jobs.cz
+#     applied: 2026-11-30
+#     status: applied
+#     next_action: "Zdvořilý follow-up, pokud do týdne nepřijde odpověď"
+#     due: 2026-12-07
+#     contact: "jméno nebo e-mail"
+#     note: "Odkaz na inzerát nebo zadání"
+
+updated: 2026-11-30
+entries: []

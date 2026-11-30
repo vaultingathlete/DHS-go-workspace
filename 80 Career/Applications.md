@@ -2,20 +2,26 @@
 type: career
 status: active
 created: 2026-10-31
-updated: 2026-10-31
+updated: 2026-11-30
 lang: cs
 tags: [career]
 ---
 
 # Applications
 
-Každá přihláška má řádek. Kdo si nevede přehled, hlásí se dvakrát na totéž a diví se tichu.
+Každá přihláška má záznam v `80 Career/Pipeline.yaml`. Kdo si nevede přehled, hlásí se dvakrát na totéž a diví se tichu.
 
 ## Pipeline
 
-| Firma | Role | Zdroj | Odesláno | Stav | Další krok | Poznámka |
+Zdroj je `80 Career/Pipeline.yaml`; tabulka se generuje. Needituj YAML, ne tabulku.
+
+<!-- generated:pipeline -->
+| Firma | Role | Stav | Odesláno | Další krok | Termín | Zdroj |
 |---|---|---|---|---|---|---|
-| | | | | | | |
+| — | — | — | — | — | — | — |
+
+*Z `80 Career/Pipeline.yaml` (aktualizováno 30. 11. 2026) · needituj uvnitř bloku, přepíše se*
+<!-- /generated:pipeline -->
 
 ## Fáze
 
