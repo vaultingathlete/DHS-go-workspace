@@ -5,9 +5,10 @@ Běží z timeru, ne z chatu — nespoléhá na to, že je otevřené GUI harnes
 
     1. git pull --rebase --autostash
     2. deadlines.py --check (a případná regenerace)
-    3. brief.py --publish  →  90 Meta/calendar/<datum>/ + 90 Meta/Dnes.md
-    4. Telegram do topicu „Denní přehled" z vygenerovaného brief.md
-    5. commit jen Dnes.md, calendar/<datum>/ a regenerované tabulky; push
+    3. followups.py --check/--render (tabulka přihlášek z Pipeline.yaml)
+    4. brief.py --publish  →  90 Meta/calendar/<datum>/ + 90 Meta/Dnes.md
+    5. Telegram do topicu „Denní přehled" z vygenerovaného brief.md
+    6. commit jen Dnes.md, calendar/<datum>/ a regenerované tabulky; push
 
     python3 "90 Meta/tools/dnes.py"          # naostro
     python3 "90 Meta/tools/dnes.py" --dry    # jen vypíše, co by poslal
@@ -42,7 +43,7 @@ TOPIC_CACHE = VAULT.parent / ".tools" / "cache" / "dnes-topic.json"
 SENT_CACHE = VAULT.parent / ".tools" / "cache" / "dnes-sent.json"
 TELEGRAM_CHAT = -1004396870904
 TOPIC_NAME = "Denní přehled"
-TELEGRAM_MAX_LINES = 18
+TELEGRAM_MAX_LINES = 32
 
 
 # ---------------------------------------------------------------- helpers
@@ -79,6 +80,8 @@ def telegram_blocks(day: date) -> list[tuple[str | None, list[str]]]:
     for line in brief_body(day).splitlines():
         text = line.strip()
         if not text:
+            continue
+        if text.startswith("<!--"):
             continue
         if text.startswith("## "):
             blocks.append((plain(text[3:]), []))
@@ -213,6 +216,15 @@ def render_deadlines() -> bool:
     return False
 
 
+def render_pipeline() -> bool:
+    """Applications.md je generovaná z Pipeline.yaml; držet blok v sync."""
+    check = run("python3", str(TOOLS / "followups.py"), "--check")
+    if check.returncode != 0:
+        run("python3", str(TOOLS / "followups.py"), "--render")
+        return True
+    return False
+
+
 def build_brief() -> str | None:
     made = run("python3", str(TOOLS / "brief.py"), "--publish")
     if made.returncode != 0:
@@ -239,10 +251,12 @@ def append_marker(text: str) -> None:
     NOTE.write_text(body + f"\n\n<!-- {text} -->\n", encoding="utf-8")
 
 
-def commit_and_push(day: date, rendered: bool) -> str | None:
+def commit_and_push(day: date, rendered: bool, pipeline: bool = False) -> str | None:
     paths = ["90 Meta/Dnes.md", f"90 Meta/calendar/{day.isoformat()}"]
     if rendered:
         paths += [str(p.relative_to(VAULT)) for p in RENDERED]
+    if pipeline:
+        paths.append("80 Career/Applications.md")
     run("git", "add", *paths)
     if run("git", "diff", "--cached", "--quiet").returncode == 0:
         return None
@@ -262,6 +276,7 @@ def main() -> int:
 
     error = None if dry else sync()
     rendered = False if dry else render_deadlines()
+    pipeline = False if dry else render_pipeline()
     brief_error = None if dry else build_brief()
 
     remote = telegram_text(day)
@@ -290,7 +305,7 @@ def main() -> int:
     if error:
         print(error, file=sys.stderr)
         return 1
-    git_error = commit_and_push(day, rendered)
+    git_error = commit_and_push(day, rendered, pipeline)
     if git_error:
         print(git_error, file=sys.stderr)
         return 1

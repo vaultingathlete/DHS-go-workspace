@@ -6,7 +6,8 @@
     "40 Research/Where we are - Research.md",
     "80 Career/Where we are - Career.md",
     "10 Semesters/S3 - ZS 2026-27.md",
-    "10 Semesters/MU S1 - ZS 2026-27.md"
+    "10 Semesters/MU S1 - ZS 2026-27.md",
+    "80 Career/Pipeline.yaml"
   ],
   "schedule": {
     "verified_through": "2026-12-18",
@@ -72,6 +73,7 @@
       "line": "- **MUNI** — zkouškové termíny nejsou vypsané (stav 13. 11.), zkontrolovat v prosinci."
     }
   ],
+  "followups": [],
   "today_tomorrow": [
     {
       "date": "2026-11-30",
@@ -90,22 +92,22 @@
     {
       "area": "courses",
       "label": "Kurzy",
-      "text": "Do úterý **17. 11. rešerše TIM_BK_003** — draft hotov ([[Rešerše - imerze a VR]]), doladit a vyexportovat PDF. Pak **18. 11. 08:20 ST**; první blok k jistotě = normální rozdělení + intervalové odhady (16 b); minimum 20 minut denně je záložní varianta."
+      "text": "Do úterý **17. 11. rešerše TIM_BK_003** — draft hotov ([[Rešerše - imerze a VR]]), doladit a vyexportovat PDF. Pak **18. 11. 08:20 ST**; první blok k jistotě = normální rozdělení + intervalové odhady (16 b); minimum 20 minut denně je záložní varianta. (stav k 16. 11., 14 dní)"
     },
     {
       "area": "writing",
       "label": "Texty",
-      "text": "Do 17. 11. doladit rešerši a vyexportovat PDF. Pak recenze — Crary je už zvolený, text do 2. 1. 2027."
+      "text": "Do 17. 11. doladit rešerši a vyexportovat PDF. Pak recenze — Crary je už zvolený, text do 2. 1. 2027. (stav k 16. 11., 14 dní)"
     },
     {
       "area": "research",
       "label": "Výzkum",
-      "text": "Nothing this semester. A topic idea goes into [[Topics]] as a single line — that is the whole job for now. The first real work is S5."
+      "text": "Nothing this semester. A topic idea goes into [[Topics]] as a single line — that is the whole job for now. The first real work is S5. (stav k 14. 11., 16 dní)"
     },
     {
       "area": "career",
       "label": "Kariéra",
-      "text": "Až po 18. 11. (ST test): vybrat 3–5 firem z [[Targets]] do shortlistu a jednu oslovit. Do té doby nic."
+      "text": "Po zkouškovém (leden 2027): vybrat 3–5 firem z [[Targets]], jednu oslovit a založit první záznam v `Pipeline.yaml`. Do té doby jen shortlist bez závazku."
     }
   ]
 }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Jednostránkový dashboard ze `90 Meta/Termíny.yaml` a stavových not.
+"""Jednostránkový dashboard ze `90 Meta/Termíny.yaml`, stavových not a Pipeline.yaml.
 
 Použití:
     python3 "90 Meta/tools/dashboard.py"              # zapíše ../school-dashboard.html
@@ -24,6 +24,8 @@ try:
     import yaml
 except ModuleNotFoundError:  # pragma: no cover
     sys.exit("Chybí PyYAML. Doinstaluj: python3 -m pip install pyyaml")
+
+import followups  # stejná složka; drží Pipeline.yaml
 
 VAULT = Path(__file__).resolve().parents[2]
 SOURCE = VAULT / "90 Meta" / "Termíny.yaml"
@@ -201,8 +203,13 @@ def build(today: date, live: bool = False) -> str:
             f'<li class="row blockrow"><div class="when"><span class="tag">{esc(label)}</span></div>'
             f'<div class="what">{inline(text)}</div><div class="meta"></div></li>'
         )
+    for text in followups.brief_lines(today, limit=3):
+        items.append(
+            '<li class="row blockrow"><div class="when"><span class="tag">Follow-up</span></div>'
+            f'<div class="what">{inline(text.removeprefix("- "))}</div><div class="meta"></div></li>'
+        )
     top_count = len(items)
-    top_visible = "".join(items[:4]) or '<li class="empty">Nic nehoří a nic nečeká.</li>'
+    top_visible = "".join(items[:4]) or '<li class="empty">Nic nehoří a žádný follow-up nečeká.</li>'
     hidden = items[4:]
     top_more = (
         f'<details class="more"><summary>a další {len(hidden)}</summary><ul>{"".join(hidden)}</ul></details>'

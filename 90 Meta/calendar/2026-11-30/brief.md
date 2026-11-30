@@ -16,6 +16,10 @@ tags: [meta, daily]
 - **EBC-ST** — rozpor termínu: UIS 18. 11. vs dálkaři 20. 11. Plán jede podle UIS, ověřit u Blaškové.
 - **MUNI** — zkouškové termíny nejsou vypsané (stav 13. 11.), zkontrolovat v prosinci.
 
+## Follow-upy
+
+Nic
+
 ## Rozvrh
 
 - **11.00–12.50** EBC-AZD — seminář, Q08 (J. Třináctý)
@@ -33,9 +37,9 @@ tags: [meta, daily]
 
 ## Další krok
 
-- **Kurzy:** Do úterý **17. 11. rešerše TIM_BK_003** — draft hotov ([[Rešerše - imerze a VR]]), doladit a vyexportovat PDF. Pak **18. 11. 08:20 ST**; první blok k jistotě = normální rozdělení + intervalové odhady (16 b); minimum 20 minut denně je záložní varianta.
-- **Texty:** Do 17. 11. doladit rešerši a vyexportovat PDF. Pak recenze — Crary je už zvolený, text do 2. 1. 2027.
-- **Výzkum:** Nothing this semester. A topic idea goes into [[Topics]] as a single line — that is the whole job for now. The first real work is S5.
-- **Kariéra:** Až po 18. 11. (ST test): vybrat 3–5 firem z [[Targets]] do shortlistu a jednu oslovit. Do té doby nic.
+- **Kurzy:** Do úterý **17. 11. rešerše TIM_BK_003** — draft hotov ([[Rešerše - imerze a VR]]), doladit a vyexportovat PDF. Pak **18. 11. 08:20 ST**; první blok k jistotě = normální rozdělení + intervalové odhady (16 b); minimum 20 minut denně je záložní varianta. (stav k 16. 11., 14 dní)
+- **Texty:** Do 17. 11. doladit rešerši a vyexportovat PDF. Pak recenze — Crary je už zvolený, text do 2. 1. 2027. (stav k 16. 11., 14 dní)
+- **Výzkum:** Nothing this semester. A topic idea goes into [[Topics]] as a single line — that is the whole job for now. The first real work is S5. (stav k 14. 11., 16 dní)
+- **Kariéra:** Po zkouškovém (leden 2027): vybrat 3–5 firem z [[Targets]], jednu oslovit a založit první záznam v `Pipeline.yaml`. Do té doby jen shortlist bez závazku.
 
 <!-- Přepisuje denní rutina každé ráno kolem 07:00. Neupravuj ručně — změny patří do Termíny.yaml nebo do stavových not. -->

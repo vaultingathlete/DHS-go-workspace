@@ -15,6 +15,7 @@ Odkud se bere:
       (výuka v pátek, jednou za měsíc)
     - `90 Meta/Rozvrh.yaml` — kdy ten rozvrh platí: semestr, svátky, reading week,
       jednorázové přesuny a do kdy je ověřený
+    - `80 Career/Pipeline.yaml` — otevřené přihlášky a follow-upy (viz followups.py)
 
 Co se zapíše:
     90 Meta/calendar/<YYYY-MM-DD>/data.json   — vstupy, ze kterých přehled vznikl
@@ -43,6 +44,7 @@ except ModuleNotFoundError:  # pragma: no cover
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from deadlines import as_date  # noqa: E402  (stejné hlášky a kontrola datumů)
+import followups  # noqa: E402  (stejná složka; drží Pipeline.yaml)
 
 VAULT = Path(__file__).resolve().parents[2]
 SOURCE = VAULT / "90 Meta" / "Termíny.yaml"
@@ -59,6 +61,7 @@ SEMESTER_NOTES = {
     "MU S1": VAULT / "10 Semesters" / "MU S1 - ZS 2026-27.md",
 }
 HOT_LIMIT = 5
+STALE_DAYS = 14
 
 # (oblast, popisek v přehledu, nota) — popisky drží pořadí z Where we are.
 AREAS = [
@@ -114,6 +117,20 @@ def sections(path: Path) -> dict[str, str]:
             out[current] = ""
         elif current:
             out[current] += line + "\n"
+    return out
+
+
+def frontmatter(path: Path) -> dict[str, str]:
+    """Jednoduché skalární klíče z frontmatteru stavové noty."""
+    text = path.read_text(encoding="utf-8")
+    if not text.startswith("---"):
+        return {}
+    head = text.partition("---")[2].partition("---")[0]
+    out: dict[str, str] = {}
+    for line in head.splitlines():
+        if ":" in line and not line.startswith((" ", "\t")):
+            key, value = line.split(":", 1)
+            out[key.strip()] = value.strip()
     return out
 
 
@@ -333,6 +350,8 @@ def collect(today: date) -> dict:
         if not path.exists():
             die(f"chybí stavová nota {path.relative_to(VAULT)}")
         found = sections(path)
+        meta = frontmatter(path)
+        verified = as_date(meta["verified"], str(path)) if meta.get("verified") else None
         for heading in WAITING_HEADINGS:
             waiting += [
                 {"area": area, "line": normalize_bullet(line, codes)}
@@ -342,6 +361,13 @@ def collect(today: date) -> dict:
         for heading in NEXT_HEADINGS:
             text = paragraph(found.get(heading, ""))
             if text:
+                if verified is None:
+                    text += " (bez data ověření)"
+                elif (today - verified).days >= STALE_DAYS:
+                    text += (
+                        f" (stav k {verified.day}. {verified.month}., "
+                        f"{(today - verified).days} dní)"
+                    )
                 next_steps.append({"area": area, "label": label, "text": text})
                 break
 
@@ -376,10 +402,12 @@ def collect(today: date) -> dict:
     return {
         "date": today.isoformat(),
         "sources": [str(path.relative_to(VAULT)) for _, _, path in AREAS]
-        + [str(path.relative_to(VAULT)) for path in SEMESTER_NOTES.values()],
+        + [str(path.relative_to(VAULT)) for path in SEMESTER_NOTES.values()]
+        + [str(followups.PIPELINE.relative_to(VAULT))],
         "schedule": schedule_for(today),
         "overdue": overdue,
         "waiting": waiting,
+        "followups": followups.brief_lines(today),
         "today_tomorrow": window(today, today + timedelta(days=2)),
         "week": window(today + timedelta(days=3), today + timedelta(days=9)),
         "next_steps": next_steps,
@@ -421,6 +449,10 @@ def render(data: dict, today: date, created: str) -> str:
         "## Hoří",
         "",
         *block(hot),
+        "",
+        "## Follow-upy",
+        "",
+        *block(data["followups"]),
         "",
         "## Rozvrh",
         "",
