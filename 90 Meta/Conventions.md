@@ -23,7 +23,7 @@ Short enough to actually follow. If a rule here stops making sense, change the r
 | `50 References` | one note per source, citation written once | course notes |
 | `60 Email` | triage log and reply drafts | sent mail |
 | `70 Attachments` | PDFs, images, syllabi, data files | anything that is also a note |
-| `80 Career` | CV, targets, applications, interviews, internship | coursework |
+| `80 Career` | CV, targets, application packs (`Applications/<company>_<role>/`), interviews, internship | coursework |
 | `90 Meta` | conventions, templates, agent brief, setup, session state, `calendar/` per-day briefs | coursework |
 | `95 Chats` | generated mirror of assistant conversations, readable on mobile | anything edited by hand — it is regenerated |
 | `99 Trash` | things being retired this month | permanent deletion |
@@ -66,6 +66,7 @@ Never `01.pdf`, `stáhnout (3).pdf`, `final_final.pdf`. A file whose name doesn'
 - Exam prep: `Z01 - Zkouška - Makroekonomie`
 - Readings: `Autor - Krátký název`
 - Email drafts: `2026-10-31 - Předmět`
+- Application packs: `Applications/bdo_audit-assistant/` — lowercase ASCII, hyphenated
 - Research notes: plain words, no date prefix unless the date is the point.
 
 No `final-final-v2`. If versions matter, a date does the job, and the old one goes to `99 Trash`.
