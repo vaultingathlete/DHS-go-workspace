@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import json
 import re
+import shutil
 import subprocess
 import sys
 import urllib.error
@@ -225,6 +226,17 @@ def render_pipeline() -> bool:
     return False
 
 
+def google_health() -> str | None:
+    """Upozorni, když Google Calendar token vypršel; jinak mlč."""
+    script = VAULT.parent / ".tools" / "gcal-health.mjs"
+    if not script.exists() or shutil.which("node") is None:
+        return None
+    check = run("node", str(script))
+    if check.returncode == 0:
+        return None
+    return "Google Calendar: token vypršel/odvolán — spusť `node .tools/gcal-auth.mjs`."
+
+
 def build_brief() -> str | None:
     made = run("python3", str(TOOLS / "brief.py"), "--publish")
     if made.returncode != 0:
@@ -278,8 +290,13 @@ def main() -> int:
     rendered = False if dry else render_deadlines()
     pipeline = False if dry else render_pipeline()
     brief_error = None if dry else build_brief()
+    health = None if dry else google_health()
+    if health and not dry:
+        append_marker(f"Telegram: {health}")
 
     remote = telegram_text(day)
+    if health:
+        remote = f"⚠️ {health}\n\n{remote}"
     send_error = None
     skipped = False
     if not dry:
