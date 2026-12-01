@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-01",
+  "sources": [
+    "20 Courses/Where we are - Courses.md",
+    "30 Writing/Where we are - Writing.md",
+    "40 Research/Where we are - Research.md",
+    "80 Career/Where we are - Career.md",
+    "10 Semesters/S3 - ZS 2026-27.md",
+    "10 Semesters/MU S1 - ZS 2026-27.md",
+    "80 Career/Pipeline.yaml"
+  ],
+  "schedule": {
+    "verified_through": "2026-12-18",
+    "verified_through_label": "18. 12.",
+    "verified": true,
+    "reason": "",
+    "blocks": [
+      {
+        "school": "PEF",
+        "time": "11.00–12.50",
+        "course": "EBC-ST",
+        "room": "Q01",
+        "teacher": "V. Blašková",
+        "start": 660,
+        "line": "- **11.00–12.50** EBC-ST — přednáška, Q01 (V. Blašková)"
+      },
+      {
+        "school": "PEF",
+        "time": "15.00–16.50",
+        "course": "EBC-ST",
+        "room": "Q36",
+        "teacher": "J. Šácha",
+        "start": 900,
+        "line": "- **15.00–16.50** EBC-ST — seminář, Q36 (J. Šácha)"
+      }
+    ],
+    "status": "standard"
+  },
+  "overdue": [],
+  "waiting": [
+    {
+      "area": "courses",
+      "line": "- **EBC-AZD** — opravný termín v UIS a odpověď Třináctého, jestli je jeden, nebo dva."
+    },
+    {
+      "area": "courses",
+      "line": "- **EBC-ST** — potvrzení rozsahu: oficiální rozpis 30 b končí intervalovými odhady a testování hypotéz v něm není."
+    },
+    {
+      "area": "courses",
+      "line": "- **EBC-ST** — rozpor termínu: UIS 18. 11. vs dálkaři 20. 11. Plán jede podle UIS, ověřit u Blaškové."
+    },
+    {
+      "area": "courses",
+      "line": "- **MUNI** — zkouškové termíny nejsou vypsané (stav 13. 11.), zkontrolovat v prosinci."
+    }
+  ],
+  "followups": [],
+  "health": [
+    "- ⚠️ **IS MENDELU** — session 17 dní stará · obnov session",
+    "- ⚠️ **OWA MENDELU** — soubor 14 dní starý · obnov přístup",
+    "- ✅ 11/13 v pořádku"
+  ],
+  "today_tomorrow": [],
+  "week": [
+    {
+      "date": "2026-12-07",
+      "course": "EBC-FU",
+      "line": "- **7.–13. 12.** EBC-FU — Zápočtový e-test — dobrovolný termín, počítá se do 3 pokusů"
+    }
+  ],
+  "next_steps": [
+    {
+      "area": "courses",
+      "label": "Kurzy",
+      "text": "Do úterý **17. 11. rešerše TIM_BK_003** — draft hotov ([[Rešerše - imerze a VR]]), doladit a vyexportovat PDF. Pak **18. 11. 08:20 ST**; první blok k jistotě = normální rozdělení + intervalové odhady (16 b); minimum 20 minut denně je záložní varianta. (stav k 16. 11., 15 dní)"
+    },
+    {
+      "area": "writing",
+      "label": "Texty",
+      "text": "Do 17. 11. doladit rešerši a vyexportovat PDF. Pak recenze — Crary je už zvolený, text do 2. 1. 2027. (stav k 16. 11., 15 dní)"
+    },
+    {
+      "area": "research",
+      "label": "Výzkum",
+      "text": "Nothing this semester. A topic idea goes into [[Topics]] as a single line — that is the whole job for now. The first real work is S5. (stav k 14. 11., 17 dní)"
+    },
+    {
+      "area": "career",
+      "label": "Kariéra",
+      "text": "Po zkouškovém (leden 2027): vybrat 3–5 firem z [[Targets]], jednu oslovit a založit první záznam v `Pipeline.yaml`. Do té doby jen shortlist bez závazku."
+    }
+  ]
+}
