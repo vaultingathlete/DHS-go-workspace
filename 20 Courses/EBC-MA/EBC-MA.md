@@ -140,6 +140,7 @@ Vše v `70 Attachments/EBC-MA/`.
 - [[Přehled témat - Makroekonomie 1]] — všech 12 okruhů: jádro, vzorce, past (mapa kurzu)
 - [[Vzorce - Makroekonomie 1]] — všechny vzorce kurzu: vzorec, co znamená, past
 - [[Písemka 1 - patnáctiminutový drill]] — 15minutový drill k 1. písemce
+- [[MA - Značky a zkratky]] — co znamená U, E, EA, Q, M, T a spol.; kde se písmena bijí
 - [[Reading week - co umět]] — co z reading weeku padne na písemku a co až na seminář
 
 **Videa a podcasty**
