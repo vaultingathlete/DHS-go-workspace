@@ -26,14 +26,14 @@ tags: [home]
 | 14.–20. 12. (13. týden) | Závěrečný test — 50 otázek, 40 min | [[EBA-OA]] |
 | 14.–20. 12. (13. týden) | **2. zápočtová písemka** — v semináři | [[EBC-MA]] |
 | 14.–20. 12. (13. týden) | **Projekt** — 20 b, min. 10, odevzdání | [[EBC-AZD]] |
+| 17. 12. | **Zkouška** — 10:00, N51 (FF, UHV), výhradně řádný termín | [[TIM_BK_001]] |
 | 18. a 21. 12. | Předtermíny zkoušky | [[EBC-FU]] |
 | 20. 12. | **Téma proseminární práce** + návrh literatury | [[TIM_BK_003]] |
 | 2. 1. | **Finální recenze** — 5 000 znaků ±10 %, struktura záhlaví → kontext → teze → kritická evaluace | [[SUSK_01]] |
 | 1. týden ledna 2027 | Opravná zápočtová písemka (přístup od 10 b z průběžných) | [[EBC-MA]] |
 | 1.–3. týden ledna 2027 | Opravné termíny zápočtu, 2 pokusy | [[EBC-DS]] |
-| 7.–11. 1. 2027 | Poslední 2 opravné termíny zápočtu | [[EBC-FU]] |
 
-*Z `90 Meta/Termíny.yaml` (aktualizováno 14. 11. 2026) · needituj uvnitř bloku, přepíše se*
+*Z `90 Meta/Termíny.yaml` (aktualizováno 2. 12. 2026) · needituj uvnitř bloku, přepíše se*
 <!-- /generated:deadlines -->
 
 Celý semestr včetně týdenního rozvrhu: [[S3 - ZS 2026-27]].

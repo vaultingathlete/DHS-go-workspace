@@ -3,8 +3,8 @@ type: state
 area: courses
 status: active
 created: 2026-11-14
-updated: 2026-11-16
-verified: 2026-11-16
+updated: 2026-12-02
+verified: 2026-12-02
 lang: cs
 tags: [meta, state]
 ---
@@ -23,14 +23,14 @@ Stav práce v předmětech, ne úložiště termínů. Body, kredity a oficiáln
 | [[EBC-AZD]] | průběžný test 9. 11. propadl, čeká se na opravný; projekt 20 b | 14.–20. 12. | [[EBC-AZD]] |
 | [[EBC-MA]] | 1. písemka 9 b; do 30 chybí 21; 2. písemka, okruhy 6–12 | 16. 12. | [[Přehled témat - Makroekonomie 1]] · [[Grades and points - where to look]] |
 | [[EBC-DS]], [[EBC-FU]], [[EBA-OA]] | materiály z IS hotové, nic otevřeného do prosince | prosinec | [[EBC-DS]] · [[EBC-FU]] · [[EBA-OA]] |
-| MUNI | SUSK_01 titul odeslán 15. 11.; TIM_BK_003 rešerše — draft hotov 16. 11. | 17. 11. | [[Rešerše - imerze a VR]] · [[MU S1 - ZS 2026-27]] |
+| [[TIM_BK_001]] | zkouška přihlášena (řádný termín) | **17. 12. 10:00** | [[MU S1 - ZS 2026-27]] |
 
 ## Čeká na
 
 - **AZD** — opravný termín v UIS a odpověď Třináctého, jestli je jeden, nebo dva.
 - **ST** — potvrzení rozsahu: oficiální rozpis 30 b končí intervalovými odhady a testování hypotéz v něm není.
 - **ST** — rozpor termínu: UIS 18. 11. vs dálkaři 20. 11. Plán jede podle UIS, ověřit u Blaškové.
-- **MUNI** — zkouškové termíny nejsou vypsané (stav 13. 11.), zkontrolovat v prosinci.
+- **MUNI** — ostatní zkouškové termíny (PHK0001, SUSK_01, SUSK_04, TIM_BK_003) zatím v IS nevypsané.
 
 ## Další krok
 

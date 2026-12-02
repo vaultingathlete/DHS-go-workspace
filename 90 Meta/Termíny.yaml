@@ -9,7 +9,7 @@
 # what        text řádku; Markdown je povolený, ale celý string musí být v uvozovkách
 # course      kód předmětu, renderer z něj udělá [[odkaz]]
 # status      stav jen pro semestrální tabulku
-updated: 2026-11-14
+updated: 2026-12-02
 semester_start: 2026-09-21
 
 events:
@@ -145,6 +145,12 @@ events:
     date: 2026-11-17
     what: "**Rešerše** — 2–3 NS, min. 3 zdroje, komentář, PDF"
     course: TIM_BK_003
+
+  - semester: MU S1
+    date: 2026-12-17
+    what: "**Zkouška** — 10:00, N51 (FF, UHV), výhradně řádný termín"
+    course: TIM_BK_001
+    status: "přihlášeno 2. 12."
 
   - semester: MU S1
     date: 2026-12-20
