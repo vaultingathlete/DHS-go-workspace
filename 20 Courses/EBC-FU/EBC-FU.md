@@ -55,6 +55,8 @@ Podle [[FU - A - Pokyny k výuce a ukončení.pdf]] pro ZS 2026/27.
 - Obsah: účtování agend ze cvičení přes předkontace. **Není tam** časové rozlišení, uzávěrka ani závěrka.
 
 **Zkouška** — písemka, 50 min, minimum 60 %, max. 80 b. Váha 80 %.
+
+Plán učení a tahák k e-testu: [[EBC-FU - plán učení]].
 - Předtermíny **18. a 21. 12. 2026**.
 - Všechna odpřednášená témata a odcvičené agendy; příklady i teorie, ověřování tvrzení, slovní úlohy.
 
