@@ -82,7 +82,8 @@ Tři bloky, které tvoří 16 z 28 hodin cvičení, rozhodují: **základy → z
 
 - [[EBC-FU]] — parametry předmětu a známkování
 - `70 Attachments/EBC-FU/` — P01–P08, účtový rozvrh, pokyny
-- [[FU - A - Účtový rozvrh.pdf]] — na e-test je povolený **nepopsaný** rozvrh se zvýrazněnými účty
+- [[FU - A - Účtový rozvrh.pdf]] — originál, na e-test je povolený **nepopsaný** rozvrh se zvýrazněnými účty
+- [[FU - A - Účtový rozvrh - tisk A4 (zvýrazněný).pdf]] — přepis na 2 strany A4 se zvýrazněnými účty podle legendy výše (na tisk a učení)
 
 ## Povolený tahák = jen zvýrazněný účtový rozvrh
 
