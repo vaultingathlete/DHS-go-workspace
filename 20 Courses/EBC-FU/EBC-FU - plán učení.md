@@ -83,3 +83,25 @@ Tři bloky, které tvoří 16 z 28 hodin cvičení, rozhodují: **základy → z
 - [[EBC-FU]] — parametry předmětu a známkování
 - `70 Attachments/EBC-FU/` — P01–P08, účtový rozvrh, pokyny
 - [[FU - A - Účtový rozvrh.pdf]] — na e-test je povolený **nepopsaný** rozvrh se zvýrazněnými účty
+
+## Povolený tahák = jen zvýrazněný účtový rozvrh
+
+Z [[FU - A - Pokyny k výuce a ukončení.pdf]]: *„Povolené pomůcky: jednoduchá kalkulačka, nepopsaný účtový rozvrh (zvýraznění účtů je povoleno), psací potřeby."* Platí stejně pro e-test i zkoušku.
+
+**Není povoleno:** vpisky, lepíky, vlastní přehledy, tištěné taháky, telefon. „Nepopsaný" znamená bez textu — zvýrazňovač je jediná legální anotace.
+
+Takže jediný tahák, který si můžeš vzít, je **tvůj distribuovaný rozvrh se zvýrazněnými účty**. Nemá smysl zvýraznit všechno; chce to 5 barev a jen účty, které u testu reálně použiješ (oko je musí najít do 2 s).
+
+### Legenda zvýraznění
+
+| Barva | Agenda | Účty |
+|---|---|---|
+| žlutá | zásoby | 111, 112, 119, 121, 123, 131, 132, 139, 151 |
+| zelená | dlouhodobý majetek | 021, 022, 042, 081, 082, 551, 541, 543, 549 |
+| růžová | DPH a daně | 343, 349, 341, 342, 314, 324 |
+| modrá | peníze, odběratelé, dodavatelé, mzdy | 211, 221, 261, 311, 321, 331, 336, 521, 524 |
+| oranžová | kapitál, úvěry, rezervy, výnosy | 411, 412, 421, 428, 431, 461, 562, 353, 391, 552, 554, 601, 602, 604, 641, 648 |
+
+Doplňkové (jen podtrhnout): 389, 335, 378, 501, 504, 518.
+
+**Tip:** u zkoušky je stejný rozvrh povolený, takže se zvýrazněním pracuj už při učení — ať ho máš v ruce sladěný s hlavou.
