@@ -69,7 +69,9 @@ Plán učení a tahák k e-testu: [[EBC-FU - plán učení]].
 | 60–67 | E |
 | < 60 | F |
 
-**Pomůcky:** jednoduchá kalkulačka, nepopsaný účtový rozvrh (zvýraznění účtů je povolené), psací potřeby, průkaz. Kdo je nemá, pracuje bez nich. Na e-test se chodí 10 minut předem — pozdní příchod je „nedostavil se".
+**Na cvičení:** distribuovaný účtový rozvrh, kalkulačku, psací potřeby a učebnici FORMANOVÁ, L.; ANDRLÍK, B. *Účetnictví v příkladech: řešené a procvičovací úlohy*. CERM 2026, 112 s., ISBN 978-80-7623-159-7 — bez ní se na cvičení nedají počítat typové příklady. (Zdroj: [[FU - A - Pokyny k výuce a ukončení.pdf]].)
+
+**Pomůcky u e-testu:** jednoduchá kalkulačka, nepopsaný účtový rozvrh (zvýraznění účtů je povolené), psací potřeby, průkaz. Kdo je nemá, pracuje bez nich. Na e-test se chodí 10 minut předem — pozdní příchod je „nedostavil se".
 
 ## Přednášky
 
