@@ -30,6 +30,8 @@ tags: [exam-prep, drill]
 | út 15. 12. | jen vzorce a pasti, 30 min; spát | [[Vzorce - Makroekonomie 1]] |
 | st 16. 12. | **písemka** | — |
 
+Tisková verze: [[MA - Písemka 2 - drill (tisk).pdf]] — 2 strany A4 (zadání s místem na výpočty, řešení + plán).
+
 ## Drill — 10 příkladů (bez koukání na řešení)
 
 1) **Trh práce.** Obyvatel 10 900 555; 15–64 let 6 935 475; zaměstnaní 5 064 904; nezaměstnaní 137 489. Spočítej míru nezaměstnanosti, míru ekonomické aktivity a míru zaměstnanosti (vztaženo k 15–64).
