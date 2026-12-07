@@ -1,0 +1,3462 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "df70bc90",
+   "metadata": {},
+   "source": [
+    "# Cvičení: analýza dotazníku spokojenosti zákazníků v pandas\n",
+    "\n",
+    "**Automatické zpracování dat · PEF MENDELU**\n",
+    "\n",
+    "## Situace\n",
+    "Fiktivní internetový obchod s kancelářskými potřebami provedl na podzim 2026 dotazník spokojenosti zákazníků. Odpovědělo **640 respondentů** z osmi měst. Vy jste datový analytik a vedení firmy se ptá: **Jak jsou zákazníci spokojení? Liší se města? Co spokojenost ovlivňuje?**\n",
+    "\n",
+    "Cílem cvičení je projít celý postup práce s tabulkou v knihovně **pandas**: načtení, kontrola a čištění, nové sloupce, filtry, statistiky, souhrny podle skupin, kontingenční tabulky a korelace, zpracování textových odpovědí a spojování tabulek (`merge`). Data jsou vymyšlená, ale mají v sobě skutečné vztahy, které můžete najít.\n",
+    "\n",
+    "## Jak se cvičení pracuje\n",
+    "Každý úkol má stejnou stavbu:\n",
+    "1. **Co se po vás chce** a **Kontrola** (hodnoty, které by měly vyjít).\n",
+    "2. Prázdná buňka pro váš kód. Kód napíšete **s pomocí AI** (viz níže).\n",
+    "3. **Nápověda** (rozbalovací blok) s ukázkou řešení. Otevřete ji až po vlastním pokusu a porovnejte.\n",
+    "\n",
+    "### Práce s AI krok za krokem\n",
+    "1. Úkol si přečtěte a vlastními slovy řekněte, co se má spočítat.\n",
+    "2. Požádejte AI o kód. Dobrý prompt obsahuje **kontext** (co je `df`), **zadání** a **formát odpovědi**:\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6b43d9b2",
+   "metadata": {},
+   "source": [
+    "```text\n",
+    "Pracuji v Jupyter Notebooku s pandas. Mám DataFrame df z dotazníku spokojenosti.\n",
+    "Sloupce a typy: <vložte výstup df.dtypes>\n",
+    "Prvních pár řádků: <vložte výstup df.head()>\n",
+    "\n",
+    "Úkol: <vložte zadání úkolu>\n",
+    "\n",
+    "Napiš krátký kód v pandas bez cyklu přes řádky a každý řádek stručně okomentuj.\n",
+    "```"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "e74da59d",
+   "metadata": {},
+   "source": [
+    "3. Kód spusťte a porovnejte s **Kontrolou**. Pokud nesouhlasí, AI napište, co vám vyšlo a co jste čekali, nebo vložte chybovou hlášku, a zeptejte se, **proč** se to stalo.\n",
+    "4. Kód musíte **rozumět**: požádejte AI, ať ho vysvětlí po částech, a ověřte si to v dokumentaci pandas.\n",
+    "5. U některých úkolů je **otázka k zamyšlení**. Odpověď napište vlastními slovy do připravené buňky.\n",
+    "6. Na konci vyplňte **poznámku k AI** (co AI napsala špatně, co jste opravili). Využijete ji při prohlášení o použití AI v projektu.\n",
+    "\n",
+    "> Pozor: výsledek, který AI vrátí a který nikdo neověřil, nemá žádnou hodnotu. Vždy porovnejte s kontrolními hodnotami a udělejte si vlastní úsudek, jestli dává smysl.\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "53ddb5ad",
+   "metadata": {},
+   "source": [
+    "## Datový slovník\n",
+    "Soubor `dotaznik_spokojenost.csv` (oddělovač středník, desetinná čárka, kódování UTF-8). Jeden řádek = jeden respondent.\n",
+    "\n",
+    "| Sloupec | Význam | Typ |\n",
+    "|---|---|---|\n",
+    "| `id_respondenta` | identifikátor | celé číslo |\n",
+    "| `datum_vyplneni` | kdy dotazník vyplnil | datum (formát den.měsíc.rok) |\n",
+    "| `pohlavi` | Žena, Muž, Neuvedeno | text |\n",
+    "| `rok_narozeni` | rok narození | celé číslo |\n",
+    "| `mesto`, `kraj` | bydliště | text |\n",
+    "| `frekvence_nakupu` | jak často nakupuje (méně často, čtvrtletně, měsíčně, několikrát měsíčně) | text |\n",
+    "| `pocet_objednavek_12m` | počet objednávek za posledních 12 měsíců | celé číslo |\n",
+    "| `celkem_zaplaceno_12m` | celková částka zaplacená za posledních 12 měsíců v Kč | desetinné číslo |\n",
+    "| `zpusob_doruceni` | nejčastější způsob doručení | text |\n",
+    "| `pocet_reklamaci_12m` | počet reklamací za 12 měsíců | celé číslo |\n",
+    "| `spok_doruceni`, `spok_cena`, `spok_podpora` | spokojenost s doručením, cenou a podporou, škála 1 (velmi nespokojen/a) až 5 (velmi spokojen/a) | celé číslo |\n",
+    "| `spok_celkova` | celková spokojenost, škála 1 až 5 | celé číslo |\n",
+    "| `doporuceni_0_10` | „Jak pravděpodobně nás doporučíte známému?“ (0 vůbec, 10 určitě) | celé číslo |\n",
+    "| `kategorie_nakupu` | výběr více možností: které kategorie zboží respondent nakupuje (např. `Papír, Archivace`) | text |\n",
+    "| `konkurence` | otevřená otázka: další e-shopy, kde nakupuje (názvy oddělené čárkou) | text |\n",
+    "| `komentar` | volný komentář | text |\n",
+    "\n",
+    "Sloupec `spok_podpora` je prázdný u respondentů, kteří podporu nekontaktovali. Poslední tři sloupce (`kategorie_nakupu`, `konkurence`, `komentar`) jsou textové odpovědi, které se zpracovávají v krocích 10 až 13; zpracujeme je v krocích 10 až 13. Chybějící `konkurence` a `komentar` znamenají, že respondent neodpověděl.\n",
+    "\n",
+    "## Základní pojmy\n",
+    "- **DataFrame**: tabulka v paměti programu (řádky a sloupce). **Series**: jeden sloupec tabulky.\n",
+    "- **Výraz**: předpis pro zjištění hodnoty, složený z operandů (hodnoty, sloupce) a operátorů. Například `df[\"pocet_objednavek_12m\"] * 2`.\n",
+    "- **Podmínka**: výraz, jehož výsledkem je pravda (`True`) nebo nepravda (`False`), například `df[\"mesto\"] == \"Praha\"`.\n",
+    "- **NaN** (not a number): označení chybějící hodnoty.\n",
+    "- **Agregace**: shrnutí mnoha hodnot jednou (součet, průměr, počet).\n"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "d0e0e1a2",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "import pandas as pd\n",
+    "\n",
+    "pd.set_option(\"display.max_columns\", 30)   # zobrazit všechny sloupce\n",
+    "pd.set_option(\"display.width\", 140)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "cc6e480f",
+   "metadata": {},
+   "source": [
+    "> **Soubor s daty.** Pokud pracujete lokálně, uložte `dotaznik_spokojenost.csv` do stejné složky jako notebook. V Google Colab ho nahrajte přes panel **Soubory** (ikona složky vlevo). Správné umístění ověříte buňkou níže: musí vypsat `True`."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "ef1063d4",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "from pathlib import Path\n",
+    "\n",
+    "print(Path(\"dotaznik_spokojenost.csv\").exists())"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "629fa9fc",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 1: Načtení dat ze souboru\n",
+    "CSV (comma-separated values, hodnoty oddělené oddělovačem) je textový soubor s tabulkou. Funkce `pd.read_csv` ho načte do **DataFrame**. U našeho souboru musíme říct, jaký je oddělovač sloupců (`sep`), jaký je desetinný znak (`decimal`) a které sloupce jsou datum (`parse_dates`, `dayfirst=True` znamená, že v datu je nejdřív den)."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "b3664db9",
+   "metadata": {},
+   "source": [
+    "### Úkol 1.1: Načtení souboru\n",
+    "\n",
+    "**Co se po vás chce.** Načtěte soubor `dotaznik_spokojenost.csv` do proměnné `df`. Dbejte na oddělovač, desetinnou čárku a převeďte sloupec `datum_vyplneni` na datum. Vypište rozměry tabulky.\n",
+    "\n",
+    "**Kontrola.** `df.shape` vypíše `(643, 19)`, tedy 643 řádků a 19 sloupců. Sloupec `datum_vyplneni` má typ `datetime64`."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "82139e84",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "31253916",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "df = pd.read_csv(\"dotaznik_spokojenost.csv\", sep=\";\", decimal=\",\",\n",
+    "                 parse_dates=[\"datum_vyplneni\"], dayfirst=True)\n",
+    "df.shape\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `sep=\";\"` říká, že sloupce jsou oddělené středníkem, `decimal=\",\"` že desetinný znak je čárka. Bez těchto parametrů by se celý řádek načetl do jednoho sloupce.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "05da46de",
+   "metadata": {},
+   "source": [
+    "### Co je DataFrame\n",
+    "**DataFrame** je tabulka, ve které je **řádek** jeden záznam (zde respondent) a **sloupec** jedna vlastnost (zde jedna otázka dotazníku). Každý řádek má **index** (popisek řádku, výchozí je číslování od 0). Jeden sloupec vybraný z tabulky je **Series**. Vyzkoušejte si to na malém příkladu:"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "370e1cfb",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "mini = pd.DataFrame({\n",
+    "    \"jmeno\": [\"Eva\", \"Petr\", \"Jana\"],\n",
+    "    \"mesto\": [\"Brno\", \"Praha\", \"Brno\"],\n",
+    "    \"spokojenost\": [5, 3, 4],\n",
+    "})\n",
+    "mini"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "0e5460c6",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "print(mini.shape)            # (počet řádků, počet sloupců)\n",
+    "print(list(mini.columns))    # názvy sloupců\n",
+    "print(list(mini.index))      # index: popisky řádků\n",
+    "print(type(mini[\"mesto\"]))   # jeden sloupec je Series\n",
+    "print(mini[\"spokojenost\"].mean())   # výpočet nad celým sloupcem najednou"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "9c0ce9a6",
+   "metadata": {},
+   "source": [
+    "### Úkol 1.2: První prohlídka dat\n",
+    "\n",
+    "**Co se po vás chce.** Prohlédněte si data pomocí `head()`, `info()` a `describe()`. Zjistěte: (a) kolik je respondentů a sloupců, (b) které sloupce mají chybějící hodnoty a kolik, (c) jaký typ má `rok_narozeni` a proč to není celé číslo.\n",
+    "\n",
+    "**Kontrola.** (a) 643 respondentů a 19 sloupců; (b) chybí `rok_narozeni` (8), `celkem_zaplaceno_12m` (3), `spok_podpora` (367) a textové `konkurence` (165) a `komentar` (378); (c) `rok_narozeni` je `float64` (desetinné číslo), protože sloupec s chybějícími hodnotami nelze uložit jako celé číslo."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "1202d8d9",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "8ba4affa",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "df.head()\n",
+    "df.info()\n",
+    "df.describe()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `info()` ukáže typ každého sloupce a počet neprázdných hodnot. Chybějící hodnota (NaN) je v pandas desetinné číslo, proto se sloupec s prázdnými místy převede na `float64`. Text se může zobrazit jako `object` nebo `str` podle verze pandas.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "7025c4e5",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 2: Kontrola kvality dat\n",
+    "Než začneme počítat, ověříme, že data neobsahují chyby, které by zkreslily výsledek: duplicitní řádky, nepravděpodobné hodnoty a chybějící údaje."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "915d7a42",
+   "metadata": {},
+   "source": [
+    "### Úkol 2.1: Duplicity\n",
+    "\n",
+    "**Co se po vás chce.** Zjistěte, kolik řádků je v tabulce duplicitních (shodných ve všech sloupcích), odstraňte je a vypište nový počet řádků.\n",
+    "\n",
+    "**Kontrola.** Duplicitních řádků je **3**, po odstranění zůstane **640** řádků."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "a8cfe34f",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "325c2151",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "print(df.duplicated().sum())\n",
+    "df = df.drop_duplicates()\n",
+    "print(len(df))\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `duplicated()` označí druhý a každý další výskyt shodného řádku hodnotou `True`, `sum()` spočítá `True`. `drop_duplicates()` takové řádky vyřadí.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "04e76afd",
+   "metadata": {},
+   "source": [
+    "### Úkol 2.2: Nepravděpodobné roky narození\n",
+    "\n",
+    "**Co se po vás chce.** Dotazník je určen dospělým (18 až 95 let). V roce 2026 to odpovídá narození v letech 1931 až 2008. Najděte respondenty s rokem narození mimo tento rozsah (chybějící hodnoty nepočítejte) a tyto hodnoty nahraďte chybějící hodnotou (NaN).\n",
+    "\n",
+    "**Kontrola.** Nalezeni jsou **3** respondenti (roky 1899, 2019 a 2021). Po opravě má `rok_narozeni` celkem **11** chybějících hodnot."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "d73443e2",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "1740e773",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "neplatne = df[\"rok_narozeni\"].notna() & ~df[\"rok_narozeni\"].between(1931, 2008)\n",
+    "print(df.loc[neplatne, [\"id_respondenta\", \"rok_narozeni\"]])\n",
+    "df[\"rok_narozeni\"] = df[\"rok_narozeni\"].where(df[\"rok_narozeni\"].between(1931, 2008))\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `between(a, b)` vrací `True` pro hodnoty v intervalu včetně krajních. `~` obrací pravdu a nepravdu, `&` znamená „a zároveň“. `where(podmínka)` ponechá hodnoty, pro které platí podmínka, a ostatní nahradí NaN.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a9ba0094",
+   "metadata": {},
+   "source": [
+    "### Úkol 2.3: Podíl chybějících hodnot\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte přehled sloupců, ve kterých něco chybí, a u každého uveďte podíl chybějících hodnot v procentech (zaokrouhlený na 1 desetinné místo). Zamyslete se, zda je chybění u `spok_podpora` chyba v datech.\n",
+    "\n",
+    "**Kontrola.** Podíly: `rok_narozeni` 1,7 %, `celkem_zaplaceno_12m` 0,5 %, `spok_podpora` 57,0 %, `konkurence` 25,8 %, `komentar` 58,9 %.\n",
+    "\n",
+    "**Otázka k zamyšlení.** Proč chybí u `spok_podpora` tolik hodnot a proč je špatný nápad je nahradit nulou?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "e030ea90",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "4e0bf185",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "chybi = df.isna().sum()\n",
+    "chybi = chybi[chybi > 0]\n",
+    "(chybi / len(df) * 100).round(1)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `df.isna()` vrátí tabulku `True`/`False`, `sum()` sečte `True` po sloupcích. **Co z toho plyne.** `spok_podpora` nechybí chybou: respondent, který podporu nekontaktoval, nemá co hodnotit. Takové hodnoty nedoplňujeme, protože by zkreslily průměr.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "af2a52c8",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "cef20061",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 3: Nové sloupce\n",
+    "Nový sloupec vytvoříme **výrazem** nad existujícími sloupci: `df[\"novy\"] = výraz`. Výraz se vyhodnotí **pro všechny řádky najednou**, cyklus psát nemusíme. Chybějící hodnota ve vstupu dá chybějící hodnotu ve výsledku."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "7883a2d8",
+   "metadata": {},
+   "source": [
+    "### Úkol 3.1: Věk respondenta\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte sloupec `vek` jako rozdíl roku 2026 a `rok_narozeni`. Vypište průměrný věk zaokrouhlený na 1 desetinné místo.\n",
+    "\n",
+    "**Kontrola.** Průměrný věk je **39,9** let (nejmladší 18, nejstarší 80)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "eb628d58",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "7a71361a",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "df[\"vek\"] = 2026 - df[\"rok_narozeni\"]\n",
+    "df[\"vek\"].mean().round(1)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Výraz `2026 - df[\"rok_narozeni\"]` odečte číslo od každé hodnoty sloupce. Průměr `mean()` ignoruje chybějící hodnoty.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6a560fd4",
+   "metadata": {},
+   "source": [
+    "### Úkol 3.2: Věkové skupiny\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte sloupec `vekova_skupina` s kategoriemi `18–29`, `30–44`, `45–59` a `60+` pomocí funkce `pd.cut`. Vypište počet respondentů v každé skupině.\n",
+    "\n",
+    "**Kontrola.** Počty: `18–29`: 140, `30–44`: 270, `45–59`: 177, `60+`: 42 (celkem 629, respondenti bez věku zůstanou mimo)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "ec2c3adb",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "cadea982",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "df[\"vekova_skupina\"] = pd.cut(df[\"vek\"], bins=[17, 29, 44, 59, 120],\n",
+    "                              labels=[\"18–29\", \"30–44\", \"45–59\", \"60+\"])\n",
+    "df[\"vekova_skupina\"].value_counts().sort_index()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `pd.cut` rozdělí čísla do intervalů zadaných hranicemi `bins`. Interval je zleva otevřený a zprava uzavřený, proto jsou hranice 17, 29, 44, 59.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "977fc110",
+   "metadata": {},
+   "source": [
+    "### Úkol 3.3: Vlastní funkce: pojmenování věkové skupiny\n",
+    "\n",
+    "**Co se po vás chce.** Napište **funkci** `pojmenuj_vekovou_skupinu(vek)`, která pro jeden věk vrátí název skupiny: `děti` (do 17 let), `mladí` (18 až 29), `nižší produktivní věk` (30 až 44), `vyšší produktivní věk` (45 až 64) a `senioři` (65 a více). Pro chybějící věk vrátí `None`. Funkci pak použijte pro vytvoření nového sloupce `vekova_kategorie` a vypište počty respondentů v jednotlivých kategoriích. Funkci vyzkoušejte nejdřív na několika hodnotách, např. 12, 25, 40, 50 a 70.\n",
+    "\n",
+    "**Kontrola.** Počty: `nižší produktivní věk`: 270, `vyšší produktivní věk`: 200, `mladí`: 140, `senioři`: 19 (celkem 629). Kategorie `děti` je prázdná, protože dotazník vyplňovali jen dospělí (18+); funkce ji přesto musí umět vrátit.\n",
+    "\n",
+    "**Otázka k zamyšlení.** Kdy je výhodnější použít vlastní funkci s `apply` a kdy `pd.cut`? Co by se stalo, kdyby funkce nekontrolovala chybějící věk?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "0bb3da68",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "d28b4123",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "def pojmenuj_vekovou_skupinu(vek):\n",
+    "    \"\"\"Vrátí název věkové skupiny pro jeden věk (celé číslo) nebo None, pokud věk chybí.\"\"\"\n",
+    "    if pd.isna(vek):\n",
+    "        return None\n",
+    "    if vek < 18:\n",
+    "        return \"děti\"\n",
+    "    elif vek < 30:\n",
+    "        return \"mladí\"\n",
+    "    elif vek < 45:\n",
+    "        return \"nižší produktivní věk\"\n",
+    "    elif vek < 65:\n",
+    "        return \"vyšší produktivní věk\"\n",
+    "    else:\n",
+    "        return \"senioři\"\n",
+    "\n",
+    "print([pojmenuj_vekovou_skupinu(v) for v in [12, 25, 40, 50, 70]])\n",
+    "df[\"vekova_kategorie\"] = df[\"vek\"].apply(pojmenuj_vekovou_skupinu)\n",
+    "df[\"vekova_kategorie\"].value_counts()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** **Funkce** je pojmenovaný blok kódu, který přijme vstup (parametr `vek`) a pomocí `return` vrátí výsledek. Podmínky `if/elif/else` se vyhodnocují shora dolů a platí první splněná, proto stačí u každé skupiny kontrolovat jen horní hranici. Metoda `apply` zavolá funkci **postupně pro každou hodnotu sloupce** a z výsledků složí nový sloupec. Stejný výsledek dá i `pd.cut` z úkolu 3.2; funkce je ale srozumitelnější, když jsou pravidla složitější než pouhé intervaly, a použijete ji i mimo pandas. Pozor: `apply` volá funkci pro každý řádek zvlášť, takže u velmi velkých tabulek je pomalejší než `pd.cut`.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "1321482e",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "ddc2fd2f",
+   "metadata": {},
+   "source": [
+    "### Úkol 3.4: Průměrná hodnota objednávky\n",
+    "\n",
+    "**Co se po vás chce.** V datech je celková částka zaplacená za 12 měsíců (`celkem_zaplaceno_12m`) a počet objednávek (`pocet_objednavek_12m`), ale ne hodnota jedné objednávky. Vytvořte nový sloupec `prum_hodnota_objednavky` jako **celková částka dělená počtem objednávek**. Vypište základní statistiky nového sloupce (`describe`, zaokrouhlené na 2 desetinná místa).\n",
+    "\n",
+    "**Kontrola.** Průměrná hodnota objednávky je **1 014,25 Kč**, medián **944,53 Kč**. Sloupec má **637** neprázdných hodnot (chybí tam, kde chybí `celkem_zaplaceno_12m`)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "e418546d",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "f42c6ebe",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "df[\"prum_hodnota_objednavky\"] = df[\"celkem_zaplaceno_12m\"] / df[\"pocet_objednavek_12m\"]\n",
+    "df[\"prum_hodnota_objednavky\"].describe().round(2)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Dělení dvou sloupců se provede řádek po řádku: každému respondentovi se vydělí jeho celková částka jeho počtem objednávek. Kde je jeden ze vstupů chybějící, je chybějící i výsledek. Nulou se dělit nemusíme, protože každý respondent má aspoň jednu objednávku.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "4ec4796d",
+   "metadata": {},
+   "source": [
+    "### Úkol 3.5: Průměr z dílčích spokojeností\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte sloupec `spok_dilci` jako průměr tří dílčích spokojeností (`spok_doruceni`, `spok_cena`, `spok_podpora`) **v rámci jednoho řádku**. Chybějící hodnoty se mají vynechat. Vypište průměr nového sloupce.\n",
+    "\n",
+    "**Kontrola.** Průměr sloupce `spok_dilci` je **3,67**. Respondent s `id_respondenta` 1 nehodnotil podporu a má `spok_dilci` rovné **3,5** (počítá se jen z doručení a ceny)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "a00d7c00",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "29cd1cae",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "df[\"spok_dilci\"] = df[[\"spok_doruceni\", \"spok_cena\", \"spok_podpora\"]].mean(axis=1)\n",
+    "df[\"spok_dilci\"].mean().round(2)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `axis=1` znamená počítat po řádcích (výchozí `axis=0` je po sloupcích). `mean` vynechá chybějící hodnoty.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "0a328a31",
+   "metadata": {},
+   "source": [
+    "### Úkol 3.6: Kategorie doporučení\n",
+    "\n",
+    "**Co se po vás chce.** Podle odpovědi `doporuceni_0_10` zařaďte respondenty do kategorií: **kritik** (0 až 6), **pasivní** (7 až 8), **promotér** (9 až 10). Výsledek uložte do sloupce `nps_kategorie` a vypište počty. Tato kategorizace je základ metriky NPS (Net Promoter Score), kterou použijeme později.\n",
+    "\n",
+    "**Kontrola.** Počty: pasivní: 252, kritik: 203, promotér: 185."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "a551f358",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "28999d43",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "df[\"nps_kategorie\"] = pd.cut(df[\"doporuceni_0_10\"], bins=[-1, 6, 8, 10],\n",
+    "                             labels=[\"kritik\", \"pasivní\", \"promotér\"])\n",
+    "df[\"nps_kategorie\"].value_counts()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Hranice `[-1, 6, 8, 10]` dávají intervaly (−1; 6], (6; 8], (8; 10], tedy 0–6, 7–8 a 9–10.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "38048452",
+   "metadata": {},
+   "source": [
+    "### Úkol 3.7: Rizikový zákazník\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte sloupec `rizikovy` s hodnotou `True` pro respondenty, kteří jsou celkově nespokojení (`spok_celkova` nejvýše 2) **a zároveň** měli aspoň jednu reklamaci. Vypište, kolik takových respondentů je.\n",
+    "\n",
+    "**Kontrola.** Rizikových respondentů je **19**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "1481beee",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6317485a",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "df[\"rizikovy\"] = (df[\"spok_celkova\"] <= 2) & (df[\"pocet_reklamaci_12m\"] >= 1)\n",
+    "df[\"rizikovy\"].sum()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Dvě podmínky spojujeme operátorem `&` a každou dáváme do závorek. Součet `True`/`False` hodnot spočítá počet pravdivých.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "afbdda09",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 4: Filtry (výběr řádků)\n",
+    "**Filtr** vybere řádky, pro které platí podmínka: `df[podmínka]`. Podmínka je výraz, který pro každý řádek vrátí `True` nebo `False`. Podmínky kombinujeme operátory `&` (a zároveň), `|` (nebo) a `~` (negace). Každou podmínku dáváme do závorek. Místo `and` a `or` se u tabulek používají `&` a `|`."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "7695795f",
+   "metadata": {},
+   "source": [
+    "### Úkol 4.1: Respondenti z Prahy\n",
+    "\n",
+    "**Co se po vás chce.** Vyberte respondenty z Prahy a vypište jejich počet.\n",
+    "\n",
+    "**Kontrola.** Z Prahy je **150** respondentů."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "2dde0a9c",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "5c35652e",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "praha = df[df[\"mesto\"] == \"Praha\"]\n",
+    "len(praha)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `df[\"mesto\"] == \"Praha\"` je podmínka (výraz s operátorem `==`). Hranaté závorky kolem ní vyberou řádky s `True`. Pozor: `==` je porovnání, `=` je přiřazení.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "e0b9ae7b",
+   "metadata": {},
+   "source": [
+    "### Úkol 4.2: Mladé ženy\n",
+    "\n",
+    "**Co se po vás chce.** Vyberte ženy mladší 30 let a vypište jejich počet.\n",
+    "\n",
+    "**Kontrola.** Mladých žen je **70**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "b6b0bded",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "4c4a8608",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "mlade_zeny = df[(df[\"pohlavi\"] == \"Žena\") & (df[\"vek\"] < 30)]\n",
+    "len(mlade_zeny)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Dvě podmínky v závorkách spojené `&`. Řádky s chybějícím věkem do výsledku nepatří, protože porovnání s NaN vyjde `False`.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "59c15369",
+   "metadata": {},
+   "source": [
+    "### Úkol 4.3: Nespokojení v Plzni nebo Liberci\n",
+    "\n",
+    "**Co se po vás chce.** Vyberte respondenty z Plzně **nebo** Liberce, kteří ohodnotili doručení známkou 1 nebo 2. Vypište jejich počet. Pro výběr z více možností použijte `isin`.\n",
+    "\n",
+    "**Kontrola.** Takových respondentů je **17**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "e67f2c72",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "68e28586",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "vyber = df[df[\"mesto\"].isin([\"Plzeň\", \"Liberec\"]) & (df[\"spok_doruceni\"] <= 2)]\n",
+    "len(vyber)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `isin([...])` vrací `True`, pokud je hodnota v seznamu. Je to kratší zápis než `(mesto == \"Plzeň\") | (mesto == \"Liberec\")`.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "d678a719",
+   "metadata": {},
+   "source": [
+    "### Úkol 4.4: Pět nejvyšších útrat\n",
+    "\n",
+    "**Co se po vás chce.** Seřaďte respondenty sestupně podle `celkem_zaplaceno_12m` a vypište pět nejvyšších s sloupci `id_respondenta`, `mesto` a `celkem_zaplaceno_12m`.\n",
+    "\n",
+    "**Kontrola.** Nejvyšší roční útratu má respondent č. **533** z města Praha: **31 172 Kč**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "b678fc63",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "d6463b13",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "top5 = df.sort_values(\"celkem_zaplaceno_12m\", ascending=False).head(5)\n",
+    "top5[[\"id_respondenta\", \"mesto\", \"celkem_zaplaceno_12m\"]]\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `sort_values` seřadí tabulku, `head(5)` vezme prvních pět řádků. Dvojité hranaté závorky vyberou více sloupců.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "f6e6081f",
+   "metadata": {},
+   "source": [
+    "### Úkol 4.5: Kdo nekontaktoval podporu\n",
+    "\n",
+    "**Co se po vás chce.** Vyberte respondenty, kteří nemají vyplněnou `spok_podpora`. Vypište jejich počet a ověřte, zda mají nějakou reklamaci.\n",
+    "\n",
+    "**Kontrola.** Takových respondentů je **365** a nejvyšší počet jejich reklamací je **0**, tedy žádný z nich nereklamoval."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "63c1293b",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "d9163add",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "bez_podpory = df[df[\"spok_podpora\"].isna()]\n",
+    "print(len(bez_podpory))\n",
+    "print(bez_podpory[\"pocet_reklamaci_12m\"].max())\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `isna()` vrací `True` pro chybějící hodnoty. Kdo reklamoval, podporu kontaktoval, takže prázdná odpověď znamená „žádný kontakt“.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "960b48e6",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 5: Celkové statistiky\n",
+    "Souhrnné číslo za celý soubor: počet, průměr, medián (prostřední hodnota seřazených dat), směrodatná odchylka (míra rozptylu hodnot kolem průměru), minimum a maximum. Pro kategorie používáme **četnosti** (kolikrát se která hodnota vyskytuje)."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "9d33806e",
+   "metadata": {},
+   "source": [
+    "### Úkol 5.1: Souhrnná tabulka číselných sloupců\n",
+    "\n",
+    "**Co se po vás chce.** Pomocí `describe()` vypište základní statistiky pro sloupce `vek`, `pocet_objednavek_12m`, `prum_hodnota_objednavky`, `pocet_reklamaci_12m`, `spok_doruceni`, `spok_cena`, `spok_podpora`, `spok_celkova`, `doporuceni_0_10` a `celkem_zaplaceno_12m`. Zaokrouhlete na 2 desetinná místa.\n",
+    "\n",
+    "**Kontrola.** Například `spok_celkova` má průměr **3,60** a medián **4,0**, `pocet_objednavek_12m` průměr **10,46** a `spok_podpora` má `count` **275** (ostatní jsou chybějící)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "d9080529",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "3894da0c",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "cisla = [\"vek\", \"pocet_objednavek_12m\", \"prum_hodnota_objednavky\", \"pocet_reklamaci_12m\",\n",
+    "         \"spok_doruceni\", \"spok_cena\", \"spok_podpora\", \"spok_celkova\",\n",
+    "         \"doporuceni_0_10\", \"celkem_zaplaceno_12m\"]\n",
+    "df[cisla].describe().round(2)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `count` počítá jen neprázdné hodnoty. Rozdíl mezi průměrem a mediánem prozrazuje, zda jsou data souměrná.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "f1e45d01",
+   "metadata": {},
+   "source": [
+    "### Úkol 5.2: Četnosti kategorií\n",
+    "\n",
+    "**Co se po vás chce.** Vypište počty respondentů podle pohlaví a podíl respondentů v procentech podle `frekvence_nakupu` (zaokrouhlený na 1 desetinné místo).\n",
+    "\n",
+    "**Kontrola.** Pohlaví: Žena 314, Muž 310, Neuvedeno 16. Frekvence: měsíčně 61,6 %, čtvrtletně 31,4 %, několikrát měsíčně 4,7 %, méně často 2,3 %."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "5d4c71e6",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "34b48a5c",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "print(df[\"pohlavi\"].value_counts())\n",
+    "(df[\"frekvence_nakupu\"].value_counts(normalize=True) * 100).round(1)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `value_counts()` spočítá výskyty každé hodnoty a seřadí je sestupně. `normalize=True` vrátí podíly místo počtů, násobením 100 dostaneme procenta.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "b68c2833",
+   "metadata": {},
+   "source": [
+    "### Úkol 5.3: Net Promoter Score\n",
+    "\n",
+    "**Co se po vás chce.** **NPS** (Net Promoter Score) je rozdíl podílu promotérů a podílu kritiků v procentních bodech. Vypočítejte NPS celého souboru z kategorií `nps_kategorie` a zaokrouhlete ho na 1 desetinné místo.\n",
+    "\n",
+    "**Kontrola.** Podíl promotérů je 28,9 %, kritiků 31,7 %, **NPS = −2,8**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "69357e13",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "5514aced",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "podily = df[\"nps_kategorie\"].value_counts(normalize=True) * 100\n",
+    "nps = podily[\"promotér\"] - podily[\"kritik\"]\n",
+    "round(nps, 1)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** NPS se pohybuje od −100 do +100. Kladná hodnota znamená, že promotérů je víc než kritiků. Metodu popsal Reichheld (2003).\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "4db72861",
+   "metadata": {},
+   "source": [
+    "### Úkol 5.4: Medián, modus a rozptyl\n",
+    "\n",
+    "**Co se po vás chce.** U sloupce `spok_celkova` vypište medián, **modus** (nejčastější hodnotu) a směrodatnou odchylku zaokrouhlenou na 2 desetinná místa.\n",
+    "\n",
+    "**Kontrola.** Medián je **4,0**, modus **4** a směrodatná odchylka **0,71**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "a91bd585",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "668521a8",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "print(df[\"spok_celkova\"].median())\n",
+    "print(df[\"spok_celkova\"].mode()[0])\n",
+    "print(round(df[\"spok_celkova\"].std(), 2))\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `mode()` vrací Series (může být víc nejčastějších hodnot), proto `[0]` vybere první.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "fc63fb78",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 6: Statistiky nad vybranými skupinami\n",
+    "Spojením **filtru** a **statistiky** spočítáme číslo jen pro část respondentů: nejdřív vybereme řádky podmínkou, potom nad vybraným sloupcem zavoláme `mean()`, `sum()` apod."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "73728dd9",
+   "metadata": {},
+   "source": [
+    "### Úkol 6.1: Doručení v Plzni a jinde\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte průměrnou spokojenost s doručením (`spok_doruceni`) v Plzni a u všech ostatních respondentů. Zaokrouhlete na 2 desetinná místa.\n",
+    "\n",
+    "**Kontrola.** Plzeň: **3,03**, ostatní: **3,99**.\n",
+    "\n",
+    "**Otázka k zamyšlení.** Je rozdíl mezi Plzní a ostatními velký? Jak byste ověřili, zda ho nezpůsobil jen malý počet respondentů z Plzně?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "cc7c45ab",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "9cf7c56b",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "plzen = df[df[\"mesto\"] == \"Plzeň\"][\"spok_doruceni\"].mean()\n",
+    "ostatni = df[df[\"mesto\"] != \"Plzeň\"][\"spok_doruceni\"].mean()\n",
+    "print(round(plzen, 2), round(ostatni, 2))\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `!=` znamená „není rovno“. **Co z toho plyne.** Plzeň má výrazně horší hodnocení doručení než zbytek, rozdíl je zhruba bod na pětibodové škále.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "cf96526c",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "756bf877",
+   "metadata": {},
+   "source": [
+    "### Úkol 6.2: Útrata žen a mužů\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte průměrnou roční útratu (`celkem_zaplaceno_12m`) u žen a u mužů.\n",
+    "\n",
+    "**Kontrola.** Ženy: **11 198 Kč**, muži: **9 768 Kč**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "fccdaef9",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "3ea88b42",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "zeny = df[df[\"pohlavi\"] == \"Žena\"][\"celkem_zaplaceno_12m\"].mean()\n",
+    "muzi = df[df[\"pohlavi\"] == \"Muž\"][\"celkem_zaplaceno_12m\"].mean()\n",
+    "print(round(zeny), round(muzi))\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Ženy v datech nakupují častěji (více objednávek za rok), ale s mírně nižší průměrnou hodnotou objednávky. Celková roční útrata je u žen přesto vyšší.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "06fc28d5",
+   "metadata": {},
+   "source": [
+    "### Úkol 6.3: Promotéři mezi mladými a staršími\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte, jaké procento respondentů do 30 let (věk menší než 30) je promotérů a jaké procento respondentů 60 let a starších.\n",
+    "\n",
+    "**Kontrola.** Mladí: **27,9 %**, 60 a více: **33,3 %**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "a9fcd9bb",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "e511ffe7",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "mladi = (df[df[\"vek\"] < 30][\"nps_kategorie\"] == \"promotér\").mean() * 100\n",
+    "starsi = (df[df[\"vek\"] >= 60][\"nps_kategorie\"] == \"promotér\").mean() * 100\n",
+    "print(round(mladi, 1), round(starsi, 1))\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Podmínka `== \"promotér\"` vrátí `True`/`False` a průměr z `True`/`False` je podíl pravdivých (True = 1, False = 0).\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "4c5a496d",
+   "metadata": {},
+   "source": [
+    "### Úkol 6.4: Tři způsoby doručení\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte průměrnou spokojenost s doručením zvlášť pro způsoby `kurýr`, `výdejní místo` a `osobní odběr`. Zaokrouhlete na 2 desetinná místa.\n",
+    "\n",
+    "**Kontrola.** Výsledky: kurýr: **3,68**, výdejní místo: **4,01**, osobní odběr: **4,32**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "b656e8fb",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "1ffe7334",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "for zpusob in [\"kurýr\", \"výdejní místo\", \"osobní odběr\"]:\n",
+    "    print(zpusob, round(df[df[\"zpusob_doruceni\"] == zpusob][\"spok_doruceni\"].mean(), 2))\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Funguje, ale je pracné: pro každou skupinu jeden výpočet. Pro osm měst by to bylo osm výpočtů. Řešením je seskupení (další krok).\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a3475cd6",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 7: Statistiky nad seskupenými daty (`groupby`)\n",
+    "`groupby` spočítá statistiku **pro každou skupinu najednou**. Postup má tři kroky: **rozdělit** řádky podle hodnoty sloupce, **spočítat** statistiku v každé skupině a **spojit** výsledky do tabulky. V SQL je to klauzule `GROUP BY`. Zápis: `df.groupby(\"sloupec\")[\"hodnota\"].mean()`."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6d584877",
+   "metadata": {},
+   "source": [
+    "### Úkol 7.1: Spokojenost podle města\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte průměrnou celkovou spokojenost (`spok_celkova`) pro každé město a seřaďte města od nejspokojenějšího po nejméně spokojené. Zaokrouhlete na 2 desetinná místa.\n",
+    "\n",
+    "**Kontrola.** Nejspokojenější je **Ostrava** (3,97), nejméně spokojená **Plzeň** (3,24)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "2d41c510",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "115c7172",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "spok_mesta = df.groupby(\"mesto\")[\"spok_celkova\"].mean().sort_values(ascending=False).round(2)\n",
+    "spok_mesta\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `groupby(\"mesto\")` rozdělí tabulku na osm skupin, `[\"spok_celkova\"].mean()` spočítá průměr v každé. Výsledek je Series s městy v indexu.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "846a4c42",
+   "metadata": {},
+   "source": [
+    "### Úkol 7.2: Více ukazatelů najednou\n",
+    "\n",
+    "**Co se po vás chce.** Pro každé město vytvořte jednu tabulku `souhrn_mesta` s ukazateli: počet respondentů, průměrný počet objednávek, průměrný počet reklamací, průměrná spokojenost s doručením a průměrná celková spokojenost. Použijte `agg` s pojmenovanými sloupci. Zaokrouhlete na 2 desetinná místa.\n",
+    "\n",
+    "**Kontrola.** Praha má **150** respondentů a průměrně **13,09** objednávek, nejvíc reklamací na respondenta má **Plzeň** (**0,74**) a nejnižší spokojenost s doručením **Plzeň** (**3,03**)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "9d6297a3",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "be218c88",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "souhrn_mesta = df.groupby(\"mesto\").agg(\n",
+    "    respondentu=(\"id_respondenta\", \"count\"),\n",
+    "    objednavek=(\"pocet_objednavek_12m\", \"mean\"),\n",
+    "    reklamaci=(\"pocet_reklamaci_12m\", \"mean\"),\n",
+    "    doruceni=(\"spok_doruceni\", \"mean\"),\n",
+    "    celkova=(\"spok_celkova\", \"mean\"),\n",
+    ").round(2)\n",
+    "souhrn_mesta\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `agg(nazev=(\"sloupec\", \"funkce\"))` pojmenuje výsledný sloupec a určí, jaká statistika se v něm spočítá. **Co z toho plyne.** Praha nakupuje nejčastěji. Plzeň má nejvíc reklamací, nejhorší spokojenost s doručením i nejnižší celkovou spokojenost.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "222b6e7d",
+   "metadata": {},
+   "source": [
+    "### Úkol 7.3: Dvě seskupení najednou\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte průměrnou spokojenost s doručením pro každou kombinaci města a způsobu doručení. Vypište tři nejnižší hodnoty.\n",
+    "\n",
+    "**Kontrola.** Nejnižší průměr má kombinace **Plzeň / kurýr**: 2,98.\n",
+    "\n",
+    "**Otázka k zamyšlení.** Který způsob doručení v nejproblémovějším městě hodnotí zákazníci nejhůř? Co by to mohlo znamenat pro firmu?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "c4eb0094",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "b457c3db",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "kombinace = df.groupby([\"mesto\", \"zpusob_doruceni\"])[\"spok_doruceni\"].mean().round(2)\n",
+    "kombinace.sort_values().head(3)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Seznam sloupců v `groupby([...])` vytvoří skupiny pro každou kombinaci. Výsledek má dvouúrovňový index. **Co z toho plyne.** Nejhůř hodnotí zákazníci doručení kurýrem v Plzni. Firma by měla prověřit kurýrní službu v tomto městě, protože problém nevypadá jako obecná vlastnost města, ale konkrétního způsobu doručení.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "622a86a0",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "586f4f3f",
+   "metadata": {},
+   "source": [
+    "### Úkol 7.4: NPS podle města\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte NPS pro každé město a seřaďte města sestupně. Pomozte si dvěma pomocnými sloupci typu `True`/`False` (`je_promoter` a `je_kritik`) a průměrem v každé skupině.\n",
+    "\n",
+    "**Kontrola.** Nejvyšší NPS má **Ostrava** (30,4), nejnižší **Plzeň** (−30,3)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "4093967d",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "52c5cef7",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "df[\"je_promoter\"] = df[\"nps_kategorie\"] == \"promotér\"\n",
+    "df[\"je_kritik\"] = df[\"nps_kategorie\"] == \"kritik\"\n",
+    "nps_mesta = (df.groupby(\"mesto\")[\"je_promoter\"].mean() - df.groupby(\"mesto\")[\"je_kritik\"].mean()) * 100\n",
+    "nps_mesta = nps_mesta.round(1).sort_values(ascending=False)\n",
+    "nps_mesta\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Průměr sloupce `True`/`False` je podíl pravdivých hodnot. Rozdíl dvou Series se spočítá podle shodných měst.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "03532759",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 8: Kontingenční tabulky\n",
+    "**Kontingenční tabulka** ukazuje, jak se kombinují hodnoty dvou kategoriálních proměnných: řádky jsou hodnoty jedné proměnné, sloupce hodnoty druhé a v buňkách jsou **počty** (nebo podíly) respondentů. Slouží k hledání souvislostí mezi kategoriemi. V pandas ji vytvoří `pd.crosstab`. Pokud v buňkách chceme **průměr nebo součet** číselného sloupce, použijeme `pd.pivot_table`."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "08729666",
+   "metadata": {},
+   "source": [
+    "### Úkol 8.1: Frekvence nákupu podle města\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte kontingenční tabulku počtů: řádky `frekvence_nakupu`, sloupce `mesto`. Přidejte součty (`margins=True`).\n",
+    "\n",
+    "**Kontrola.** Celkový součet v pravém dolním rohu je **640**. Z Prahy je 150 respondentů."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "d42f88c2",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "1bae10b7",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "kont = pd.crosstab(df[\"frekvence_nakupu\"], df[\"mesto\"], margins=True)\n",
+    "kont\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `crosstab(řádky, sloupce)` spočítá, kolikrát se vyskytla každá kombinace. `margins=True` přidá řádek a sloupec `All` se součty.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "f60b8ee9",
+   "metadata": {},
+   "source": [
+    "### Úkol 8.2: Procenta v rámci města\n",
+    "\n",
+    "**Co se po vás chce.** Absolutní počty se špatně srovnávají, protože města mají různý počet respondentů. Vytvořte tabulku, kde je v každém **sloupci** (městě) podíl v procentech (zaokrouhlený na 1 desetinné místo) a součet sloupce je 100 %.\n",
+    "\n",
+    "**Kontrola.** V Praze nakupuje „několikrát měsíčně“ **16,0 %** respondentů, v Plzni nakupuje „čtvrtletně“ **36,4 %**.\n",
+    "\n",
+    "**Otázka k zamyšlení.** V čem se Praha liší od ostatních měst a v čem Plzeň? Může zdánlivý rozdíl způsobit i malý počet respondentů v buňce?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "710fc49a",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "655c96db",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "kont_pct = (pd.crosstab(df[\"frekvence_nakupu\"], df[\"mesto\"], normalize=\"columns\") * 100).round(1)\n",
+    "kont_pct\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `normalize=\"columns\"` vydělí každou buňku součtem jejího sloupce, `\"index\"` součtem řádku, `\"all\"` celkovým součtem. **Co z toho plyne.** Praha se od ostatních odlišuje: tam se nakupuje nejčastěji.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "b8a4af62",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "b758fbc0",
+   "metadata": {},
+   "source": [
+    "### Úkol 8.3: Spokojenost podle města a způsobu doručení\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte tabulku `pd.pivot_table`: řádky `mesto`, sloupce `zpusob_doruceni`, v buňkách průměr `spok_doruceni` zaokrouhlený na 2 desetinná místa.\n",
+    "\n",
+    "**Kontrola.** V Plzni vychází průměr u kurýra **2,98**, v Ostravě u kurýra **4,20**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "47c35a4c",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "7a1d668e",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "piv = pd.pivot_table(df, index=\"mesto\", columns=\"zpusob_doruceni\",\n",
+    "                     values=\"spok_doruceni\", aggfunc=\"mean\").round(2)\n",
+    "piv\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `pivot_table` seskupí podle řádků a sloupců a v buňkách spočítá agregaci (`aggfunc`) nad sloupcem `values`. Je to kontingenční tabulka známá z Excelu.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a2061c48",
+   "metadata": {},
+   "source": [
+    "### Úkol 8.4: Věkové skupiny a doporučení\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte tabulku: řádky `vekova_skupina`, sloupce `nps_kategorie`, v buňkách procenta **v rámci řádku** (součet každého řádku 100 %). Zaokrouhlete na 1 desetinné místo.\n",
+    "\n",
+    "**Kontrola.** Ve skupině 60+ je promotérů **33,3 %**, ve skupině 18–29 **27,9 %**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "154c71c1",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "c9c4b637",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "vek_nps = (pd.crosstab(df[\"vekova_skupina\"], df[\"nps_kategorie\"], normalize=\"index\") * 100).round(1)\n",
+    "vek_nps\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `normalize=\"index\"` normalizuje po řádcích. **Co z toho plyne.** Starší zákazníci jsou o něco častěji promotéři, rozdíl je ale malý a skupina 60+ má jen 42 respondentů, takže ho nelze brát jako jistý.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "98baa6ce",
+   "metadata": {},
+   "source": [
+    "### Úkol 8.5: Bonus: více ukazatelů najednou\n",
+    "\n",
+    "**Co se po vás chce.** Pro každý kraj vytvořte tabulku s průměrem tří sloupců: `spok_celkova`, `pocet_reklamaci_12m` a `celkem_zaplaceno_12m`. Použijte `pd.pivot_table` s parametrem `values=[...]`. Zaokrouhlete na 2 desetinná místa.\n",
+    "\n",
+    "**Kontrola.** Nejvyšší průměrnou roční útratu má kraj **Hlavní město Praha** (13 591 Kč)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "a39e80f3",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "766b2d0f",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "kraje = pd.pivot_table(df, index=\"kraj\", values=[\"spok_celkova\", \"pocet_reklamaci_12m\", \"celkem_zaplaceno_12m\"],\n",
+    "                       aggfunc=\"mean\").round(2)\n",
+    "kraje\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Při více hodnotových sloupcích se vytvoří tabulka se sloupcem pro každý z nich.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "8de37714",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 9: Korelace (Pearsonův koeficient)\n",
+    "**Pearsonův korelační koeficient** `r` měří sílu a směr **lineárního** vztahu dvou číselných proměnných. Leží mezi −1 a +1:\n",
+    "- `r` blízké **+1**: když roste jedna hodnota, roste i druhá;\n",
+    "- `r` blízké **−1**: když roste jedna, druhá klesá;\n",
+    "- `r` blízké **0**: žádný lineární vztah.\n",
+    "\n",
+    "Orientačně se `r` kolem 0,1 až 0,3 označuje za slabé, 0,3 až 0,5 za střední a nad 0,5 za silné, ale závisí to na oboru. **Korelace není příčinnost:** vztah dvou veličin ještě neříká, že jedna způsobuje druhou. Pandas počítá korelaci vždy ze **dvojic bez chybějících hodnot**. U pětibodových škál se někdy používá Spearmanova korelace, my zůstaneme u Pearsonovy."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "eca2cef0",
+   "metadata": {},
+   "source": [
+    "### Úkol 9.1: Dvě veličiny\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte Pearsonovu korelaci mezi `spok_celkova` a `spok_doruceni`. Použijte metodu `corr` na jednom sloupci.\n",
+    "\n",
+    "**Kontrola.** Korelace vychází **0,46**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "152ce9ea",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a888d090",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "r = df[\"spok_celkova\"].corr(df[\"spok_doruceni\"])\n",
+    "round(r, 2)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `Series.corr(jina_series)` vypočítá Pearsonův koeficient. Výchozí metoda je `pearson`.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "18736db4",
+   "metadata": {},
+   "source": [
+    "### Úkol 9.2: Korelační matice\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte korelační matici pro sloupce `vek`, `pocet_objednavek_12m`, `prum_hodnota_objednavky`, `pocet_reklamaci_12m`, `spok_doruceni`, `spok_cena`, `spok_podpora`, `spok_celkova` a `doporuceni_0_10`. Zaokrouhlete na 2 desetinná místa.\n",
+    "\n",
+    "**Kontrola.** Matice má 9 řádků a sloupců, na diagonále jsou jedničky. Korelace `spok_celkova` s `doporuceni_0_10` je **0,73**, s `spok_doruceni` **0,46**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "6880ef54",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "3312dbf2",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "sloupce = [\"vek\", \"pocet_objednavek_12m\", \"prum_hodnota_objednavky\", \"pocet_reklamaci_12m\",\n",
+    "           \"spok_doruceni\", \"spok_cena\", \"spok_podpora\", \"spok_celkova\", \"doporuceni_0_10\"]\n",
+    "matice = df[sloupce].corr().round(2)\n",
+    "matice\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `corr()` vrátí tabulku korelací všech dvojic sloupců. Je souměrná podle diagonály a na diagonále je vždy 1 (sloupec s sebou samým).\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a7f1b834",
+   "metadata": {},
+   "source": [
+    "### Úkol 9.3: Co nejvíc souvisí s celkovou spokojeností\n",
+    "\n",
+    "**Co se po vás chce.** Z korelační matice vyberte sloupec `spok_celkova`, odstraňte z něj sama sebe a seřaďte hodnoty vzestupně. Která veličina souvisí se spokojeností záporně a která nejsilněji kladně?\n",
+    "\n",
+    "**Kontrola.** Nejvíc záporně souvisí **pocet_reklamaci_12m** (−0,19), nejsilněji kladně **doporuceni_0_10** (0,73) a z dílčích spokojeností `spok_doruceni` (0,46).\n",
+    "\n",
+    "**Otázka k zamyšlení.** Souvisí záporná korelace reklamací se spokojeností s tím, že reklamace spokojenost snižují? Napište, co korelace říká a co neříká."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "f7a36607",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "912c10e8",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "souvislost = matice[\"spok_celkova\"].drop(\"spok_celkova\").sort_values()\n",
+    "souvislost\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `drop` odstraní řádek se jménem. **Co z toho plyne.** Čím víc reklamací, tím nižší celková spokojenost, ale vztah je slabý až střední. Nejsilnější vztah má doporučení (to je zřejmé, obě otázky měří podobný postoj). Z dílčích spokojeností nejvíc záleží na doručení.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a21c0891",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "3b4c14d9",
+   "metadata": {},
+   "source": [
+    "### Úkol 9.4: Věk a frekvence nákupu\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte korelaci mezi `vek` a `pocet_objednavek_12m` a vysvětlete znaménko.\n",
+    "\n",
+    "**Kontrola.** Korelace vychází **−0,34**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "340b08d3",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "3b64f9b3",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "r_vek = df[\"vek\"].corr(df[\"pocet_objednavek_12m\"])\n",
+    "round(r_vek, 2)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** **Co z toho plyne.** Záporná korelace znamená, že starší zákazníci nakupují méně často (mladí nakupují častěji). Je to střední závislost, ne pevné pravidlo.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "abf59465",
+   "metadata": {},
+   "source": [
+    "### Úkol 9.5: Reklamace a doručení v Plzni a jinde\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte korelaci mezi `pocet_reklamaci_12m` a `spok_doruceni` zvlášť u respondentů z Plzně a zvlášť u ostatních.\n",
+    "\n",
+    "**Kontrola.** Plzeň: **−0,30**, ostatní: **−0,23**.\n",
+    "\n",
+    "**Otázka k zamyšlení.** Liší se vztah mezi reklamacemi a spokojeností s doručením v Plzni od zbytku? Je rozdíl dost velký, aby stál za zmínku, když je v Plzni jen kolem 66 respondentů?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "e12234a4",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "ef9c4c1b",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "plzen_r = df[df[\"mesto\"] == \"Plzeň\"][\"pocet_reklamaci_12m\"].corr(df[df[\"mesto\"] == \"Plzeň\"][\"spok_doruceni\"])\n",
+    "ostatni_r = df[df[\"mesto\"] != \"Plzeň\"][\"pocet_reklamaci_12m\"].corr(df[df[\"mesto\"] != \"Plzeň\"][\"spok_doruceni\"])\n",
+    "print(round(plzen_r, 2), round(ostatni_r, 2))\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Z tabulky vybereme dvě podskupiny a u každé spočítáme korelaci dvou sloupců. Stejným postupem můžete porovnat libovolné dvě skupiny. **Co z toho plyne.** V obou skupinách je vztah záporný a podobně silný (kolem −0,2 až −0,3). Rozdíl je malý a při zhruba 66 respondentech z Plzně nespolehlivý. Korelace navíc neukazuje příčinu.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "4378c638",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "c0cb0ee9",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 10: Textové odpovědi: výběr více možností\n",
+    "Firma rozšířila dotazník o tři otázky, na které respondent **neodpovídá číslem**, ale textem:\n",
+    "\n",
+    "1. **Výběr více možností** (*multiple choice*, zaškrtávací políčka): „Jaké kategorie zboží u nás nakupujete? (vyberte všechny)“. Sloupec `kategorie_nakupu`.\n",
+    "2. **Otevřená otázka s čárkou**: „Z jakých dalších e-shopů s kancelářskými potřebami nakupujete? (vypište názvy oddělené čárkou)“. Sloupec `konkurence`.\n",
+    "3. **Volný komentář**: „Chcete nám něco vzkázat?“ Sloupec `komentar`.\n",
+    "\n",
+    "Odpověď je v jednom políčku tabulky, ale obsahuje **více hodnot**. Takovou tabulku nelze rovnou seskupovat ani počítat: kolikrát se který e-shop objevil, kolik zákazníků zmínilo doručení, kdo nakupuje papír i techniku. Cílem kroků 10 až 13 je naučit se tyto odpovědi **automaticky zpracovat**.\n",
+    "\n",
+    "### Motivační příklad\n",
+    "Představte si otázku **„Napište seznam cizích zemí, které jste letos navštívili.“** Odpovědi mohou vypadat takto:\n",
+    "\n",
+    "`Německo, Itálie, Chorvatsko` · `itálie,chorvatsko` · `  Rakousko , německo` · `Řecko; Itálie` · `nic`\n",
+    "\n",
+    "Chceme zjistit, **kolik lidí navštívilo kterou zemi**. Lidé ale píšou různými způsoby: velká a malá písmena, mezery navíc, někdy bez diakritiky, různé oddělovače, překlepy, nebo vůbec neodpoví. Postup zpracování je vždy stejný:\n",
+    "\n",
+    "| Krok | Co dělá | Nástroj v pandas |\n",
+    "|---|---|---|\n",
+    "| 1. **Rozdělit** | z jednoho textu udělá seznam hodnot | `str.split` |\n",
+    "| 2. **Rozbalit** | z každé hodnoty udělá vlastní řádek | `explode` |\n",
+    "| 3. **Vyčistit** | odstraní mezery, sjednotí velikost písmen a diakritiku | `str.strip`, `str.lower`, vlastní funkce |\n",
+    "| 4. **Sjednotit** | překlepy a varianty převede na jednu hodnotu | `replace` se slovníkem |\n",
+    "| 5. **Spočítat** | kolikrát se která hodnota objevila | `value_counts`, `groupby`, `crosstab` |\n",
+    "| 6. **Hledat klíčová slova** | zjistí, zda text obsahuje slovo | `str.contains` (s regulárním výrazem) |\n",
+    "\n",
+    "U textových dat AI často předpokládá, že jsou odpovědi „čisté“. Vždy proto zkontrolujte, zda kód nespojil různé zápisy téhož (např. `Itálie`, `itálie`, `Italie`) a zda nepočítá prázdné odpovědi. Do promptu vložte ukázku hodnot (`df[\"sloupec\"].head(10).tolist()`), oddělovač a požadavek na ošetření chybějících hodnot.\n",
+    "\n",
+    "### Pojmy\n",
+    "- **Výběr více možností** (multiple choice): respondent může označit víc než jednu odpověď. Hodnoty jsou v jedné buňce, např. `Papír, Archivace`.\n",
+    "- **Otevřená otázka**: respondent píše vlastními slovy, bez pevně daných odpovědí.\n",
+    "- **Oddělovač** (*delimiter*): znak, který odděluje jednotlivé hodnoty (čárka, středník).\n",
+    "- **Normalizace textu**: převod textu na jednotný tvar (malá písmena, bez mezer na okrajích, bez diakritiky), aby se stejné věci zapsané různě počítaly dohromady.\n",
+    "- **Regulární výraz** (*regex*): vzor pro hledání v textu. Například `cen|drah` najde text, který obsahuje „cen“ **nebo** „drah“.\n",
+    "- **Seznam** (`list`): uspořádaná posloupnost hodnot v Pythonu, např. `[\"Papír\", \"Archivace\"]`."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "036fbcd5",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "import re\n",
+    "import unicodedata\n",
+    "\n",
+    "pd.set_option(\"display.max_colwidth\", 80)   # delší texty v tabulce nebudou useknuté"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "48478c17",
+   "metadata": {},
+   "source": [
+    "### Úkol 10.1: Co v nových sloupcích je\n",
+    "\n",
+    "**Co se po vás chce.** Vypište prvních 10 hodnot sloupců `kategorie_nakupu`, `konkurence` a `komentar`. Zjistěte, kolik hodnot v každém z nich **chybí** (`isna`) a kolik **různých** hodnot má sloupec `kategorie_nakupu` (`nunique`). Zkuste pak `df[\"kategorie_nakupu\"].value_counts()` a popište, proč takový výsledek **neodpovídá** na otázku „kolik lidí nakupuje papír?“.\n",
+    "\n",
+    "**Kontrola.** Chybí: `kategorie_nakupu` **0**, `konkurence` **165**, `komentar` **377**. Sloupec `kategorie_nakupu` má **15** různých hodnot (kombinací)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "63580a55",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a302464a",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "print(df[[\"kategorie_nakupu\", \"konkurence\", \"komentar\"]].head(10))\n",
+    "print(df[[\"kategorie_nakupu\", \"konkurence\", \"komentar\"]].isna().sum())\n",
+    "print(df[\"kategorie_nakupu\"].nunique())\n",
+    "df[\"kategorie_nakupu\"].value_counts()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `value_counts` počítá celé buňky jako jednu hodnotu, takže `Papír` a `Papír, Archivace` jsou pro něj dvě různé odpovědi. Aby se spočítalo, kolikrát se objevil papír, musíme buňky nejdřív **rozdělit na jednotlivé hodnoty**. Chybějící hodnota (NaN) u `konkurence` a `komentar` znamená, že respondent neodpověděl.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "5feec5f4",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "### Výběr více možností (`kategorie_nakupu`)\n",
+    "Odpovědi jsou „čisté“, protože je respondent vybíral zaškrtáváním: kategorie jsou vždy zapsané stejně a oddělené čárkou s mezerou (`\", \"`). Stačí je rozdělit a spočítat. Funkce `str.split(oddělovač)` rozdělí text na **seznam** hodnot, `explode` z každé položky seznamu udělá samostatný řádek."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "4b9a1eb1",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# ukázka na malém příkladu: rozdělení a rozbalení\n",
+    "mini = pd.Series([\"Papír, Archivace\", \"Papír\", \"Technika, Papír, Psací potřeby\"])\n",
+    "seznamy = mini.str.split(\", \")\n",
+    "print(seznamy)                 # každá buňka je teď seznam\n",
+    "print(seznamy.explode())       # každá položka seznamu má vlastní řádek (index se opakuje)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "1c2f6d08",
+   "metadata": {},
+   "source": [
+    "### Úkol 10.2: Rozdělení na seznam a počet vybraných kategorií\n",
+    "\n",
+    "**Co se po vás chce.** Do sloupce `kategorie_seznam` uložte seznam kategorií každého respondenta (`str.split(\", \")`) a do sloupce `pocet_kategorii` jejich počet (`str.len()`). Vypište průměrný počet vybraných kategorií na respondenta (2 desetinná místa) a kolik respondentů označilo všechny čtyři kategorie.\n",
+    "\n",
+    "**Kontrola.** Průměrně je vybráno **2,13** kategorie (minimum 1, maximum 4). Všechny čtyři označilo **46** respondentů."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "de8d2b1d",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "fe21dc5f",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "df[\"kategorie_seznam\"] = df[\"kategorie_nakupu\"].str.split(\", \")\n",
+    "df[\"pocet_kategorii\"] = df[\"kategorie_seznam\"].str.len()\n",
+    "print(df[\"pocet_kategorii\"].mean().round(2))\n",
+    "print((df[\"pocet_kategorii\"] == 4).sum())\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Po `split` obsahuje každá buňka seznam. Metoda `str.len()` na takovém sloupci vrátí délku seznamu v každé buňce.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "9495f4ed",
+   "metadata": {},
+   "source": [
+    "### Úkol 10.3: Kolikrát se každá kategorie objevila\n",
+    "\n",
+    "**Co se po vás chce.** Pomocí `explode` rozbalte `kategorie_seznam` na jednotlivé kategorie, spočítejte jejich četnosti (`value_counts`) a vypočtěte **podíl respondentů**, kteří danou kategorii nakupují, v procentech (zaokrouhlený na 1 desetinné místo). Dělte počtem **respondentů** (řádků `df`). Součet podílů vypište a vysvětlete, proč je větší než 100 %.\n",
+    "\n",
+    "**Kontrola.** Podíl respondentů: Papír **88,0 %**, Psací potřeby **53,0 %**, Archivace **40,6 %**, Technika **31,9 %**. Součet je **213,5 %**.\n",
+    "\n",
+    "**Otázka k zamyšlení.** Jaký je rozdíl mezi větou „Papír nakupuje 85 % respondentů“ a „85 % všech označených kategorií tvoří papír“?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "6ffb144b",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "17acaca4",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "rozbaleno = df[\"kategorie_seznam\"].explode()\n",
+    "cetnost = rozbaleno.value_counts()\n",
+    "podil = (cetnost / len(df) * 100).round(1)\n",
+    "print(podil)\n",
+    "print(podil.sum())\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Podíly dělíme počtem respondentů (ne počtem odpovědí), protože každý respondent mohl zaškrtnout víc kategorií. Proto je součet větší než 100 %. Kdybychom dělili celkovým počtem označených kategorií, součet by byl 100 %, ale vyjadřoval by podíl **zmínek**, ne podíl **lidí**.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "ec04227a",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "367cbc33",
+   "metadata": {},
+   "source": [
+    "### Úkol 10.4: Sloupce typu ano/ne pro každou kategorii\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte pro každou kategorii sloupec s hodnotou 1 (nakupuje) nebo 0 (nenakupuje) funkcí `str.get_dummies(sep=\", \")`. Přidejte předponu `kat_` (`add_prefix`) a sloupce připojte k `df` (`pd.concat([df, ...], axis=1)`). Potom spočítejte, jaké procento respondentů v každém městě nakupuje každou kategorii (`groupby(\"mesto\")` a průměr, zaokrouhlení na 1 desetinné místo).\n",
+    "\n",
+    "**Kontrola.** Vznikly sloupce: `kat_Archivace`, `kat_Papír`, `kat_Psací potřeby`, `kat_Technika`. Techniku nakupuje v Praze **42,0 %** respondentů, v Plzni **30,3 %**. Papír nakupuje nejvíc **Olomouc** (**92,2 %**)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "95e06cc5",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "76017ae6",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "kat_dummies = df[\"kategorie_nakupu\"].str.get_dummies(sep=\", \").add_prefix(\"kat_\")\n",
+    "df = pd.concat([df, kat_dummies], axis=1)\n",
+    "kat_mesto = (df.groupby(\"mesto\")[list(kat_dummies.columns)].mean() * 100).round(1)\n",
+    "kat_mesto\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `get_dummies` (tzv. *one-hot kódování*) vytvoří pro každou hodnotu sloupec s 0 a 1. Průměr sloupce s 0 a 1 je podíl jedniček, tedy podíl respondentů, kteří kategorii nakupují. Se sloupci 0/1 můžete pracovat jako s jakýmikoli čísly (`groupby`, `corr`, filtry). Pokud buňku spustíte vícekrát, sloupce `kat_*` se zdvojí; v takovém případě notebook spusťte znovu od začátku.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "c70cbbc3",
+   "metadata": {},
+   "source": [
+    "### Úkol 10.5: Co se nakupuje společně\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte tabulku, která pro každou dvojici kategorií ukáže, **kolik respondentů nakupuje obě**. Využijte maticový součin sloupců 0/1: `kat_dummies.T.dot(kat_dummies)`. Hodnoty na diagonále jsou počty nakupujících dané kategorie.\n",
+    "\n",
+    "**Kontrola.** Na diagonále je u `kat_Papír` **563**. Papír a psací potřeby nakupuje společně **280** respondentů, technika a archivace společně **92** respondentů."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "aba9f47d",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "4f99aa50",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "spolecne = kat_dummies.T.dot(kat_dummies)\n",
+    "spolecne\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Součin matice 0/1 s její transpozicí spočítá pro každou dvojici sloupců, kolikrát jsou obě jedničky zároveň. Pro obchodníka je to informace, které zboží se kupuje spolu (např. pro balíčky a nabídky).\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "06b180c2",
+   "metadata": {},
+   "source": [
+    "### Úkol 10.6: Kdo nakupuje techniku\n",
+    "\n",
+    "**Co se po vás chce.** Porovnejte průměrnou hodnotu objednávky (`prum_hodnota_objednavky`) u respondentů, kteří nakupují techniku, a u ostatních (`groupby(\"kat_Technika\")`, zaokrouhlení na celé Kč).\n",
+    "\n",
+    "**Kontrola.** Nakupující techniku: **1 129 Kč**, ostatní: **961 Kč**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "d3c2aa2a",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a930c5f6",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "df.groupby(\"kat_Technika\")[\"prum_hodnota_objednavky\"].mean().round(0)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Sloupec 0/1 můžeme použít přímo jako seskupovací. Technika je drahé zboží, proto je u jejích kupců průměrná hodnota objednávky vyšší.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6e752448",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 11: Otevřená otázka s čárkou (`konkurence`)\n",
+    "Teď těžší případ: respondenti psali **volný text**. Odpovědi vypadají například takto: `PapírOnline, OfficeBox, Pisárna.cz`, `papironline,officebox`, `  Sešitek `, `Kancelar24`, `Žádný`, `nic`. Stejný obchod je zapsán několika způsoby, někdo odpověděl „nic“ a někdo nechal pole prázdné."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "9a497f0a",
+   "metadata": {},
+   "source": [
+    "### Úkol 11.1: Naivní pokus\n",
+    "\n",
+    "**Co se po vás chce.** Rozdělte odpovědi podle čárky (`str.split(\",\")`), rozbalte je (`explode`) a spočítejte `value_counts`. Odpovědi, které jsou chybějící, nejdřív odstraňte (`dropna`). Zjistěte, kolik **různých textových hodnot** takto vznikne (`nunique`), a prohlédněte si deset nejčastějších. Co je na výsledku špatně?\n",
+    "\n",
+    "**Kontrola.** Vznikne **82** různých hodnot, ačkoli skutečných e-shopů je **5**. Stejný obchod se objeví vícekrát (velká a malá písmena, mezery na okrajích, bez diakritiky)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "9401277d",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "5ba6c579",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "surove = df[\"konkurence\"].dropna().str.split(\",\").explode()\n",
+    "print(surove.nunique())\n",
+    "surove.value_counts().head(10)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Počítač považuje `PapírOnline`, `papíronline`, ` PapírOnline` a `papironline` za čtyři různé texty. Před počítáním je potřeba text **normalizovat**.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "2c8b0fa5",
+   "metadata": {},
+   "source": [
+    "### Úkol 11.2: Čisticí funkce\n",
+    "\n",
+    "**Co se po vás chce.** Napište funkci `vycisti(text)`, která text (1) zbaví mezer na okrajích (`strip`), (2) převede na malá písmena (`lower`) a (3) odstraní diakritiku. Diakritiku odstraníte tímto postupem: `unicodedata.normalize(\"NFD\", text)` rozloží písmeno s diakritikou na základní písmeno a samostatné diakritické znaménko, které pak vynecháte (`unicodedata.category(c) != \"Mn\"`). Funkci použijte (`apply`) na `surove`, odstraňte prázdné hodnoty a vypište počet různých hodnot.\n",
+    "\n",
+    "**Kontrola.** Například `vycisti(\"  Pisárna.cz \")` vrátí `pisarna.cz`. Po čištění zbývá **22** různých hodnot (místo původních 82), pořád víc než 5: zbývají varianty zápisu, překlepy a odpovědi typu „nic“."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "08817515",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "91b8c99a",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "def vycisti(text):\n",
+    "    \"\"\"Odstraní mezery na okrajích, převede na malá písmena a odstraní diakritiku.\"\"\"\n",
+    "    text = text.strip().lower()\n",
+    "    text = unicodedata.normalize(\"NFD\", text)\n",
+    "    return \"\".join(c for c in text if unicodedata.category(c) != \"Mn\")\n",
+    "\n",
+    "print(vycisti(\"  Pisárna.cz \"), vycisti(\"Sešitek\"))\n",
+    "cistene = surove.apply(vycisti)\n",
+    "cistene = cistene[cistene != \"\"]\n",
+    "print(cistene.nunique())\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Funkce zpracuje jednu hodnotu, `apply` ji zavolá pro každý prvek sloupce. Odstranění diakritiky je užitečné, protože část lidí píše bez háčků a čárek. Dokud text nesjednotíme, počítač nepozná, že jde o totéž.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "475b202b",
+   "metadata": {},
+   "source": [
+    "### Úkol 11.3: Jiné oddělovače a „žádná odpověď“\n",
+    "\n",
+    "**Co se po vás chce.** Někteří respondenti oddělili hodnoty slovem „a“ (`Sešitek a OfficeBox`) a někteří napsali „nic“, „žádný“, „nenakupuji jinde“ nebo „-“. Postup z předchozích úkolů zopakujte celý najednou: rozdělte odpovědi podle **čárky nebo slova „a“** (`str.split(r\",| a \", regex=True)`), rozbalte, vyčistěte funkcí `vycisti` a odstraňte prázdné hodnoty a tyto neodpovědi (`isin`). Výsledek uložte do `polozky` a vypište počet položek a všechny různé hodnoty (`sorted(polozky.unique())`).\n",
+    "\n",
+    "**Kontrola.** Zbyde **548** položek (zmínek o konkurenci) a **12** různých hodnot. Mezi nimi jsou varianty, které označují totéž: `papir online`, `papir-online`, `papironline`, `pisarna`, `pisarna cz`, `pisarna.cz`, `office box`, `officebox` a další."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "81248676",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "d40a1b41",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "neodpovedi = [\"\", \"zadny\", \"nic\", \"nenakupuji jinde\", \"-\"]\n",
+    "polozky = (df[\"konkurence\"].dropna()\n",
+    "           .str.split(r\",| a \", regex=True)\n",
+    "           .explode()\n",
+    "           .apply(vycisti))\n",
+    "polozky = polozky[~polozky.isin(neodpovedi)]\n",
+    "print(len(polozky))\n",
+    "sorted(polozky.unique())\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Parametr `regex=True` dovolí zadat oddělovač jako regulární výraz: `,| a ` znamená „čárka **nebo** mezera-a-mezera“. Znak `~` obrací podmínku (hodnota **není** v seznamu). Seznam „neodpovědí“ si lze doplnit podle toho, co v datech najdeme.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "aec1f26b",
+   "metadata": {},
+   "source": [
+    "### Úkol 11.4: Sjednocení variant\n",
+    "\n",
+    "**Co se po vás chce.** Vypište si všechny různé hodnoty v `polozky` a vytvořte **slovník** (`dict`) `sjednoceni`, který každou variantu převede na jednotný název (např. `\"papir online\": \"papironline\"`). Slovník použijte funkcí `replace` a vypište počet zmínek každého konkurenta a jeho podíl mezi všemi **respondenty** (dělte `len(df)`, 1 desetinné místo).\n",
+    "\n",
+    "**Kontrola.** Zbývá právě **5** konkurentů. Nejčastěji zmiňovaný je **papironline** (**173** zmínek, **27,0 %** respondentů), nejméně **kancelar24** (**64** zmínek).\n",
+    "\n",
+    "**Otázka k zamyšlení.** Proč dělíme podíl počtem respondentů a ne počtem zmínek? Jak by se interpretace změnila?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "7ab71fef",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "313a66b8",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "sjednoceni = {\n",
+    "    \"papir online\": \"papironline\", \"papir-online\": \"papironline\",\n",
+    "    \"pisarna\": \"pisarna.cz\", \"pisarna cz\": \"pisarna.cz\",\n",
+    "    \"office box\": \"officebox\", \"office-box\": \"officebox\",\n",
+    "    \"kancelar 24\": \"kancelar24\",\n",
+    "}\n",
+    "polozky = polozky.replace(sjednoceni)\n",
+    "konkurenti = polozky.value_counts()\n",
+    "podil_konk = (konkurenti / len(df) * 100).round(1)\n",
+    "print(konkurenti)\n",
+    "print(podil_konk)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Slovník mapuje „varianta → jednotný tvar“, `replace` ho aplikuje na celý sloupec. U velkých dat se slovník sestavuje postupně: vypíšeme nejčastější hodnoty, najdeme varianty a doplníme slovník. U skutečných dotazníků bývá variant mnohem víc a pomáhá i AI (např. požádat ji o návrh sjednocení a výsledek zkontrolovat).\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "b7a30e04",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a0e8c41f",
+   "metadata": {},
+   "source": [
+    "### Úkol 11.5: Konkurence podle města\n",
+    "\n",
+    "**Co se po vás chce.** Z `polozky` vytvořte tabulku `konk_long` se dvěma sloupci: `konkurent` a `mesto` (město respondenta). Využijte to, že index položky odpovídá indexu respondenta v `df`: `polozky.rename(\"konkurent\").to_frame().join(df[[\"mesto\"]]).reset_index(drop=True)`. Pak vytvořte tabulku, ve které je pro každé město procento respondentů, kteří zmínili daného konkurenta (`pd.crosstab`, dělení počtem respondentů ve městě `df[\"mesto\"].value_counts()`, `axis=0`, 1 desetinné místo).\n",
+    "\n",
+    "**Kontrola.** Konkurenta `kancelar24` zmínilo v Praze **21,3 %** respondentů, `papironline` je nejčastější v městě **Plzeň** (**34,8 %**)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "cee2927c",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "477e1ff0",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "konk_long = polozky.rename(\"konkurent\").to_frame().join(df[[\"mesto\"]]).reset_index(drop=True)\n",
+    "tab = pd.crosstab(konk_long[\"mesto\"], konk_long[\"konkurent\"])\n",
+    "konk_mesto = (tab.div(df[\"mesto\"].value_counts(), axis=0) * 100).round(1)\n",
+    "konk_mesto\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Rozbalením vznikla „dlouhá“ tabulka (jeden řádek = jedna zmínka), ke které jsme přidali město. `reset_index(drop=True)` očísluje řádky znovu, protože index respondenta se po rozbalení opakuje a `crosstab` s opakovaným indexem skončí chybou. `crosstab` spočítá zmínky podle města a konkurenta, `div(…, axis=0)` je vydělí počtem respondentů v řádku (městě). **Co z toho plyne.** Konkurenti nejsou rozloženi rovnoměrně: každý je silný v jiných městech.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "3b4341b7",
+   "metadata": {},
+   "source": [
+    "### Úkol 11.6: Kolik e-shopů, tím nižší spokojenost s cenou?\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte, kolik **různých konkurentů** uvedl každý respondent (`polozky.groupby(level=0).nunique()`, respondenti bez odpovědi mají 0: `reindex(df.index, fill_value=0)`), uložte do sloupce `pocet_konkurentu` a vypočtěte průměrnou spokojenost s cenou (`spok_cena`) a počet respondentů pro každý počet konkurentů (`groupby` + `agg`, 2 desetinná místa).\n",
+    "\n",
+    "**Kontrola.** Pro 0 konkurentů je průměrná spokojenost s cenou **3,69**, pro 3 konkurenty **3,05**. Respondentů bez konkurence je **294**.\n",
+    "\n",
+    "**Otázka k zamyšlení.** Znamená tento vztah, že nízká spokojenost s cenou nutí zákazníky nakupovat jinde? Co jiného může vysvětlovat, že zákazník nakupuje na více e-shopech?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "780d7fdf",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "94685197",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "df[\"pocet_konkurentu\"] = polozky.groupby(level=0).nunique().reindex(df.index, fill_value=0)\n",
+    "df.groupby(\"pocet_konkurentu\").agg(respondentu=(\"id_respondenta\", \"count\"), spok_cena=(\"spok_cena\", \"mean\")).round(2)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `groupby(level=0)` seskupí položky podle indexu (respondenta), `nunique` spočítá různé hodnoty ve skupině. Respondenti, kteří neodpověděli, ve výsledku chybí, proto je `reindex` doplní nulami. **Co z toho plyne.** Čím nižší spokojenost s cenou, tím víc dalších e-shopů zákazník využívá.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "c034af19",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "54e9d436",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 12: Volný komentář a hledání klíčových slov (`komentar`)\n",
+    "Do komentáře respondent píše věty. Tady nehledáme seznam hodnot, ale zjišťujeme, **zda text obsahuje klíčové slovo**: zmínil doručení? ceny? podporu? K tomu slouží `str.contains(vzor)`, který vrátí pro každý řádek `True`/`False`. Důležité parametry: `case=False` (nerozlišuje velká a malá písmena) a `na=False` (chybějící text se bere jako „neobsahuje“)."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "cb55f264",
+   "metadata": {},
+   "source": [
+    "### Úkol 12.1: Kolik lidí zmínilo doručení\n",
+    "\n",
+    "**Co se po vás chce.** Zjistěte, kolik respondentů napsalo komentář, a u kolika komentářů se vyskytuje text `doruč` (kmen slov „doručení“, „doručit“, „doručili“). Použijte `str.contains(\"doruč\", case=False, na=False)`.\n",
+    "\n",
+    "**Kontrola.** Komentář napsalo **263** respondentů, text `doruč` obsahuje **25** komentářů."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "9a7fb470",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "33abc96d",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "napsalo = df[\"komentar\"].notna().sum()\n",
+    "zminilo = df[\"komentar\"].str.contains(\"doruč\", case=False, na=False).sum()\n",
+    "print(napsalo, zminilo)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Hledáme **kmen** slova, ne celé slovo, aby se našly i tvary „doručení“, „doručil“, „doručeno“. Čeština má mnoho tvarů téhož slova, takže hledat celé slovo obvykle nestačí.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "55a910a4",
+   "metadata": {},
+   "source": [
+    "### Úkol 12.2: Diakritika a velikost písmen\n",
+    "\n",
+    "**Co se po vás chce.** Část respondentů psala bez diakritiky (`doruceni`) nebo velkými písmeny (`DORUČENÍ`). Vytvořte sloupec `komentar_n`, v němž je každý komentář vyčištěn funkcí `vycisti` (chybějící komentáře nahraďte prázdným textem: `fillna(\"\")`). Pak spočítejte, kolik komentářů obsahuje `doruc` (bez diakritiky) a porovnejte s výsledkem úkolu 12.1.\n",
+    "\n",
+    "**Kontrola.** Nyní vychází **26** komentářů místo původních **25** (rozdíl: **1**; jde o komentáře psané bez diakritiky, které předchozí hledání minulo)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "2018a966",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6b7dd6b6",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "df[\"komentar_n\"] = df[\"komentar\"].fillna(\"\").apply(vycisti)\n",
+    "zminilo_n = df[\"komentar_n\"].str.contains(\"doruc\").sum()\n",
+    "print(zminilo, zminilo_n)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Kdybychom nechali pouze `case=False`, přeskočíme komentáře bez diakritiky. Správný postup je vyčistit text jednou do pomocného sloupce a v něm hledat vzory bez diakritiky.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "29450520",
+   "metadata": {},
+   "source": [
+    "### Úkol 12.3: Témata komentářů\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte slovník `temata`, který každému tématu přiřadí vzor pro `str.contains` (v tvaru **bez diakritiky**, více alternativ se odděluje svislou čárou): `doruceni` → `doruc|kuryr|balik|zasilk`, `cena` → `cen|drah|levn`, `podpora` → `podpor|operator`, `reklamace` → `reklamac`, `kvalita` → `kvalit|sortiment`. Pro každé téma vytvořte pomocí cyklu sloupec `tema_<název>` s hodnotou `True`/`False` a vypište, kolik komentářů se každého týká.\n",
+    "\n",
+    "**Kontrola.** Počty komentářů: doruceni **36**, cena **51**, podpora **20**, reklamace **27**, kvalita **52**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "351d55dd",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "26e9bd7f",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "temata = {\n",
+    "    \"doruceni\": \"doruc|kuryr|balik|zasilk\",\n",
+    "    \"cena\": \"cen|drah|levn\",\n",
+    "    \"podpora\": \"podpor|operator\",\n",
+    "    \"reklamace\": \"reklamac\",\n",
+    "    \"kvalita\": \"kvalit|sortiment\",\n",
+    "}\n",
+    "for nazev, vzor in temata.items():\n",
+    "    df[\"tema_\" + nazev] = df[\"komentar_n\"].str.contains(vzor)\n",
+    "tema_soucty = df[[c for c in df.columns if c.startswith(\"tema_\")]].sum()\n",
+    "tema_soucty\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Cyklus `for` zde prochází **témata** (několik položek), nikoli řádky tabulky. Samotné hledání v řádcích dělá `str.contains` najednou pro celý sloupec. Svislá čára v regulárním výrazu znamená „nebo“. Pozor na příliš krátké vzory: `cen` najde i „cena“, „cenu“, ale hrozí i nechtěné shody. Vždy si několik nalezených komentářů prohlédněte, např. `df.loc[df[\"tema_cena\"], \"komentar\"].head()`.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "bfe8e29a",
+   "metadata": {},
+   "source": [
+    "### Úkol 12.4: Souvisí zmínka s hodnocením?\n",
+    "\n",
+    "**Co se po vás chce.** Porovnejte průměrnou spokojenost s doručením (`spok_doruceni`, 2 desetinná místa) u respondentů, kteří v komentáři zmínili doručení (`tema_doruceni` je `True`), a ostatních. Totéž proveďte pro cenu (`tema_cena`) a `spok_cena`. Pak vypište 5 komentářů o doručení respondentů s nejnižším hodnocením doručení (`spok_doruceni` rovno 1).\n",
+    "\n",
+    "**Kontrola.** Doručení: zmínili **3,44**, nezmínili **3,92**. Cena: zmínili **2,75**, nezmínili **3,54**.\n",
+    "\n",
+    "**Otázka k zamyšlení.** Proč by průměrné hodnocení u těch, kdo téma zmínili, nemuselo vyjít vždy nižší? Co kdyby komentáře byly pochvalné?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "c3ff36fe",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "7d8cfe88",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "print(df.groupby(\"tema_doruceni\")[\"spok_doruceni\"].mean().round(2))\n",
+    "print(df.groupby(\"tema_cena\")[\"spok_cena\"].mean().round(2))\n",
+    "df.loc[df[\"tema_doruceni\"] & (df[\"spok_doruceni\"] == 1), \"komentar\"].head(5)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Lidé o tématu píšou častěji, když je něco rozhořčí, proto mají ti, kdo téma zmínili, nižší průměrné hodnocení. Komentáře s nízkým hodnocením si je vhodné přečíst: čísla říkají **kolik**, text říká **proč**.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "e60ca7a5",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "99123ae4",
+   "metadata": {},
+   "source": [
+    "### Úkol 12.5: Témata podle města\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte pro každé město procento respondentů, jejichž komentář se týká doručení (`groupby(\"mesto\")[\"tema_doruceni\"].mean()`, 1 desetinné místo, seřazeno sestupně). Porovnejte s průměrnou spokojeností s doručením v tomto městě.\n",
+    "\n",
+    "**Kontrola.** Nejvíc se doručení v komentářích zmiňuje v městě **Plzeň** (**16,7 %** respondentů), kde je i nejnižší spokojenost s doručením (**3,03**, město **Plzeň**)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "5a47ffd6",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "01203ef2",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "doruceni_mesto = pd.DataFrame({\n",
+    "    \"zminka_doruceni_%\": (df.groupby(\"mesto\")[\"tema_doruceni\"].mean() * 100).round(1),\n",
+    "    \"spok_doruceni\": df.groupby(\"mesto\")[\"spok_doruceni\"].mean().round(2),\n",
+    "}).sort_values(\"zminka_doruceni_%\", ascending=False)\n",
+    "doruceni_mesto\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Tabulka spojuje dvě informace: z textu (zmínky) a z číselné otázky (hodnocení). Shodují se, což je dobrý signál, že analýza textu dává smysl. **Co z toho plyne.** Plzeň má problém s doručením a zákazníci o něm píšou.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "825c6826",
+   "metadata": {},
+   "source": [
+    "### Úkol 12.6: Nejčastější slova\n",
+    "\n",
+    "**Co se po vás chce.** Zjistěte 10 nejčastějších slov v komentářích. Z `komentar_n` vytáhněte všechna slova (`str.findall(r\"[a-z0-9]+\")`), rozbalte je (`explode`), odstraňte chybějící hodnoty, **stop slova** (běžná slova bez významu, seznam je v nápovědě: `a`, `je`, `na`, `se`, `v`, `jsem`…) a slova kratší než 3 znaky. Vypište `value_counts().head(10)`.\n",
+    "\n",
+    "**Kontrola.** Nejčastější slova: `nakupuji` (40), `pravidelne` (40), `nemam` (40), `vyhrady` (40), `kvalita` (34), … (slova se stejnou četností mohou být v jiném pořadí)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "d4aec39a",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "ee6583a7",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "stop = {\"a\", \"i\", \"je\", \"na\", \"se\", \"s\", \"v\", \"o\", \"u\", \"do\", \"za\", \"to\", \"ale\", \"ani\", \"mi\", \"jsem\", \"jsou\",\n",
+    "        \"byl\", \"byla\", \"bylo\", \"ze\", \"jinde\", \"moc\", \"nez\", \"tu\", \"po\", \"pro\", \"me\", \"nam\", \"tak\", \"uz\", \"si\"}\n",
+    "slova = df[\"komentar_n\"].str.findall(r\"[a-z0-9]+\").explode().dropna()\n",
+    "slova = slova[~slova.isin(stop) & (slova.str.len() > 2)]\n",
+    "top_slova = slova.value_counts().head(10)\n",
+    "top_slova\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `findall` vrátí pro každý komentář seznam slov, `explode` je rozbalí do řádků. **Stop slova** jsou běžná slova, která by jinak vedla tabulku, ale nic neříkají. Poznámka: slova se tu počítají v různých tvarech zvlášť (doručení, doručil), proto je lepší pracovat s kmeny, jako v úkolu 12.3.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "e9edb31e",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 13: Zobecnění: jedna funkce pro všechny otázky\n",
+    "Postup (rozdělit, rozbalit, vyčistit, sjednotit, spočítat) je vždy stejný. Hodí se ho zabalit do **funkce**, kterou pak použijete na libovolnou otázku, i kdybyste dostali odpovědi na „seznam cizích zemí, které jste letos navštívili“. Připravené malé data o cestování (12 respondentů):"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "d9914b33",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "cestovani = pd.DataFrame({\n",
+    "    \"respondent\": range(1, 13),\n",
+    "    \"zeme\": [\"Německo, Itálie, Chorvatsko\", \"itálie,chorvatsko\", \"  Rakousko , německo\", \"Řecko; Itálie\",\n",
+    "             \"nic\", \"Itálie, itálie, Španělsko\", None, \"Chorvatsko\", \"Německo, Slovensko, Rakousko,\",\n",
+    "             \"španělsko a Itálie\", \"Itálie\", \"Rakousko, Německo, Polsko\"],\n",
+    "})\n",
+    "cestovani"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "384ad1e0",
+   "metadata": {},
+   "source": [
+    "### Úkol 13.1: Univerzální funkce\n",
+    "\n",
+    "**Co se po vás chce.** Napište funkci `spocti_odpovedi(serie, oddelovac=r\",\", ignoruj=(\"\", \"nic\", \"-\"))`, která z textové série s odpověďmi vrátí četnosti jednotlivých hodnot: rozdělí podle oddělovače (regulární výraz), rozbalí, vyčistí funkcí `vycisti`, odstraní hodnoty ze seznamu `ignoruj` a **každou hodnotu započítá u respondenta nejvýše jednou** (pokud někdo napíše `Itálie, itálie`, jde o jednu zmínku). Funkci vyzkoušejte na datech `cestovani` s oddělovačem `r\",|;| a \"`.\n",
+    "\n",
+    "**Kontrola.** Výsledek: italie 6, nemecko 4, chorvatsko 3, rakousko 3, spanelsko 2, recko 1, slovensko 1, polsko 1. Itálii navštívilo **6** respondentů z 12 (respondent 6 ji napsal dvakrát, ale počítá se jednou)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "86150c37",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "8781e4b9",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "def spocti_odpovedi(serie, oddelovac=r\",\", ignoruj=(\"\", \"nic\", \"-\")):\n",
+    "    \"\"\"Vrátí četnosti hodnot z odpovědí oddělených oddělovačem (každá hodnota max. jednou na respondenta).\"\"\"\n",
+    "    polozky = serie.dropna().str.split(oddelovac, regex=True).explode().apply(vycisti)\n",
+    "    polozky = polozky[~polozky.isin(ignoruj)]\n",
+    "    tab = polozky.reset_index().drop_duplicates()        # jeden respondent = jedna zmínka\n",
+    "    return tab.iloc[:, -1].value_counts()\n",
+    "\n",
+    "zeme_pocty = spocti_odpovedi(cestovani[\"zeme\"], oddelovac=r\",|;| a \")\n",
+    "zeme_pocty\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `reset_index().drop_duplicates()` vytvoří dvojice (respondent, hodnota) a odstraní opakování téže dvojice. Funkce používá `vycisti` z úkolu 11.2, proto jsou země bez diakritiky a malými písmeny. Pro zobrazení by bylo možné doplnit slovník zpět na správné názvy.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "19565f10",
+   "metadata": {},
+   "source": [
+    "### Úkol 13.2: Funkce na dotazníku\n",
+    "\n",
+    "**Co se po vás chce.** Použijte funkci `spocti_odpovedi` na sloupec `konkurence` (oddělovač `r\",| a \"`, doplňte do `ignoruj` také `zadny` a `nenakupuji jinde`) a výsledek porovnejte s výsledkem úkolu 11.4 (před sjednocením variant se čísla budou lišit; po použití slovníku `sjednoceni` by měla být shodná). Zjistěte, kolik variant zbývá, a které položky chybí ve slovníku.\n",
+    "\n",
+    "**Kontrola.** Před sjednocením je **12** různých hodnot, po sjednocení **5** (konkurenti: papironline, sesitek, pisarna.cz, officebox, kancelar24). Nejčastější konkurent má **173** respondentů."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "c1a3efb2",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "d3e81beb",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "kon = spocti_odpovedi(df[\"konkurence\"], oddelovac=r\",| a \",\n",
+    "                      ignoruj=(\"\", \"nic\", \"-\", \"zadny\", \"nenakupuji jinde\"))\n",
+    "print(len(kon))\n",
+    "kon_sjednoceno = kon.rename(index=sjednoceni).groupby(level=0).sum().sort_values(ascending=False)\n",
+    "kon_sjednoceno\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Funkci lze použít na jakoukoli otázku stejné povahy. Krok „sjednocení“ jsme nechali mimo funkci, protože slovník závisí na konkrétních datech. Použili jsme `rename(index=slovník)` a seskupení (`groupby(level=0).sum()`), které sečte varianty téhož konkurenta.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6e6658e4",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 14: Spojování tabulek (`merge`) na datech o prodejích\n",
+    "Dosud jsme pracovali s jednou tabulkou. Data bývají rozdělená do více tabulek (stejně jako v relační databázi) a před analýzou je potřeba je **spojit**. Pracujeme s daty o prodeji kancelářských potřeb v roce 2025 ze dvou souborů:\n",
+    "\n",
+    "| Soubor | Obsah | Klíč |\n",
+    "|---|---|---|\n",
+    "| `prodeje.csv` | jedna objednávka na řádek: `id_objednavky`, `datum`, `kod_produktu`, `region`, `mnozstvi`, `typ_zakaznika` (Firma/Jednotlivec), `sleva` (v %) | `kod_produktu` |\n",
+    "| `produkty.csv` | jeden produkt na řádek: `kod_produktu`, `nazev`, `kategorie`, `nakupni_cena`, `prodejni_cena` (v Kč za kus) | `kod_produktu` |\n",
+    "\n",
+    "**Klíč** je sloupec, podle kterého se řádky obou tabulek párují. Zde je to `kod_produktu`: v tabulce `produkty` je každý kód **jednou** (vztah 1), v tabulce `prodeje` se opakuje (vztah N). Funkce `merge` odpovídá příkazu `JOIN` z SQL. Řádky spojíme tak, že ke každé objednávce **připojíme údaje o jejím produktu**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "13680e47",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "print(Path(\"prodeje.csv\").exists(), Path(\"produkty.csv\").exists())"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "45295f76",
+   "metadata": {},
+   "source": [
+    "### Úkol 14.1: Načtení a prohlídka obou tabulek\n",
+    "\n",
+    "**Co se po vás chce.** Načtěte `prodeje.csv` do proměnné `prodeje` (oddělovač středník, `datum` jako datum, den je první) a `produkty.csv` do proměnné `produkty` (středník, desetinná čárka). Vypište rozměry obou tabulek, počet duplicitních řádků v `prodeje` a počet chybějících hodnot v každém sloupci `prodeje`.\n",
+    "\n",
+    "**Kontrola.** `prodeje` má rozměr `(405, 7)`, `produkty` `(12, 5)`. V `prodeje` jsou **5** duplicitních řádků a chybí **7** hodnot ve sloupci `region` (jiné sloupce jsou úplné)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "d947c231",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "be6e42aa",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "prodeje = pd.read_csv(\"prodeje.csv\", sep=\";\", parse_dates=[\"datum\"], dayfirst=True)\n",
+    "produkty = pd.read_csv(\"produkty.csv\", sep=\";\", decimal=\",\")\n",
+    "print(prodeje.shape, produkty.shape)\n",
+    "print(prodeje.duplicated().sum())\n",
+    "print(prodeje.isna().sum())\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Tabulka `produkty` obsahuje 12 produktů, každý jednou. Duplicitní řádky jsou celé shodné objednávky (stejné `id_objednavky`).\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "f6c3347e",
+   "metadata": {},
+   "source": [
+    "### Úkol 14.2: Vyčištění prodejů\n",
+    "\n",
+    "**Co se po vás chce.** Odstraňte z `prodeje` duplicitní řádky a chybějící `region` nahraďte textem `Neuvedeno`. Vypište počet řádků po vyčištění a počet objednávek z regionu `Neuvedeno`. Pak ověřte, že je `id_objednavky` jedinečné.\n",
+    "\n",
+    "**Kontrola.** Po vyčištění zůstane **400** objednávek, z regionu `Neuvedeno` je **7** a `is_unique` vypíše `True`."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "40cfc7f1",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "ceb92977",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "prodeje = prodeje.drop_duplicates()\n",
+    "prodeje[\"region\"] = prodeje[\"region\"].fillna(\"Neuvedeno\")\n",
+    "print(len(prodeje))\n",
+    "print((prodeje[\"region\"] == \"Neuvedeno\").sum())\n",
+    "print(prodeje[\"id_objednavky\"].is_unique)\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `fillna(hodnota)` nahradí chybějící hodnoty zadanou hodnotou. U kategorie „region“ dává smysl vlastní kategorie `Neuvedeno` (na rozdíl od čísel, kde bychom nic nedoplňovali). `is_unique` ověří, že se žádné ID neopakuje.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "0a15e1f9",
+   "metadata": {},
+   "source": [
+    "### Úkol 14.3: Spojení tabulek\n",
+    "\n",
+    "**Co se po vás chce.** Připojte k tabulce `prodeje` údaje z tabulky `produkty` podle sloupce `kod_produktu` a výsledek uložte do proměnné `data`. Použijte `how=\"left\"` (zachovají se všechny objednávky) a parametr `validate=\"m:1\"` (pandas ohlásí chybu, pokud by se kód v `produkty` opakoval). Zkontrolujte, že `data` má stejný počet řádků jako `prodeje` a že nikde nechybí `nazev`.\n",
+    "\n",
+    "**Kontrola.** `data` má rozměr `(400, 11)` (400 řádků jako `prodeje` a 7 + 4 nových sloupců), kontrola počtu vypíše `True` a chybějících názvů je **0**.\n",
+    "\n",
+    "**Otázka k zamyšlení.** Co by se stalo s počtem řádků a se součtem tržeb, kdyby se v tabulce `produkty` objevil kód `P01` dvakrát?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "a0f020c5",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "756a4a1d",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "data = prodeje.merge(produkty, on=\"kod_produktu\", how=\"left\", validate=\"m:1\")\n",
+    "print(data.shape)\n",
+    "print(len(data) == len(prodeje))\n",
+    "print(data[\"nazev\"].isna().sum())\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `merge(on=klíč)` spáruje řádky se shodným klíčem. `how=\"left\"` zachová všechny řádky levé tabulky (i ty bez shody, kterým by údaje z pravé tabulky chyběly), `how=\"inner\"` jen řádky se shodou v obou tabulkách. Po každém spojení je dobré ověřit **počet řádků**: kdyby se klíč v pravé tabulce opakoval, řádky by se namnožily a součty by byly chybné.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a8777865",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "96a84a03",
+   "metadata": {},
+   "source": [
+    "### Úkol 14.4: Tržba a marže\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte sloupec `trzba` (tržba objednávky po slevě v Kč) jako `mnozstvi * prodejni_cena * (1 - sleva / 100)` a sloupec `marze` (zisk) jako `trzba - mnozstvi * nakupni_cena`. Vypište celkovou tržbu a celkovou marži za rok, zaokrouhlenou na celé Kč.\n",
+    "\n",
+    "**Kontrola.** Celková tržba je **327 759 Kč** a celková marže **128 673 Kč**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "f4c43ff3",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "60be0627",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "data[\"trzba\"] = data[\"mnozstvi\"] * data[\"prodejni_cena\"] * (1 - data[\"sleva\"] / 100)\n",
+    "data[\"marze\"] = data[\"trzba\"] - data[\"mnozstvi\"] * data[\"nakupni_cena\"]\n",
+    "print(round(data[\"trzba\"].sum()), round(data[\"marze\"].sum()))\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Výraz používá sloupce z obou původních tabulek najednou, což je možné až po spojení. Sleva se uvádí v procentech, proto `sleva / 100`.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "45c96d3e",
+   "metadata": {},
+   "source": [
+    "### Úkol 14.5: Tržby podle kategorie\n",
+    "\n",
+    "**Co se po vás chce.** Pomocí `groupby` spočítejte pro každou kategorii produktů počet objednávek, celkovou tržbu a celkovou marži. Použijte `agg` s pojmenovanými sloupci, seřaďte sestupně podle tržby a zaokrouhlete na celé Kč.\n",
+    "\n",
+    "**Kontrola.** Nejvyšší tržbu má **Papír** (167 982 Kč), nejnižší **Technika** (33 700 Kč). Nejvyšší marži má **Papír**.\n",
+    "\n",
+    "**Otázka k zamyšlení.** Má kategorie s nejvyšší tržbou také nejvyšší marži na jednu objednávku? Co by to mohlo znamenat pro nákup zboží?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "e6c749df",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "e5242e90",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "kategorie = data.groupby(\"kategorie\").agg(\n",
+    "    objednavek=(\"id_objednavky\", \"count\"),\n",
+    "    trzba=(\"trzba\", \"sum\"),\n",
+    "    marze=(\"marze\", \"sum\"),\n",
+    ").round(0).sort_values(\"trzba\", ascending=False)\n",
+    "kategorie\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Funguje stejně jako `groupby` u dotazníku, jen nad spojenou tabulkou. Kategorie (`kategorie`) pochází z tabulky `produkty`, kterou jsme připojili.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "7b4f19c2",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "2ee9d1d7",
+   "metadata": {},
+   "source": [
+    "### Úkol 14.6: Tržby podle měsíců a kategorií\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte sloupec `mesic` (číslo měsíce z data pomocí `data[\"datum\"].dt.month`) a kontingenční tabulku `pd.pivot_table`: řádky `mesic`, sloupce `kategorie`, v buňkách součet `trzba` zaokrouhlený na celé Kč. Přidejte součty (`margins=True`, `margins_name=\"Celkem\"`).\n",
+    "\n",
+    "**Kontrola.** Tabulka má 13 řádků (12 měsíců a součet). Nejsilnější měsíc je **11. (listopad)** s tržbou **44 676 Kč**, celkem za rok **327 759 Kč**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "3d95ea4f",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "fa316c6b",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "data[\"mesic\"] = data[\"datum\"].dt.month\n",
+    "mesicni = pd.pivot_table(data, index=\"mesic\", columns=\"kategorie\", values=\"trzba\",\n",
+    "                         aggfunc=\"sum\", margins=True, margins_name=\"Celkem\").round(0)\n",
+    "mesicni\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Přístup `.dt` umožňuje vybírat části data (`.dt.month`, `.dt.year`, `.dt.day_name()`). Číslo měsíce použijeme jako řádky kontingenční tabulky.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "daa5480a",
+   "metadata": {},
+   "source": [
+    "### Úkol 14.7: Nejvýnosnější produkty\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte tržbu podle **názvu produktu** (`nazev`), seřaďte sestupně a vypište první tři. Spojení umožňuje pracovat s názvem produktu, který v tabulce `prodeje` vůbec nebyl.\n",
+    "\n",
+    "**Kontrola.** První tři: **Kopírovací papír A4** (92 862 Kč), **Barevný papír A4** (49 588 Kč), **Zvýrazňovače, sada** (31 668 Kč)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "833bc028",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "00aacd82",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "top3 = data.groupby(\"nazev\")[\"trzba\"].sum().sort_values(ascending=False).head(3).round(0)\n",
+    "top3\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Stejné `groupby`, jen seskupujeme podle sloupce, který přišel z druhé tabulky.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "f5167229",
+   "metadata": {},
+   "source": [
+    "### Úkol 14.8: Typ zákazníka a výše slevy\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte kontingenční tabulku `crosstab`: řádky `typ_zakaznika`, sloupce `sleva`, v buňkách procenta v rámci řádku (součet řádku 100 %). Zaokrouhlete na 1 desetinné místo a porovnejte, zda firmy dostávají větší slevy než jednotlivci.\n",
+    "\n",
+    "**Kontrola.** Firmy dostaly slevu 0 % v **41,8 %** objednávek a slevu 10 % v **20,7 %**; jednotlivci slevu 0 % v **80,0 %**.\n",
+    "\n",
+    "**Otázka k zamyšlení.** Dává tento výsledek smysl z hlediska obchodní strategie? Jaký další údaj by bylo potřeba, abychom mohli posoudit, zda se sleva firmám vyplatila?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "5e832d81",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "ee85510e",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "sleva_tab = (pd.crosstab(data[\"typ_zakaznika\"], data[\"sleva\"], normalize=\"index\") * 100).round(1)\n",
+    "sleva_tab\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `normalize=\"index\"` počítá procenta po řádcích. **Co z toho plyne.** Firmy dostávají slevy výrazně častěji než jednotlivci.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "89925f4a",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "26785997",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 15: Shrnutí a uložení\n",
+    "Poslední krok: výsledky uložíme a shrneme závěry vlastními slovy."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "abd97d6c",
+   "metadata": {},
+   "source": [
+    "### Úkol 15.1: Uložení výsledků\n",
+    "\n",
+    "**Co se po vás chce.** Uložte vyčištěnou tabulku `df` do souboru `dotaznik_vycisteny.csv` (středník, desetinná čárka, kódování `utf-8-sig`, bez indexu) a tabulku `souhrn_mesta` do Excelu `souhrn_mesta.xlsx`. Pro Excel je potřeba balíček `openpyxl` (v Colab je k dispozici, lokálně `pip install openpyxl`). Otevřete uložené soubory a zkontrolujte je.\n",
+    "\n",
+    "**Kontrola.** Po načtení `dotaznik_vycisteny.csv` zpět musí mít tabulka **640** řádků a **40** sloupců (v `df` je 41 sloupců, ale sloupec `kategorie_seznam` jsme neukládali)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "a207a6a4",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "214019fb",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "df.drop(columns=[\"kategorie_seznam\"]).to_csv(\"dotaznik_vycisteny.csv\", sep=\";\", decimal=\",\", index=False, encoding=\"utf-8-sig\")\n",
+    "souhrn_mesta.to_excel(\"souhrn_mesta.xlsx\", sheet_name=\"Mesta\")\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `index=False` neuloží číslování řádků jako sloupec. Sloupec `kategorie_seznam` obsahuje seznamy, které CSV neumí uložit jako pole (uložil by se text `['Papír', 'Archivace']`), proto ho před uložením vynecháme (`drop`); původní `kategorie_nakupu` v souboru zůstává. `utf-8-sig` přidá značku, díky které český Excel správně zobrazí diakritiku.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "77cea457",
+   "metadata": {},
+   "source": [
+    "### Úkol 15.2: Zpráva pro vedení\n",
+    "Napište **5 až 6 vět** pro vedení firmy: co jste zjistili. Opřete se o čísla z cvičení. Doporučená struktura:\n",
+    "1. Celková spokojenost a NPS.\n",
+    "2. Město s nejnižší spokojeností a pravděpodobný důvod.\n",
+    "3. Co ukázaly kontingenční tabulky (frekvence nakupování, způsob doručení).\n",
+    "4. Co ukázaly korelace a co z nich **neplyne**.\n",
+    "5. Co ukázaly textové odpovědi (nejčastější kategorie a konkurent, témata komentářů).\n",
+    "6. Omezení dat (kolik respondentů, jaké chybějící hodnoty, nereprezentativní vzorek).\n",
+    "\n",
+    "**Vaše zpráva:** *(napište zde)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "f20bfd07",
+   "metadata": {},
+   "source": [
+    "### Úkol 15.3: Poznámka k AI\n",
+    "Vyplňte tabulku pro aspoň tři úkoly: co jste AI zadali, co vám vrátila a co jste museli opravit nebo zamítnout.\n",
+    "\n",
+    "| Úkol | Co jsem zadal/a AI | Co AI vrátila špatně nebo jinak | Co jsem opravil/a |\n",
+    "|---|---|---|---|\n",
+    "| | | | |\n",
+    "| | | | |\n",
+    "| | | | |\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "20c354ed",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Zdroje\n",
+    "- The pandas development team. *pandas documentation*: User Guide, `read_csv`, `DataFrame.groupby`, `pandas.crosstab`, `pandas.pivot_table`, `DataFrame.corr`. https://pandas.pydata.org/docs/\n",
+    "- McKinney, W. (2022). *Python for Data Analysis*, 3rd ed. O'Reilly Media.\n",
+    "- Reichheld, F. F. (2003). The One Number You Need to Grow. *Harvard Business Review* 81(12), 46–54.\n"
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "name": "python"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}

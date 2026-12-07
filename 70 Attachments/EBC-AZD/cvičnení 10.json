@@ -1,0 +1,1163 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "96f50c96",
+   "metadata": {},
+   "source": [
+    "# Cvičení: vizualizace dat v Pythonu\n",
+    "\n",
+    "**Automatické zpracování dat · PEF MENDELU**\n",
+    "\n",
+    "## Situace\n",
+    "Navazujeme na cvičení z pandas. Máte stejná data jako minule: **dotazník spokojenosti zákazníků** (640 respondentů z osmi měst) a **prodeje kancelářských potřeb** za rok 2025 (400 objednávek, 12 produktů). Vedení firmy nechce tabulky, chce **obrázky**: na jedné straně přehled spokojenosti zákazníků, na druhé přehled prodejů. Vaším úkolem je data nejen správně nakreslit, ale také **posoudit, zda graf říká pravdu a je čitelný**.\n",
+    "\n",
+    "## Co se v cvičení naučíte\n",
+    "Podle přednášky „Vizualizace dat“: zvolit vhodný typ grafu, nakreslit ho v knihovně **matplotlib** (základ), v **seaborn** (statistické grafy, hezčí výchozí vzhled) a **plotly** (interaktivní grafy), několik grafů složit do jednoho obrázku, graf uložit do souboru a **zkontrolovat a opravit** špatný graf.\n",
+    "\n",
+    "## Jak se cvičení pracuje\n",
+    "Stejně jako minule: každý úkol má **zadání**, **kontrolu** (co má graf ukazovat, včetně čísel, která si ověříte), prázdnou buňku pro váš kód a **nápovědu** s ukázkou řešení. Kód píšete **s pomocí AI**.\n",
+    "\n",
+    "### Práce s AI při kreslení grafů\n",
+    "1. Sdělte AI **kontext**: názvy a typy sloupců (výstup `df.dtypes`, `df.head()`), použitou knihovnu (matplotlib, seaborn, plotly) a **co má graf sdělit**, ne jen jeho typ.\n",
+    "2. Požádejte o **kód**, ne o obrázek. Kód spusťte a výsledek **vždy porovnejte s kontrolou**.\n",
+    "3. Graf posuďte podle **kontrolního seznamu** níže. AI často vygeneruje graf, který „vypadá hezky“, ale má zkrácenou osu, chybné popisky nebo zbytečné barvy.\n",
+    "4. Chybu opravujte **dalším dotazem** (co je špatně a jak to má vypadat), ne ručním laděním všeho.\n",
+    "5. Kód musíte rozumět: každý řádek, který nechápete, si nechte vysvětlit.\n",
+    "6. Na konci vyplňte poznámku k AI (úkol 6.2), využijete ji v prohlášení o použití AI v projektu.\n",
+    "\n",
+    "```text\n",
+    "Pracuji v Jupyter Notebooku, používám pandas a matplotlib. Mám DataFrame df.\n",
+    "Sloupce a typy: <vložte výstup df.dtypes>\n",
+    "Prvních pár řádků: <vložte výstup df.head()>\n",
+    "\n",
+    "Úkol: nakresli <typ grafu>, který ukáže <sdělení>.\n",
+    "Požadavky: název grafu, popisky os s jednotkami, seřazené hodnoty, bez zbytečných ozdob.\n",
+    "Napiš kód s komentáři a vysvětli, k čemu slouží jednotlivé parametry.\n",
+    "```\n",
+    "\n",
+    "### Kontrolní seznam dobrého grafu\n",
+    "| Otázka | Co ověřit |\n",
+    "|---|---|\n",
+    "| Sdělení | Je vidět hlavní zjištění? Říká ho **název** (ne jen „Spokojenost podle města“, ale „Plzeň je nejméně spokojená“)? |\n",
+    "| Správný typ | Odpovídá typ grafu otázce (porovnání, vývoj v čase, rozdělení, vztah)? |\n",
+    "| Osy | Mají popisky **s jednotkami**? U sloupcového grafu začíná osa od nuly? |\n",
+    "| Řazení | Jsou kategorie seřazené smysluplně (obvykle podle hodnoty)? |\n",
+    "| Barvy | Jsou použité střídmě, mají význam (zvýraznění, kladné/záporné) a jsou rozlišitelné i pro barvoslepé? |\n",
+    "| Čitelnost | Nepřekrývají se popisky? Je legenda opravdu potřeba? |\n",
+    "| Poctivost | Nezkresluje graf (zkrácená osa, 3D, ořezaná data)? |\n",
+    "| Zdroj | Je uvedený zdroj nebo velikost vzorku, kde je to důležité? |\n",
+    "\n",
+    "### Základní pojmy\n",
+    "- **Figure** (obrázek) je celé plátno; **Axes** (osy, „podgraf“) je jedna oblast s grafem. Jeden obrázek může obsahovat více Axes.\n",
+    "- **Kategoriální proměnná** má konečný počet hodnot (město), **numerická** je číslo (věk, tržba).\n",
+    "- **Medián** je prostřední hodnota seřazených dat, **korelace (r)** je míra lineárního vztahu dvou proměnných (−1 až +1).\n",
+    "- **Heatmapa** (teplotní mapa) je tabulka, v níž je hodnota znázorněná barvou buňky.\n",
+    "- **Výraz** je předpis pro zjištění hodnoty složený z operandů a operátorů, například `df[\"a\"] * 2`.\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "55157994",
+   "metadata": {},
+   "source": [
+    "## Příprava prostředí a dat\n",
+    "První buňka načte knihovny a nastaví jednotný vzhled grafů. Barvy jsou zvolené tak, aby byly rozlišitelné i pro lidi s poruchou barvocitu: **modrá** (hlavní barva), **oranžová** (zvýraznění pozornosti nebo záporná hodnota) a **šedá** (vše ostatní). Tento postup se doporučuje: *zvýraznit jedno, ostatní utlumit*."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "47489f46",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "import pandas as pd\n",
+    "import numpy as np\n",
+    "import matplotlib.pyplot as plt\n",
+    "import seaborn as sns\n",
+    "from pathlib import Path\n",
+    "from matplotlib.colors import LinearSegmentedColormap\n",
+    "\n",
+    "MODRA, ORANZOVA, AQUA, SEDA = \"#2a78d6\", \"#eb6834\", \"#1baf7a\", \"#b8b7b0\"\n",
+    "TEXT, TEXT2 = \"#0b0b0b\", \"#52514e\"\n",
+    "DIVERG = LinearSegmentedColormap.from_list(\"diverg\", [ORANZOVA, \"#f1f0ec\", MODRA])   # oranžová − šedá + modrá\n",
+    "\n",
+    "plt.rcParams.update({\n",
+    "    \"figure.dpi\": 110, \"figure.figsize\": (7, 4), \"font.size\": 10,\n",
+    "    \"axes.titlesize\": 13, \"axes.titleweight\": \"bold\", \"axes.titlelocation\": \"left\",\n",
+    "    \"axes.spines.top\": False, \"axes.spines.right\": False,\n",
+    "    \"axes.edgecolor\": TEXT2, \"axes.labelcolor\": TEXT2, \"text.color\": TEXT,\n",
+    "    \"xtick.color\": TEXT2, \"ytick.color\": TEXT2,\n",
+    "    \"axes.grid\": True, \"axes.grid.axis\": \"y\", \"grid.color\": \"#e6e5e0\", \"axes.axisbelow\": True,\n",
+    "})\n",
+    "MESICE = [\"led\", \"úno\", \"bře\", \"dub\", \"kvě\", \"čvn\", \"čvc\", \"srp\", \"zář\", \"říj\", \"lis\", \"pro\"]"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "34345269",
+   "metadata": {},
+   "source": [
+    "Další buňka připraví data. Shrnuje vše, co jste dělali v cvičení z pandas (čištění, nové sloupce, spojení tabulek). Pokud nemáte soubory `dotaznik_spokojenost.csv`, `prodeje.csv` a `produkty.csv` ve stejné složce jako notebook (v Colabu je nahrajte přes panel **Soubory**), buňka skončí chybou."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "897bd541",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# --- dotazník ---\n",
+    "df = pd.read_csv(\"dotaznik_spokojenost.csv\", sep=\";\", decimal=\",\",\n",
+    "                 parse_dates=[\"datum_vyplneni\"], dayfirst=True).drop_duplicates()\n",
+    "df[\"rok_narozeni\"] = df[\"rok_narozeni\"].where(df[\"rok_narozeni\"].between(1931, 2008))\n",
+    "df[\"vek\"] = 2026 - df[\"rok_narozeni\"]\n",
+    "df[\"vekova_skupina\"] = pd.cut(df[\"vek\"], bins=[17, 29, 44, 59, 120],\n",
+    "                              labels=[\"18–29\", \"30–44\", \"45–59\", \"60+\"])\n",
+    "df[\"nps_kategorie\"] = pd.cut(df[\"doporuceni_0_10\"], bins=[-1, 6, 8, 10],\n",
+    "                             labels=[\"kritik\", \"pasivní\", \"promotér\"])\n",
+    "df[\"prum_hodnota_objednavky\"] = df[\"celkem_zaplaceno_12m\"] / df[\"pocet_objednavek_12m\"]\n",
+    "\n",
+    "# --- prodeje a produkty ---\n",
+    "prodeje = pd.read_csv(\"prodeje.csv\", sep=\";\", parse_dates=[\"datum\"], dayfirst=True).drop_duplicates()\n",
+    "prodeje[\"region\"] = prodeje[\"region\"].fillna(\"Neuvedeno\")\n",
+    "produkty = pd.read_csv(\"produkty.csv\", sep=\";\", decimal=\",\")\n",
+    "data = prodeje.merge(produkty, on=\"kod_produktu\", how=\"left\", validate=\"m:1\")\n",
+    "data[\"trzba\"] = data[\"mnozstvi\"] * data[\"prodejni_cena\"] * (1 - data[\"sleva\"] / 100)\n",
+    "data[\"mesic\"] = data[\"datum\"].dt.month\n",
+    "\n",
+    "print(df.shape, data.shape)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "fcd24681",
+   "metadata": {},
+   "source": [
+    "Proměnné: `df` je dotazník (640 respondentů, s novými sloupci `vek`, `vekova_skupina`, `nps_kategorie`, `prum_hodnota_objednavky`), `data` jsou prodeje spojené s produkty (400 objednávek, se sloupci `trzba` a `mesic`). Výpis by měl být `(640, 23) (400, 13)`."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "b2ff7272",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 1: Jaký graf zvolit\n",
+    "Než něco nakreslíte, ujasněte si **otázku**, na kterou graf odpovídá. Podle otázky se volí typ grafu:\n",
+    "\n",
+    "| Otázka | Typ grafu |\n",
+    "|---|---|\n",
+    "| Porovnání hodnot mezi kategoriemi | sloupcový (nebo vodorovný) |\n",
+    "| Vývoj v čase | spojnicový |\n",
+    "| Rozdělení jedné číselné veličiny | histogram, krabicový graf (boxplot) |\n",
+    "| Vztah dvou číselných veličin | bodový graf (scatter) |\n",
+    "| Složení celku (podíly) | skládaný sloupcový graf (100 %), výjimečně koláčový |\n",
+    "| Dvě kategorie a hodnota v buňkách | heatmapa |"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "8339452c",
+   "metadata": {},
+   "source": [
+    "### Úkol 1.1: Přiřaďte graf k otázce\n",
+    "\n",
+    "**Co se po vás chce.** Ke každé otázce napište, jaký typ grafu byste zvolili, a jednou větou proč. Použijte tabulku výše (nebo se zeptejte AI a její odpověď posuďte).\n",
+    "\n",
+    "1. Která města jsou nejvíc a nejméně spokojená?\n",
+    "2. Jak se vyvíjely tržby během roku 2025?\n",
+    "3. Jak jsou rozdělené roční útraty zákazníků (jsou hodně nízké, hodně vysoké)?\n",
+    "4. Souvisí věk zákazníka s počtem objednávek?\n",
+    "5. Jak se liší struktura promotérů, pasivních a kritiků v jednotlivých městech?\n",
+    "6. Jak často se nakupuje (čtyři frekvence) v jednotlivých městech?\n",
+    "\n",
+    "**Vaše odpověď:** *(napište zde)*\n",
+    "\n",
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b></summary>\n",
+    "\n",
+    "1. Vodorovný sloupcový graf, seřazený podle hodnoty (porovnání kategorií).\n",
+    "2. Spojnicový graf (vývoj v čase, spojnice vede oko od měsíce k měsíci).\n",
+    "3. Histogram (rozdělení jedné číselné veličiny), případně boxplot.\n",
+    "4. Bodový graf (vztah dvou číselných veličin), s regresní přímkou.\n",
+    "5. Skládaný sloupcový graf do 100 % (složení celku, porovnání mezi městy).\n",
+    "6. Heatmapa z kontingenční tabulky (dvě kategorie, hodnota v buňce).\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "8bdf5210",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 2: Základní grafy v matplotlibu\n",
+    "**Matplotlib** je základní knihovna pro grafy v Pythonu. Typický postup: `fig, ax = plt.subplots()` vytvoří obrázek a osy, na `ax` zavoláme kreslicí metodu (`ax.bar`, `ax.barh`, `ax.hist`, `ax.scatter`, `ax.plot`), pak nastavíme název (`ax.set_title`), popisky os (`ax.set_xlabel`, `ax.set_ylabel`) a nakonec `plt.show()`."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "ec02e3fb",
+   "metadata": {},
+   "source": [
+    "### Úkol 2.1: Sloupcový graf: spokojenost podle města\n",
+    "\n",
+    "**Co se po vás chce.** Nakreslete sloupcový graf průměrné celkové spokojenosti (`spok_celkova`) podle města, města seřaďte od nejspokojenějšího po nejméně spokojené. **Nejméně spokojené město zvýrazněte oranžově**, ostatní jsou modré. Osa y je od 0 do 5 (sloupcový graf má začínat od nuly). Nad sloupce vypište hodnoty (`ax.bar_label`). Název grafu má říkat zjištění, osa y má popisek.\n",
+    "\n",
+    "**Kontrola.** Nejvyšší sloupec je **Ostrava** (3,97), nejnižší **Plzeň** (3,24) a je oranžový. Města jsou seřazená sestupně, osa y začíná od nuly."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "474225d3",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "c69943e7",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "spok = df.groupby(\"mesto\")[\"spok_celkova\"].mean().sort_values(ascending=False)\n",
+    "barvy = [ORANZOVA if m == spok.idxmin() else MODRA for m in spok.index]\n",
+    "\n",
+    "fig, ax = plt.subplots(figsize=(8, 4))\n",
+    "sloupce = ax.bar(spok.index, spok.values, color=barvy)\n",
+    "ax.bar_label(sloupce, labels=[f\"{v:.2f}\".replace(\".\", \",\") for v in spok.values], padding=3)\n",
+    "ax.set_ylim(0, 5)\n",
+    "ax.set_ylabel(\"Průměrná celková spokojenost (1–5)\")\n",
+    "ax.set_title(f\"{spok.idxmin()} je nejméně spokojené město\")\n",
+    "plt.xticks(rotation=30, ha=\"right\")\n",
+    "plt.tight_layout()\n",
+    "plt.show()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `sort_values` zajistí řazení, seznam `barvy` se skládá výrazem pro každé město zvlášť. `ax.bar_label` vypíše hodnoty nad sloupce. Osa y od 0 do 5 je poctivá: rozdíl mezi 3,24 a 3,97 je vidět, ale není nafouknutý.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "fa171900",
+   "metadata": {},
+   "source": [
+    "### Úkol 2.2: Vodorovný sloupcový graf: NPS podle města\n",
+    "\n",
+    "**Co se po vás chce.** **NPS** (Net Promoter Score) je podíl promotérů minus podíl kritiků v procentních bodech. Spočítejte NPS pro každé město a nakreslete **vodorovný** sloupcový graf (`ax.barh`) seřazený od nejlepšího (nahoře) po nejhorší. Kladné hodnoty modře, záporné oranžově. Přidejte svislou čáru v nule (`ax.axvline`).\n",
+    "\n",
+    "**Kontrola.** Nejvyšší NPS má **Ostrava** (30,4), nejnižší **Plzeň** (−30,3). Záporné sloupce jsou oranžové: Plzeň, Praha, Brno.\n",
+    "\n",
+    "**Otázka k zamyšlení.** Který název grafu je lepší: „NPS podle města“, nebo věta, která říká zjištění? Proč?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "66e1d5e7",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "928dfe0e",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "pod = pd.crosstab(df[\"mesto\"], df[\"nps_kategorie\"], normalize=\"index\") * 100\n",
+    "nps = (pod[\"promotér\"] - pod[\"kritik\"]).sort_values()      # barh kreslí od spodu, proto vzestupně\n",
+    "barvy = [MODRA if v >= 0 else ORANZOVA for v in nps.values]\n",
+    "\n",
+    "fig, ax = plt.subplots(figsize=(8, 4))\n",
+    "ax.barh(nps.index, nps.values, color=barvy)\n",
+    "ax.axvline(0, color=TEXT2, linewidth=1)\n",
+    "ax.set_xlabel(\"NPS (procentní body)\")\n",
+    "ax.set_title(\"Tři města mají víc kritiků než promotérů\")\n",
+    "ax.grid(axis=\"y\", visible=False)\n",
+    "ax.grid(axis=\"x\", visible=True)\n",
+    "plt.tight_layout()\n",
+    "plt.show()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Vodorovné sloupce se hodí pro delší popisky kategorií. `barh` kreslí první kategorii dole, proto řadíme vzestupně. Při záporných hodnotách je nulová čára důležitá pro orientaci. **Pozor:** název grafu vždy napište podle vlastního výsledku, ne podle příkladu.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "35e65b6a",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6ef775e5",
+   "metadata": {},
+   "source": [
+    "### Úkol 2.3: Histogram: roční útrata\n",
+    "\n",
+    "**Co se po vás chce.** Nakreslete histogram `celkem_zaplaceno_12m` (20 intervalů, `bins=20`, bez chybějících hodnot) a přidejte dvě svislé čáry: **průměr** a **medián**. Popište je pomocí legendy. Osa x v Kč, osa y počet respondentů.\n",
+    "\n",
+    "**Kontrola.** Průměr je **10 494 Kč**, medián **9 202 Kč**. Rozdělení je zešikmené doprava (dlouhý pravý „ocas“), proto je průměr vyšší než medián."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "d585062e",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "a61609d0",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "utrata = df[\"celkem_zaplaceno_12m\"].dropna()\n",
+    "prumer, median = utrata.mean(), utrata.median()\n",
+    "\n",
+    "fig, ax = plt.subplots(figsize=(8, 4))\n",
+    "ax.hist(utrata, bins=20, color=MODRA, edgecolor=\"white\")\n",
+    "ax.axvline(prumer, color=ORANZOVA, linewidth=2, label=f\"průměr {prumer:,.0f} Kč\".replace(\",\", \" \"))\n",
+    "ax.axvline(median, color=TEXT, linewidth=2, linestyle=\"--\", label=f\"medián {median:,.0f} Kč\".replace(\",\", \" \"))\n",
+    "ax.set_xlabel(\"Roční útrata (Kč)\")\n",
+    "ax.set_ylabel(\"Počet respondentů\")\n",
+    "ax.set_title(\"Roční útraty jsou zešikmené doprava\")\n",
+    "ax.legend(frameon=False)\n",
+    "plt.tight_layout()\n",
+    "plt.show()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `bins` určuje počet intervalů. `edgecolor=\"white\"` oddělí sloupce tenkou čarou. Dvě svislé čáry ukazují, že u zešikmených dat se průměr a medián liší.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "1702c618",
+   "metadata": {},
+   "source": [
+    "### Úkol 2.4: Bodový graf: věk a počet objednávek\n",
+    "\n",
+    "**Co se po vás chce.** Nakreslete bodový graf: osa x `vek`, osa y `pocet_objednavek_12m` (bez respondentů, kterým věk chybí). Body polopřůhledné (`alpha=0.4`). Přidejte **regresní přímku** (`np.polyfit(x, y, 1)` a `np.poly1d`) a do názvu grafu napište **Pearsonovu korelaci**.\n",
+    "\n",
+    "**Kontrola.** Korelace v názvu je **−0,34**, regresní přímka klesá (sklon přibližně **−0,11** objednávky na rok věku). Body se překrývají, proto je průhledné."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "be80a393",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "610fd39e",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "bez = df.dropna(subset=[\"vek\"])\n",
+    "r = bez[\"vek\"].corr(bez[\"pocet_objednavek_12m\"])\n",
+    "a, b = np.polyfit(bez[\"vek\"], bez[\"pocet_objednavek_12m\"], 1)    # y = a·x + b\n",
+    "osa_x = np.array([bez[\"vek\"].min(), bez[\"vek\"].max()])\n",
+    "\n",
+    "fig, ax = plt.subplots(figsize=(8, 4.5))\n",
+    "ax.scatter(bez[\"vek\"], bez[\"pocet_objednavek_12m\"], color=MODRA, alpha=0.4, s=18)\n",
+    "ax.plot(osa_x, a * osa_x + b, color=ORANZOVA, linewidth=2)\n",
+    "ax.set_xlabel(\"Věk (roky)\")\n",
+    "ax.set_ylabel(\"Počet objednávek za 12 měsíců\")\n",
+    "ax.set_title(f\"Starší zákazníci nakupují méně (r = {r:.2f})\".replace(\".\", \",\"))\n",
+    "plt.tight_layout()\n",
+    "plt.show()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `np.polyfit(x, y, 1)` vrátí sklon a posun přímky nejmenších čtverců. Průhlednost (`alpha`) pomáhá, když se body překrývají. Korelace není příčinnost: graf ukazuje vztah, ne důvod.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "72b8ac2a",
+   "metadata": {},
+   "source": [
+    "### Úkol 2.5: Spojnicový graf: tržby během roku\n",
+    "\n",
+    "**Co se po vás chce.** Z tabulky `data` spočítejte tržby po měsících a nakreslete **spojnicový** graf (osa x měsíce, osa y tržba v Kč, body zvýrazněné značkou). Nejvyšší měsíc označte popiskem (`ax.annotate`). Osa x má názvy měsíců (použijte seznam `MESICE`).\n",
+    "\n",
+    "**Kontrola.** Nejvyšší bod je **lis** s tržbou **44 676 Kč**. Druhý nejvyšší měsíc je **úno** (34 700 Kč). Nejnižší je **led** (17 179 Kč)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "2ad062b0",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "d84b71e5",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "mesicne = data.groupby(\"mesic\")[\"trzba\"].sum()\n",
+    "vrchol = mesicne.idxmax()\n",
+    "\n",
+    "fig, ax = plt.subplots(figsize=(8, 4))\n",
+    "ax.plot(mesicne.index, mesicne.values, color=MODRA, linewidth=2, marker=\"o\")\n",
+    "ax.annotate(f\"{MESICE[vrchol - 1]}: {mesicne[vrchol]:,.0f} Kč\".replace(\",\", \" \"),\n",
+    "            xy=(vrchol, mesicne[vrchol]), xytext=(vrchol - 3.5, mesicne[vrchol] - 1500),\n",
+    "            arrowprops=dict(arrowstyle=\"->\", color=TEXT2))\n",
+    "ax.set_xticks(range(1, 13))\n",
+    "ax.set_xticklabels(MESICE)\n",
+    "ax.set_ylim(0, None)\n",
+    "ax.set_ylabel(\"Tržba (Kč)\")\n",
+    "ax.set_title(\"Tržby vrcholí v listopadu\")\n",
+    "plt.tight_layout()\n",
+    "plt.show()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `ax.annotate` přidá text se šipkou. Spojnicový graf je vhodný pro vývoj v čase, protože spojnice vede oko od bodu k bodu. Osa y začíná od nuly, aby kolísání nevypadalo dramatičtěji, než je.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "0d07f41c",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 3: Pokročilejší grafy a více grafů najednou\n",
+    "Teď složitější grafy: dva grafy vedle sebe (`plt.subplots(1, 2)`), skládané sloupce, krabicový graf, heatmapy. Využijete také knihovnu **seaborn**, která stojí na matplotlibu a umí statistické grafy jedním příkazem (`sns.boxplot`, `sns.heatmap`). Seaborn kreslí do stejných os `ax`, takže ho můžete s matplotlibem kombinovat."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "8307405d",
+   "metadata": {},
+   "source": [
+    "### Úkol 3.1: Dva grafy vedle sebe: rozdělení odpovědí\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte obrázek s **dvěma grafy vedle sebe** (`plt.subplots(1, 2)`). Vlevo sloupcový graf počtu respondentů podle `spok_celkova` (hodnoty 1 až 5), vpravo podle `doporuceni_0_10` (hodnoty 0 až 10). Vpravo obarvěte sloupce podle kategorie NPS: **kritici (0–6) oranžově, pasivní (7–8) šedě, promotéři (9–10) modře**. Každý graf má vlastní název a popisky os. Celý obrázek má společný název (`fig.suptitle`).\n",
+    "\n",
+    "**Kontrola.** Vlevo je nejvyšší sloupec u hodnoty **4** (307 respondentů), vpravo u hodnoty **7** (130). Oranžové jsou hodnoty 0 až 6 (hodnoty 0 a 1 nikdo nezvolil, proto u nich sloupec není vidět), šedé 7 a 8, modré 9 a 10."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "0315bce9",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "36ffddf1",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "cetnosti_spok = df[\"spok_celkova\"].value_counts().reindex(range(1, 6), fill_value=0)\n",
+    "cetnosti_dop = df[\"doporuceni_0_10\"].value_counts().reindex(range(0, 11), fill_value=0)\n",
+    "barvy_dop = [ORANZOVA if h <= 6 else SEDA if h <= 8 else MODRA for h in cetnosti_dop.index]\n",
+    "\n",
+    "fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11, 4))\n",
+    "ax1.bar(cetnosti_spok.index, cetnosti_spok.values, color=MODRA)\n",
+    "ax1.set_title(\"Celková spokojenost\")\n",
+    "ax1.set_xlabel(\"Hodnocení (1 = velmi nespokojen/a, 5 = velmi spokojen/a)\")\n",
+    "ax1.set_ylabel(\"Počet respondentů\")\n",
+    "\n",
+    "ax2.bar(cetnosti_dop.index, cetnosti_dop.values, color=barvy_dop)\n",
+    "ax2.set_xticks(range(0, 11))\n",
+    "ax2.set_title(\"Doporučení známému\")\n",
+    "ax2.set_xlabel(\"Pravděpodobnost doporučení (0–10)\")\n",
+    "ax2.set_ylabel(\"Počet respondentů\")\n",
+    "\n",
+    "fig.suptitle(\"Odpovědi 640 respondentů\", fontsize=14, x=0.07, ha=\"left\")\n",
+    "plt.tight_layout()\n",
+    "plt.show()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `plt.subplots(1, 2)` vrátí obrázek a dvě osy; každou řídíme zvlášť. `reindex(..., fill_value=0)` doplní hodnoty, které nikdo nezvolil, aby osa x neměla mezery. `fig.suptitle` je společný název.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "02678931",
+   "metadata": {},
+   "source": [
+    "### Úkol 3.2: Skládaný sloupcový graf: struktura NPS podle měst\n",
+    "\n",
+    "**Co se po vás chce.** Z kontingenční tabulky (`pd.crosstab` s `normalize=\"index\"`) nakreslete **vodorovný skládaný sloupcový graf do 100 %**: pro každé město podíl kritiků, pasivních a promotérů. Použijte pandas `plot(kind=\"barh\", stacked=True)`. Pořadí sloupců: kritik, pasivní, promotér; barvy oranžová, šedá, modrá. Města seřaďte podle podílu promotérů. Přidejte popisek osy x (%) a legendu mimo graf.\n",
+    "\n",
+    "**Kontrola.** Každý sloupec má délku 100 %. Nejvíc kritiků má **Plzeň** (**47,0 %**), nejvíc promotérů **Ostrava** (**45,6 %**). "
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "e5e1f916",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "7aa44e40",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "pod = pd.crosstab(df[\"mesto\"], df[\"nps_kategorie\"], normalize=\"index\")[[\"kritik\", \"pasivní\", \"promotér\"]] * 100\n",
+    "pod = pod.sort_values(\"promotér\")                         # nejvíc promotérů nahoře\n",
+    "\n",
+    "ax = pod.plot(kind=\"barh\", stacked=True, color=[ORANZOVA, SEDA, MODRA], figsize=(9, 4.5), width=0.75)\n",
+    "ax.set_xlabel(\"Podíl respondentů (%)\")\n",
+    "ax.set_ylabel(\"\")\n",
+    "ax.set_xlim(0, 100)\n",
+    "ax.set_title(\"Plzeň má nejvíc kritiků, Ostrava nejvíc promotérů\")\n",
+    "ax.legend(title=\"Kategorie\", loc=\"center left\", bbox_to_anchor=(1.01, 0.5), frameon=False)\n",
+    "ax.grid(axis=\"y\", visible=False)\n",
+    "plt.tight_layout()\n",
+    "plt.show()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Skládaný graf do 100 % ukazuje složení celku v každé skupině, proto se skupiny s různým počtem respondentů dají srovnat. Barvy mají význam (oranžová = negativní, modrá = pozitivní), šedá je neutrální. Legendu jsme dali mimo graf, aby nezakrývala sloupce.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "f017c2b8",
+   "metadata": {},
+   "source": [
+    "### Úkol 3.3: Krabicový graf: roční útrata podle města\n",
+    "\n",
+    "**Co se po vás chce.** Pomocí `sns.boxplot` nakreslete rozdělení `celkem_zaplaceno_12m` podle města. Města seřaďte podle **mediánu** sestupně, všechny krabice jednou barvou (modrá). Popište osy a vysvětlete v odpovědi, co znázorňuje krabice, čára uvnitř a „vousy“.\n",
+    "\n",
+    "**Kontrola.** Nejvyšší medián útraty má **Praha** (12 527 Kč), nejnižší **Ostrava** (6 830 Kč)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "91855a80",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "fd5b7181",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "poradi = df.groupby(\"mesto\")[\"celkem_zaplaceno_12m\"].median().sort_values(ascending=False).index\n",
+    "\n",
+    "fig, ax = plt.subplots(figsize=(9, 4.5))\n",
+    "sns.boxplot(data=df, x=\"mesto\", y=\"celkem_zaplaceno_12m\", order=poradi, color=MODRA, ax=ax,\n",
+    "            linewidth=1, fliersize=3)\n",
+    "ax.set_xlabel(\"\")\n",
+    "ax.set_ylabel(\"Roční útrata (Kč)\")\n",
+    "ax.set_title(\"Pražané utrácejí nejvíc\")\n",
+    "plt.xticks(rotation=30, ha=\"right\")\n",
+    "plt.tight_layout()\n",
+    "plt.show()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** **Boxplot** znázorňuje rozdělení: krabice sahá od 1. do 3. kvartilu (uprostřed leží polovina hodnot), čára uvnitř je medián, „vousy“ sahají k nejvzdálenějším hodnotám bez odlehlých bodů a samostatné body jsou odlehlé hodnoty. Hodí se pro srovnání rozdělení více skupin.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "b1dd61ab",
+   "metadata": {},
+   "source": [
+    "### Úkol 3.4: Heatmapa: frekvence nákupu a město\n",
+    "\n",
+    "**Co se po vás chce.** Z kontingenční tabulky `pd.crosstab(frekvence_nakupu, mesto, normalize=\"columns\")` (procenta v rámci města) nakreslete **heatmapu** pomocí `sns.heatmap` s hodnotami v buňkách (`annot=True`, formát `\".0f\"`). Řádky seřaďte logicky: méně často, čtvrtletně, měsíčně, několikrát měsíčně. Barevná škála je jednobarevná, světlá = málo, tmavá = hodně (`cmap=\"Blues\"`).\n",
+    "\n",
+    "**Kontrola.** V buňce Praha / „několikrát měsíčně“ je **16 %**, u Plzně / „čtvrtletně“ **36 %**. Součet každého sloupce je 100 %."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "521c14ba",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6ea8f7b0",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "poradi_frekvence = [\"méně často\", \"čtvrtletně\", \"měsíčně\", \"několikrát měsíčně\"]\n",
+    "kont = (pd.crosstab(df[\"frekvence_nakupu\"], df[\"mesto\"], normalize=\"columns\") * 100).reindex(poradi_frekvence)\n",
+    "\n",
+    "fig, ax = plt.subplots(figsize=(9, 3.8))\n",
+    "sns.heatmap(kont, annot=True, fmt=\".0f\", cmap=\"Blues\", vmin=0, cbar_kws={\"label\": \"Podíl v rámci města (%)\"}, ax=ax)\n",
+    "ax.set_xlabel(\"\")\n",
+    "ax.set_ylabel(\"\")\n",
+    "ax.set_title(\"Praha nakupuje nejčastěji\")\n",
+    "plt.xticks(rotation=30, ha=\"right\")\n",
+    "plt.tight_layout()\n",
+    "plt.show()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Heatmapa zobrazuje tabulku jako barvy, takže vzory vidíte okamžitě. Jednobarevná sekvenční škála (světlá → tmavá) se hodí pro veličinu, která jde od nuly nahoru. `annot=True` vypíše do buněk čísla.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "c55ee78b",
+   "metadata": {},
+   "source": [
+    "### Úkol 3.5: Heatmapa: korelační matice\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte korelační matici sloupců `vek`, `pocet_objednavek_12m`, `prum_hodnota_objednavky`, `pocet_reklamaci_12m`, `spok_doruceni`, `spok_cena`, `spok_podpora`, `spok_celkova`, `doporuceni_0_10` a nakreslete ji jako heatmapu. Barevná škála je **divergující** (záporné oranžově, kladné modře, nula šedě): použijte `cmap=DIVERG`, `vmin=-1`, `vmax=1`. Zobrazte **jen dolní trojúhelník** (horní zakryjte maskou `np.triu`), aby se informace neopakovala. V buňkách jsou čísla na 2 desetinná místa.\n",
+    "\n",
+    "**Kontrola.** Korelace `spok_celkova` s `doporuceni_0_10` je **0,73** (nejtmavší modrá mimo diagonálu), s `spok_doruceni` **0,46**, s `pocet_reklamaci_12m` **−0,19** (oranžová). `vek` a `pocet_objednavek_12m`: **−0,34**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "4925ce06",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "8b8c867f",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "sloupce = [\"vek\", \"pocet_objednavek_12m\", \"prum_hodnota_objednavky\", \"pocet_reklamaci_12m\",\n",
+    "           \"spok_doruceni\", \"spok_cena\", \"spok_podpora\", \"spok_celkova\", \"doporuceni_0_10\"]\n",
+    "matice = df[sloupce].corr()\n",
+    "maska = np.triu(np.ones_like(matice, dtype=bool), k=1)       # horní trojúhelník bez diagonály\n",
+    "\n",
+    "fig, ax = plt.subplots(figsize=(9, 7))\n",
+    "sns.heatmap(matice, mask=maska, annot=True, fmt=\".2f\", cmap=DIVERG, vmin=-1, vmax=1,\n",
+    "            square=True, linewidths=1, linecolor=\"white\", cbar_kws={\"label\": \"Pearsonova korelace r\", \"shrink\": 0.7}, ax=ax)\n",
+    "ax.set_title(\"Se spokojeností nejvíc souvisí doporučení a doručení\")\n",
+    "ax.grid(False)\n",
+    "plt.tight_layout()\n",
+    "plt.show()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** **Divergující** škála má dvě barvy a neutrální střed (nula). Hodí se pro hodnoty, které mohou být kladné i záporné. Maska skryje horní trojúhelník, který by jen opakoval spodní. Nastavení `vmin=-1`, `vmax=1` zajistí, aby střed barevné škály ležel přesně v nule.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "2d040ffa",
+   "metadata": {},
+   "source": [
+    "### Úkol 3.6: Skupinový sloupcový graf: tržby podle kategorie a typu zákazníka\n",
+    "\n",
+    "**Co se po vás chce.** Z tabulky `data` vytvořte `pd.pivot_table` s řádky `kategorie`, sloupci `typ_zakaznika` a součtem `trzba`. Nakreslete **skupinový sloupcový graf** (dva sloupce vedle sebe pro každou kategorii, `plot(kind=\"bar\")`, modrá a zelená). Osa y v tisících Kč (vydělte 1000).\n",
+    "\n",
+    "**Kontrola.** Nejvyšší sloupec je **Papír / Firma** (**130,6 tis. Kč**). Firmy mají vyšší tržbu než jednotlivci v **4** ze 4 kategorií."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "bf34a9d1",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "92a3a7b0",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "tab = pd.pivot_table(data, index=\"kategorie\", columns=\"typ_zakaznika\", values=\"trzba\", aggfunc=\"sum\") / 1000\n",
+    "tab = tab.sort_values(\"Firma\", ascending=False)\n",
+    "\n",
+    "ax = tab.plot(kind=\"bar\", color=[MODRA, AQUA], figsize=(8, 4.5), width=0.75)\n",
+    "ax.set_xlabel(\"\")\n",
+    "ax.set_ylabel(\"Tržba (tisíce Kč)\")\n",
+    "ax.set_title(\"Firmy tvoří většinu tržeb ve všech kategoriích\")\n",
+    "ax.legend(title=\"Typ zákazníka\", frameon=False)\n",
+    "plt.xticks(rotation=0)\n",
+    "plt.tight_layout()\n",
+    "plt.show()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Skupinový sloupcový graf porovnává dvě podskupiny uvnitř každé kategorie. Pro porovnání složení celku je lepší skládaný graf (úkol 3.2), pro porovnání absolutních hodnot skupinový. Zápis `/ 1000` převede hodnoty na tisíce.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "e4dbfe4c",
+   "metadata": {},
+   "source": [
+    "### Úkol 3.7: Koláčový, nebo sloupcový graf?\n",
+    "\n",
+    "**Co se po vás chce.** Spočítejte podíl jednotlivých kategorií produktů na celkové tržbě (v %). Nakreslete tuto informaci **dvakrát vedle sebe**: vlevo koláčový graf (`ax.pie`), vpravo vodorovný sloupcový graf seřazený podle podílu. V buňce pod grafem napište, který z nich se čte lépe a proč.\n",
+    "\n",
+    "**Kontrola.** Podíly: Papír **51,3 %**, Archivace **19,3 %**, Psací potřeby **19,2 %**, Technika **10,3 %**.\n",
+    "\n",
+    "**Otázka k zamyšlení.** Který ze dvou grafů se čte lépe a proč? Kdy by byl koláčový graf přijatelný?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "70cced10",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "c02aa767",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "podil = (data.groupby(\"kategorie\")[\"trzba\"].sum() / data[\"trzba\"].sum() * 100).sort_values(ascending=False)\n",
+    "\n",
+    "fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11, 4))\n",
+    "ax1.pie(podil.values, labels=podil.index, autopct=lambda p: f\"{p:.0f} %\", startangle=90,\n",
+    "        colors=[MODRA, ORANZOVA, AQUA, SEDA])\n",
+    "ax1.set_title(\"Koláčový graf\")\n",
+    "ax2.barh(podil.index[::-1], podil.values[::-1], color=MODRA)\n",
+    "for i, v in enumerate(podil.values[::-1]):\n",
+    "    ax2.text(v + 0.8, i, f\"{v:.0f} %\", va=\"center\")\n",
+    "ax2.set_xlabel(\"Podíl na tržbách (%)\")\n",
+    "ax2.set_title(\"Sloupcový graf\")\n",
+    "ax2.set_xlim(0, 50)\n",
+    "ax2.grid(axis=\"y\", visible=False)\n",
+    "fig.suptitle(\"Papír tvoří polovinu tržeb\", x=0.07, ha=\"left\", fontsize=14, fontweight=\"bold\")\n",
+    "plt.tight_layout()\n",
+    "plt.show()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Podíly dohromady dávají 100 %, což koláč zdůrazňuje. Lidé ale hůř porovnávají úhly a plochy než délky: u sloupcového grafu hned vidíte pořadí i rozdíly, u koláče musíte odhadovat. Koláč se hodí nanejvýš pro 2 až 3 části s velmi odlišnou velikostí. **Co z toho plyne.** Zde jsou dvě kategorie skoro stejně velké (kolem 19 %), což v koláči nepoznáte, ve sloupcích je to hned vidět.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "06ebcdec",
+   "metadata": {},
+   "source": [
+    "**Vaše odpověď:** *(napište 1 až 2 věty)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "cdaa9e22",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 4: Interaktivní graf (plotly)\n",
+    "Matplotlib a seaborn vytvářejí **statické obrázky**. Knihovna **plotly** vytváří **interaktivní** grafy: po najetí myší se zobrazí hodnoty, graf lze přiblížit a kliknutím do legendy skrýt řadu. Hodí se pro web a prezentace na obrazovce; do tištěné zprávy se hodí obrázek. Pokud knihovnu nemáte, nainstalujte ji (`pip install plotly`; v Colabu je k dispozici)."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "f9448c10",
+   "metadata": {},
+   "source": [
+    "### Úkol 4.1: Interaktivní spojnicový graf\n",
+    "\n",
+    "**Co se po vás chce.** Pomocí `plotly.express` (`px.line`) nakreslete tržby po měsících **zvlášť pro každou kategorii produktů** (čtyři čáry). Data připravte přes `groupby([\"mesic\", \"kategorie\"])`. Zapněte značky na bodech (`markers=True`), popisky os česky (`labels=`) a název grafu. Vyzkoušejte najetí myší, přiblížení a skrytí řady kliknutím na legendu. Graf nakonec uložte jako samostatnou stránku `trzby_kategorie.html` (`fig.write_html`).\n",
+    "\n",
+    "**Kontrola.** Graf má **4** čáry (kategorie) a po najetí myší na bod se ukáže měsíc, kategorie a tržba. Soubor `trzby_kategorie.html` vznikl a otevře se v prohlížeči. Nejvyšší bod v celém grafu: **Papír**, měsíc **11**, tržba **24 539 Kč**."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "3eb2f206",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "bb5216e9",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "import plotly.express as px\n",
+    "\n",
+    "mesicne_kat = data.groupby([\"mesic\", \"kategorie\"], as_index=False)[\"trzba\"].sum()\n",
+    "fig = px.line(mesicne_kat, x=\"mesic\", y=\"trzba\", color=\"kategorie\", markers=True,\n",
+    "              color_discrete_sequence=[MODRA, ORANZOVA, AQUA, SEDA],\n",
+    "              labels={\"mesic\": \"Měsíc\", \"trzba\": \"Tržba (Kč)\", \"kategorie\": \"Kategorie\"},\n",
+    "              title=\"Papír vede v 11 z 12 měsíců\")\n",
+    "fig.update_xaxes(tickmode=\"array\", tickvals=list(range(1, 13)), ticktext=MESICE)\n",
+    "fig.update_layout(template=\"simple_white\")\n",
+    "fig.write_html(\"trzby_kategorie.html\")\n",
+    "fig.show()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `plotly.express` vytváří graf jedním příkazem přímo z DataFrame: `color=\"kategorie\"` rozdělí data na řady. `write_html` uloží interaktivní verzi, kterou můžete poslat e-mailem. Čtyři barevné řady jsou ještě čitelné; u většího počtu řad by byl graf nepřehledný.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "0ceffac8",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 5: Kontrola a oprava špatného grafu\n",
+    "Graf lze snadno nakreslit **špatně**, a to i s dokonalým kódem. Níže je graf, který by mohl vygenerovat nepozorný autor nebo nekvalitní prompt k AI. Spusťte buňku a prohlédněte si ho."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "420418c0",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "spok_m = df.groupby(\"mesto\")[\"spok_celkova\"].mean()           # záměrně nesetříděno, špatný graf\n",
+    "\n",
+    "fig, ax = plt.subplots(figsize=(8, 4))\n",
+    "ax.bar(spok_m.index, spok_m.values, color=plt.cm.rainbow(np.linspace(0, 1, len(spok_m))))\n",
+    "ax.set_ylim(3.0, 4.0)\n",
+    "ax.grid(True, color=\"black\")\n",
+    "ax.set_title(\"Graf\")\n",
+    "plt.show()"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "ce3fb10c",
+   "metadata": {},
+   "source": [
+    "### Úkol 5.1: Najděte chyby a graf opravte\n",
+    "\n",
+    "**Co se po vás chce.** Prohlédněte si výše uvedený graf a podle **kontrolního seznamu** z úvodu napište do buňky pod zadáním **alespoň pět chyb**. Potom nakreslete **opravenou verzi** (stejná data, stejný typ grafu).\n",
+    "\n",
+    "**Kontrola.** Ve špatném grafu vypadá sloupec Ostravy zhruba **4,0×** vyšší než sloupec Plzně, ve skutečnosti je hodnota Ostravy jen o **23 %** vyšší. Měli byste najít 6 a více chyb (jsou tam i popisky, které se překrývají)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "2460c6f8",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "e5edf6e5",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "# chyby: 1) osa y je zkrácená (3,0 až 4,0), rozdíly vypadají mnohem větší\n",
+    "#        2) kategorie nejsou seřazené\n",
+    "#        3) duhové barvy nemají žádný význam a nejsou přátelské k barvoslepým\n",
+    "#        4) chybí popisek osy y (co a v jakých jednotkách)\n",
+    "#        5) název „Graf“ neříká nic\n",
+    "#        6) černá mřížka ruší\n",
+    "#        7) popisky měst na ose x se překrývají\n",
+    "spok_s = df.groupby(\"mesto\")[\"spok_celkova\"].mean().sort_values(ascending=False)\n",
+    "fig, ax = plt.subplots(figsize=(8, 4))\n",
+    "sloupce = ax.bar(spok_s.index, spok_s.values, color=[ORANZOVA if m == spok_s.idxmin() else MODRA for m in spok_s.index])\n",
+    "ax.bar_label(sloupce, labels=[f\"{v:.2f}\".replace(\".\", \",\") for v in spok_s.values], padding=3)\n",
+    "ax.set_ylim(0, 5)\n",
+    "ax.set_ylabel(\"Průměrná celková spokojenost (1–5)\")\n",
+    "ax.set_title(f\"{spok_s.idxmin()} je nejméně spokojené město\")\n",
+    "plt.xticks(rotation=30, ha=\"right\")\n",
+    "plt.tight_layout()\n",
+    "plt.show()\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** Hlavní chyba je **zkrácená osa**: u sloupcového grafu je délka sloupce informací, takže osa musí začínat od nuly. Dále chybí řazení, popisky, smysluplný název a barvy mají význam jen tehdy, pokud něco odlišují (zde zvýrazníme nejhorší město).\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "3fd19065",
+   "metadata": {},
+   "source": [
+    "**Vaše seznam chyb:** *(napište zde)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "438ff994",
+   "metadata": {},
+   "source": [
+    "### Úkol 5.2: Posuďte graf od AI\n",
+    "\n",
+    "**Co se po vás chce.** Požádejte AI (podle šablony v úvodu) o graf, který ukáže vztah mezi počtem reklamací (`pocet_reklamaci_12m`) a celkovou spokojeností (`spok_celkova`). Kód spusťte v buňce níže. Potom graf posuďte podle kontrolního seznamu a napište **tři věty**: co je na grafu dobré, co špatné a co jste AI řekli, aby graf opravila.\n",
+    "\n",
+    "**Kontrola.** Správný graf ukazuje, že průměrná spokojenost s počtem reklamací **klesá** (korelace okolo −0,19). Vhodné jsou například sloupce s průměrnou spokojeností pro 0, 1, 2 a více reklamací, nebo boxplot. Samotný bodový graf je zde slabě čitelný, protože obě veličiny mají jen několik celých hodnot a body se překrývají."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "434d0286",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte kód od AI a případné opravy\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "3d1e7a54",
+   "metadata": {},
+   "source": [
+    "**Vaše tři věty:** *(napište zde)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "5ec1a9e5",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Krok 6: Přehled pro vedení a uložení grafů\n",
+    "Hotový graf musí **opustit notebook**: do zprávy, prezentace nebo e-mailu. K tomu slouží `fig.savefig(\"soubor.png\", dpi=200, bbox_inches=\"tight\")`. Formát PNG je bitmapa (pro prezentace, web), PDF a SVG jsou vektorové (do tištěných zpráv se dají zvětšit bez ztráty kvality)."
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "3aef1621",
+   "metadata": {},
+   "source": [
+    "### Úkol 6.1: Přehled na jedné straně\n",
+    "\n",
+    "**Co se po vás chce.** Vytvořte jeden obrázek s **mřížkou 2 × 2 grafů** (`plt.subplots(2, 2, figsize=(13, 9))`) pro vedení firmy: vlevo nahoře spokojenost podle města (úkol 2.1), vpravo nahoře NPS podle města (2.2), vlevo dole tržby podle kategorií (vodorovný sloupcový graf) a vpravo dole tržby po měsících (2.5). Každý graf má název se zjištěním, společný název obrázku a uvedený zdroj (`fig.text`). Obrázek uložte jako `prehled_pro_vedeni.png` (`dpi=200`) a ověřte, že soubor existuje.\n",
+    "\n",
+    "**Kontrola.** Obrázek má 4 grafy (mřížka 2 × 2), soubor `prehled_pro_vedeni.png` existuje (`True`) a má velikost **259 kB** (hodnota se může lišit). Grafy musí být konzistentní: stejné barvy pro stejný význam (modrá hlavní, oranžová pozor)."
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "de18bf6f",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# Sem vložte svůj kód (vlastní nebo od AI)\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "d585aef6",
+   "metadata": {},
+   "source": [
+    "<details>\n",
+    "<summary><b>Nápověda: ukázka řešení</b> (otevřete až po vlastním pokusu s AI)</summary>\n",
+    "\n",
+    "```python\n",
+    "kat = data.groupby(\"kategorie\")[\"trzba\"].sum().sort_values()\n",
+    "fig, ax = plt.subplots(2, 2, figsize=(13, 9))\n",
+    "\n",
+    "# a) spokojenost podle města\n",
+    "a = ax[0, 0]\n",
+    "a.bar(spok.index, spok.values, color=[ORANZOVA if m == spok.idxmin() else MODRA for m in spok.index])\n",
+    "a.set_ylim(0, 5); a.set_ylabel(\"Spokojenost (1–5)\")\n",
+    "a.set_title(f\"{spok.idxmin()} je nejméně spokojené město\")\n",
+    "a.tick_params(axis=\"x\", rotation=40)\n",
+    "\n",
+    "# b) NPS podle města\n",
+    "b = ax[0, 1]\n",
+    "b.barh(nps.index, nps.values, color=[MODRA if v >= 0 else ORANZOVA for v in nps.values])\n",
+    "b.axvline(0, color=TEXT2, linewidth=1)\n",
+    "b.set_xlabel(\"NPS (procentní body)\"); b.set_title(\"NPS podle města\")\n",
+    "b.grid(axis=\"y\", visible=False); b.grid(axis=\"x\", visible=True)\n",
+    "\n",
+    "# c) tržby podle kategorií\n",
+    "c = ax[1, 0]\n",
+    "c.barh(kat.index, kat.values / 1000, color=MODRA)\n",
+    "c.set_xlabel(\"Tržba (tisíce Kč)\"); c.set_title(\"Papír tvoří největší část tržeb\")\n",
+    "c.grid(axis=\"y\", visible=False); c.grid(axis=\"x\", visible=True)\n",
+    "\n",
+    "# d) tržby po měsících\n",
+    "d = ax[1, 1]\n",
+    "d.plot(mesicne.index, mesicne.values / 1000, color=MODRA, linewidth=2, marker=\"o\")\n",
+    "d.set_xticks(range(1, 13)); d.set_xticklabels(MESICE)\n",
+    "d.set_ylim(0, None); d.set_ylabel(\"Tržba (tisíce Kč)\"); d.set_title(\"Tržby vrcholí v listopadu\")\n",
+    "\n",
+    "fig.suptitle(\"Přehled spokojenosti zákazníků a prodejů, 2025–2026\", fontsize=16, fontweight=\"bold\", x=0.06, ha=\"left\")\n",
+    "fig.text(0.06, 0.005, \"Zdroj: fiktivní dotazník (n = 640) a fiktivní prodeje (400 objednávek), cvičení AZD, PEF MENDELU\",\n",
+    "         fontsize=8, color=TEXT2)\n",
+    "plt.tight_layout(rect=(0, 0.02, 1, 0.96))\n",
+    "fig.savefig(\"prehled_pro_vedeni.png\", dpi=200, bbox_inches=\"tight\")\n",
+    "plt.show()\n",
+    "print(Path(\"prehled_pro_vedeni.png\").exists())\n",
+    "```\n",
+    "\n",
+    "**Vysvětlení.** `plt.subplots(2, 2)` vrací pole os `ax[řádek, sloupec]`. `fig.savefig(..., dpi=200, bbox_inches=\"tight\")` uloží obrázek ve vysokém rozlišení bez ořezaných okrajů. `plt.tight_layout` upraví mezery, `rect` vyhradí místo pro společný název a zdroj. Zdroj pod grafem je součást poctivé prezentace dat.\n",
+    "\n",
+    "</details>"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "3683c318",
+   "metadata": {},
+   "source": [
+    "### Úkol 6.2: Komentář pro vedení\n",
+    "Pod obrázek z úkolu 6.1 napište **čtyři věty**, kterými byste ho představili vedení: co ukazuje, co je hlavní zjištění, co by firma měla udělat a jaké je omezení dat (velikost vzorku, fiktivní data, vztah není příčinnost).\n",
+    "\n",
+    "**Váš komentář:** *(napište zde)*"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "40707263",
+   "metadata": {},
+   "source": [
+    "### Úkol 6.3: Poznámka k AI\n",
+    "Vyplňte tabulku pro aspoň tři úkoly: co jste AI zadali, co vám vrátila a co jste museli opravit (typické: osa y, řazení, popisky, barvy, český formát čísel).\n",
+    "\n",
+    "| Úkol | Co jsem zadal/a AI | Co AI vrátila špatně nebo jinak | Co jsem opravil/a |\n",
+    "|---|---|---|---|\n",
+    "| | | | |\n",
+    "| | | | |\n",
+    "| | | | |\n"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6ae8baf0",
+   "metadata": {},
+   "source": [
+    "---\n",
+    "## Zdroje\n",
+    "- Hunter, J. D. (2007). Matplotlib: A 2D Graphics Environment. *Computing in Science & Engineering* 9(3), 90–95. https://doi.org/10.1109/MCSE.2007.55\n",
+    "- Waskom, M. L. (2021). seaborn: statistical data visualization. *Journal of Open Source Software* 6(60), 3021. https://doi.org/10.21105/joss.03021\n",
+    "- The matplotlib development team. *Matplotlib documentation* (Pyplot tutorial, Gallery). https://matplotlib.org/stable/\n",
+    "- Plotly Technologies Inc. *Plotly Express in Python*. https://plotly.com/python/plotly-express/\n",
+    "- Wilke, C. O. (2019). *Fundamentals of Data Visualization*. O'Reilly Media. https://clauswilke.com/dataviz/\n",
+    "- Okabe, M., Ito, K. (2008). *Color Universal Design (CUD): How to make figures and presentations that are friendly to colorblind people.* https://jfly.uni-koeln.de/color/\n"
+   ]
+  }
+ ],
+ "metadata": {
+  "kernelspec": {
+   "display_name": "Python 3",
+   "language": "python",
+   "name": "python3"
+  },
+  "language_info": {
+   "name": "python"
+  }
+ },
+ "nbformat": 4,
+ "nbformat_minor": 5
+}

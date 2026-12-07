@@ -1,0 +1,644 @@
+id_respondenta;datum_vyplneni;pohlavi;rok_narozeni;mesto;kraj;frekvence_nakupu;pocet_objednavek_12m;celkem_zaplaceno_12m;zpusob_doruceni;pocet_reklamaci_12m;spok_doruceni;spok_cena;spok_podpora;spok_celkova;doporuceni_0_10;kategorie_nakupu;konkurence;komentar
+1;02.10.2026;Muž;1979;Praha;Hlavní město Praha;měsíčně;13;15250,43;kurýr;0;4;3;;4;7;Papír, Psací potřeby;;Nakupuji pravidelně a nemám výhrady.
+2;22.09.2026;Žena;1988;Plzeň;Plzeňský;měsíčně;10;7767,4;kurýr;1;2;5;3;3;4;Papír, Psací potřeby;PapírOnline, OfficeBox, Pisárna.cz;Doručení kurýrem je hrozné, balík jsem čekal týden.
+3;01.10.2026;Žena;1985;Ostrava;Moravskoslezský;měsíčně;9;9570,87;výdejní místo;1;3;3;2;3;5;Papír, Psací potřeby, Archivace, Technika;OfficeBox;Operátor si nevěděl rady a poslal mě jinam. Kvalita zboží je v pořádku.
+4;18.09.2026;Žena;1984;Brno;Jihomoravský;měsíčně;10;9270,8;kurýr;0;4;3;;3;4;Papír, Technika;Pisárna.cz;
+5;17.10.2026;Žena;1980;Brno;Jihomoravský;čtvrtletně;8;6081,68;kurýr;0;4;3;;3;6;Papír, Technika;PapírOnline, Sešitek, Kancelář24;Kvalita zboží je v pořádku.
+6;29.09.2026;Muž;1968;České Budějovice;Jihočeský;čtvrtletně;4;3508,12;výdejní místo;0;5;3;;3;5;Papír, Psací potřeby, Archivace, Technika;;Zásilku jsem dostal přesně v termínu.
+7;01.10.2026;Muž;2000;Hradec Králové;Královéhradecký;měsíčně;13;8933,6;výdejní místo;0;4;4;4;4;9;Papír, Psací potřeby, Archivace, Technika;Žádný;Sortiment je dobrý, nic mi nechybí.
+8;26.09.2026;Žena;1985;Praha;Hlavní město Praha;měsíčně;11;7579,88;výdejní místo;1;4;2;3;3;8;Technika;Pisárna.cz, officebox, sesitek;Za papír platím víc než jinde.
+9;19.10.2026;Muž;2001;Olomouc;Olomoucký;měsíčně;12;12648,72;kurýr;0;3;4;;3;4;Papír, Psací potřeby, Archivace, Technika;PapírOnline;
+10;12.09.2026;Žena;1967;Brno;Jihomoravský;měsíčně;12;9829,2;výdejní místo;1;4;3;4;4;9;Papír, Psací potřeby, Archivace, Technika;Sešitek;
+11;05.09.2026;Muž;2008;Hradec Králové;Královéhradecký;několikrát měsíčně;18;12511,98;kurýr;2;4;4;2;4;10;Papír, Archivace;papíronline,officebox;Operátor si nevěděl rady a poslal mě jinam. S reklamací jsem měl velké problémy.
+12;28.09.2026;Muž;1984;Hradec Králové;Královéhradecký;čtvrtletně;6;8028,42;výdejní místo;0;3;5;;3;6;Papír;kancelar24, papíronline, Pisárna.cz;
+13;18.10.2026;Žena;1991;Plzeň;Plzeňský;měsíčně;15;7806,0;kurýr;0;4;4;;4;9;Papír, Psací potřeby, Technika;;
+14;18.10.2026;Žena;1993;Liberec;Liberecký;měsíčně;10;6485,1;výdejní místo;0;3;3;;3;7;Papír;office-box;
+15;30.10.2026;Muž;1977;Ostrava;Moravskoslezský;čtvrtletně;4;3068,16;kurýr;0;4;4;;5;10;Papír;Žádný;
+16;04.09.2026;Žena;1979;České Budějovice;Jihočeský;měsíčně;11;16467,0;kurýr;0;3;3;;3;4;Papír, Archivace, Technika;;
+17;16.10.2026;Muž;1998;Ostrava;Moravskoslezský;měsíčně;11;8644,35;kurýr;0;3;4;;2;4;Papír, Psací potřeby, Technika;;
+18;19.09.2026;Muž;1980;Brno;Jihomoravský;měsíčně;11;12226,94;výdejní místo;0;3;3;2;2;2;Papír, Psací potřeby, Archivace;  PapírOnline , officebox, Sesitek;Sortiment je dobrý, nic mi nechybí.
+19;14.10.2026;Muž;1982;Brno;Jihomoravský;měsíčně;10;10583,5;kurýr;0;4;3;;4;9;Papír, Psací potřeby;PapírOnline;Jsem spokojen.
+20;16.10.2026;Muž;1995;Praha;Hlavní město Praha;čtvrtletně;8;5370,64;kurýr;0;3;3;;2;3;Papír, Technika;pisarna.cz;
+21;16.09.2026;Žena;2004;Ostrava;Moravskoslezský;měsíčně;13;11103,82;kurýr;1;4;4;3;4;9;Papír;nic;
+22;13.10.2026;Muž;1976;Ostrava;Moravskoslezský;čtvrtletně;6;7548,18;výdejní místo;0;4;5;;4;8;Papír, Psací potřeby, Archivace, Technika;;
+23;24.09.2026;Muž;1977;Olomouc;Olomoucký;čtvrtletně;8;13933,68;kurýr;0;3;5;;3;6;Papír, Psací potřeby, Archivace, Technika;;
+24;14.10.2026;Žena;1979;Praha;Hlavní město Praha;měsíčně;10;9695,6;výdejní místo;0;4;3;;3;6;Papír, Archivace;Nenakupuji jinde;
+25;09.09.2026;Neuvedeno;1992;Ostrava;Moravskoslezský;čtvrtletně;5;4926,7;kurýr;0;3;4;;4;7;Papír, Psací potřeby;OfficeBox, PapírOnline, SEŠITEK;
+26;21.10.2026;Žena;1970;Brno;Jihomoravský;měsíčně;10;14027,1;kurýr;0;4;2;;3;5;Papír, Psací potřeby, Archivace, Technika;PapírOnline, pisarna.cz;
+26;21.10.2026;Žena;1970;Brno;Jihomoravský;měsíčně;10;14027,1;kurýr;0;4;2;;3;5;Papír, Psací potřeby, Archivace, Technika;PapírOnline, pisarna.cz;
+27;07.10.2026;Žena;1946;Praha;Hlavní město Praha;čtvrtletně;7;8669,01;kurýr;1;4;4;3;5;8;Papír;;Jsem spokojen.
+28;07.09.2026;Muž;1984;Plzeň;Plzeňský;čtvrtletně;8;15559,92;kurýr;0;4;4;;3;7;Psací potřeby, Technika;nic;
+29;01.10.2026;Muž;1979;Ostrava;Moravskoslezský;měsíčně;9;16474,05;osobní odběr;0;5;3;;4;9;Papír, Archivace;sesitek;
+30;28.09.2026;Žena;1996;Brno;Jihomoravský;měsíčně;14;20953,1;kurýr;1;4;2;3;3;8;Papír, Archivace;Sesitek;Ceny jsou vyšší než u konkurence.
+31;17.10.2026;Neuvedeno;1996;Praha;Hlavní město Praha;měsíčně;12;7406,28;výdejní místo;1;4;2;3;3;5;Psací potřeby, Technika;Pisarna, papíronline, Kancelář24;
+32;15.10.2026;Muž;1963;České Budějovice;Jihočeský;čtvrtletně;4;3705,32;kurýr;0;4;4;;3;6;Papír, Technika;;
+33;04.10.2026;Muž;1957;České Budějovice;Jihočeský;čtvrtletně;6;8169,48;výdejní místo;0;4;3;;4;9;Papír, Archivace, Technika;Pisárna.cz;Žádné připomínky.
+34;04.10.2026;Muž;1989;Plzeň;Plzeňský;čtvrtletně;8;7528,88;kurýr;1;3;4;3;3;6;Papír, Psací potřeby, Archivace, Technika;;Nakupuji pravidelně a nemám výhrady.
+35;19.09.2026;Žena;1994;Brno;Jihomoravský;měsíčně;10;5028,8;výdejní místo;0;4;4;;3;7;Papír;;
+36;29.09.2026;Žena;1998;Hradec Králové;Královéhradecký;měsíčně;13;11971,57;osobní odběr;0;5;2;;4;9;Psací potřeby;papíronline;je to docela drahe, jinde koupim levneji.
+37;03.09.2026;Žena;1994;Plzeň;Plzeňský;čtvrtletně;6;10040,88;kurýr;1;2;3;3;2;4;Papír, Psací potřeby, Archivace, Technika;papíronline,officebox,;Kurýr byl nepříjemný a zásilku doručil pozdě.
+38;29.09.2026;Žena;1985;Ostrava;Moravskoslezský;čtvrtletně;8;11907,2;kurýr;0;4;3;;4;8;Papír, Archivace, Technika;Pisárna.cz;Kvalita zboží je v pořádku.
+39;09.10.2026;Žena;2002;Hradec Králové;Královéhradecký;měsíčně;13;14602,51;osobní odběr;0;5;3;;4;9;Papír;Sešitek;
+40;29.10.2026;Žena;1995;Brno;Jihomoravský;měsíčně;13;12170,34;kurýr;1;4;4;4;5;10;Papír, Archivace;PapírOnline,;
+41;08.10.2026;Žena;1974;Olomouc;Olomoucký;měsíčně;12;10988,76;kurýr;2;4;4;3;3;5;Papír, Archivace, Technika;-;
+42;15.10.2026;Žena;1988;Brno;Jihomoravský;měsíčně;15;15691,8;osobní odběr;0;5;5;;5;10;Papír, Archivace, Technika;PapírOnline;Nakupuji pravidelně a nemám výhrady.
+43;19.09.2026;Muž;1996;Brno;Jihomoravský;měsíčně;15;12347,25;výdejní místo;0;5;1;;3;6;Papír;Pisárna.cz;Za papír platím víc než jinde.
+44;03.09.2026;Muž;2001;Olomouc;Olomoucký;měsíčně;12;8769,12;kurýr;0;5;5;;4;7;Papír, Psací potřeby;;
+45;04.10.2026;Muž;1972;Praha;Hlavní město Praha;čtvrtletně;6;7513,98;osobní odběr;0;4;4;;3;7;Papír, Archivace, Technika;;
+46;08.09.2026;Muž;2000;Ostrava;Moravskoslezský;měsíčně;9;15511,41;výdejní místo;1;5;3;4;4;6;Papír;pisárna.cz;JSEM SPOKOJEN.
+47;05.09.2026;Muž;1988;Plzeň;Plzeňský;čtvrtletně;5;5653,15;kurýr;0;3;3;;3;7;Papír, Technika;;Nakupuji pravidelně a nemám výhrady.
+48;01.10.2026;Žena;1973;Praha;Hlavní město Praha;měsíčně;12;14252,4;výdejní místo;0;4;4;4;4;9;Papír, Technika;pisárna.cz;
+49;02.10.2026;Muž;1979;Liberec;Liberecký;měsíčně;9;13419,45;kurýr;0;4;5;;4;9;Papír, Psací potřeby;kancelář24;Nakupuji pravidelně a nemám výhrady.
+50;09.09.2026;Muž;1982;Ostrava;Moravskoslezský;méně často;3;4982,04;kurýr;0;4;4;;4;9;Papír, Archivace, Technika;;
+51;26.09.2026;Žena;1982;Plzeň;Plzeňský;měsíčně;15;19976,7;kurýr;1;2;4;3;2;4;Papír, Psací potřeby;;Kurýr byl nepříjemný a zásilku doručil pozdě.
+52;02.10.2026;Muž;1998;Brno;Jihomoravský;měsíčně;12;8114,04;výdejní místo;0;4;3;;3;5;Papír, Psací potřeby, Archivace;PapírOnline, Sešitek, OfficeBox;
+53;24.10.2026;Muž;1995;Brno;Jihomoravský;měsíčně;9;16266,15;kurýr;1;4;3;3;4;10;Papír, Psací potřeby, Archivace;;
+54;06.09.2026;Žena;1992;Ostrava;Moravskoslezský;čtvrtletně;5;5534,1;výdejní místo;0;4;3;;4;10;Papír, Technika;;
+55;24.10.2026;Muž;2008;Ostrava;Moravskoslezský;měsíčně;11;5725,83;výdejní místo;0;5;2;;4;8;Papír, Archivace;;Doručení bylo rychlé a bez problémů. Ceny jsou vyšší než u konkurence.
+56;18.10.2026;Muž;1991;Olomouc;Olomoucký;měsíčně;11;8922,87;výdejní místo;0;5;4;;5;10;Papír;nic;Jsem spokojen.
+57;20.09.2026;Muž;1987;Plzeň;Plzeňský;měsíčně;10;4347,4;výdejní místo;3;3;4;3;3;6;Papír, Psací potřeby;;Reklamace trvala příliš dlouho.
+58;14.10.2026;Muž;1987;Brno;Jihomoravský;měsíčně;9;6983,37;kurýr;0;4;5;;4;8;Papír, Archivace, Technika;PapírOnline;Žádné připomínky.
+59;20.09.2026;Muž;1988;Praha;Hlavní město Praha;měsíčně;14;14820,96;osobní odběr;0;5;3;;3;9;Papír;  OfficeBox , kancelar24;Doručení bylo rychlé a bez problémů.
+60;18.09.2026;Muž;1983;České Budějovice;Jihočeský;měsíčně;10;10293,8;kurýr;0;4;2;;4;9;Papír, Psací potřeby;PapírOnline;ZA PAPÍR PLATÍM VÍC NEŽ JINDE.
+61;03.09.2026;Žena;1983;Ostrava;Moravskoslezský;čtvrtletně;5;3707,35;kurýr;0;5;4;;5;9;Papír, Psací potřeby, Archivace, Technika;-;
+62;19.10.2026;Žena;1965;Brno;Jihomoravský;čtvrtletně;5;5653,7;výdejní místo;0;5;4;;4;8;Papír, Archivace;Sešitek;
+63;24.09.2026;Muž;1984;Ostrava;Moravskoslezský;čtvrtletně;8;6094,24;kurýr;1;4;5;4;4;8;Papír, Psací potřeby, Archivace;;
+64;29.10.2026;Žena;1975;Praha;Hlavní město Praha;několikrát měsíčně;23;28608,09;osobní odběr;1;4;3;3;4;7;Papír, Psací potřeby, Technika;  Kancelář24 , papir online;
+65;31.10.2026;Žena;1994;Hradec Králové;Královéhradecký;měsíčně;12;10412,88;osobní odběr;1;4;5;5;4;8;Papír, Archivace;žádný;Ceny jsou příznivé.
+66;27.10.2026;Žena;1982;Hradec Králové;Královéhradecký;měsíčně;9;10268,73;výdejní místo;0;5;4;;4;9;Papír, Archivace;papironline,OFFICEBOX;
+67;19.09.2026;Žena;1982;Praha;Hlavní město Praha;měsíčně;11;15838,46;výdejní místo;1;3;4;5;4;7;Psací potřeby, Archivace;žádný;
+68;10.09.2026;Muž;1989;Brno;Jihomoravský;měsíčně;10;13134,6;výdejní místo;0;3;4;;3;4;Papír, Archivace;Nenakupuji jinde;Žádné připomínky.
+69;11.09.2026;Žena;2008;Liberec;Liberecký;měsíčně;15;11110,05;výdejní místo;0;4;4;;4;10;Papír, Psací potřeby, Archivace;;
+70;13.09.2026;Žena;2003;Brno;Jihomoravský;měsíčně;11;5211,8;osobní odběr;0;4;3;;3;6;Papír;-;Žádné připomínky.
+71;06.10.2026;Žena;1980;Plzeň;Plzeňský;měsíčně;12;12662,88;výdejní místo;1;3;4;3;3;7;Papír;;
+72;11.10.2026;Neuvedeno;1987;Brno;Jihomoravský;měsíčně;14;8034,18;kurýr;0;4;3;5;4;7;Papír, Psací potřeby, Technika;  PapírOnline , Sešitek;Operátorka byla velmi ochotná.
+73;07.10.2026;Žena;1989;Liberec;Liberecký;měsíčně;12;14069,28;osobní odběr;2;4;4;4;4;9;Papír, Psací potřeby;;S REKLAMACÍ JSEM MĚL VELKÉ PROBLÉMY.
+74;02.10.2026;Muž;1995;Hradec Králové;Královéhradecký;měsíčně;14;19818,26;osobní odběr;1;5;2;2;4;8;Papír, Technika;papironline, Sešitek;Za papír platím víc než jinde. Operátor si nevěděl rady a poslal mě jinam.
+75;07.10.2026;Žena;1985;Hradec Králové;Královéhradecký;měsíčně;12;15522,6;kurýr;0;3;3;4;2;4;Papír, Psací potřeby, Technika;papironline, OfficeBox;
+76;08.09.2026;Žena;1978;Plzeň;Plzeňský;měsíčně;10;13796,7;kurýr;2;1;4;3;3;7;Psací potřeby;nic;Doručení se zpozdilo o tři dny a kurýr ani nezavolal. Reklamace trvala příliš dlouho.
+77;29.10.2026;Muž;1962;Praha;Hlavní město Praha;čtvrtletně;7;12564,58;kurýr;0;4;3;;3;5;Papír, Psací potřeby;;
+78;30.10.2026;Muž;1986;Hradec Králové;Královéhradecký;čtvrtletně;8;5776,08;výdejní místo;0;4;4;;4;9;Papír;žádný;jsem spokojen.
+79;10.10.2026;Muž;1988;Praha;Hlavní město Praha;měsíčně;12;8254,44;výdejní místo;0;4;3;;3;8;Papír, Archivace;;
+80;22.10.2026;Žena;1982;Brno;Jihomoravský;měsíčně;11;4911,5;kurýr;1;3;2;4;3;6;Papír;Pisarna.cz;
+81;06.09.2026;Muž;1971;Brno;Jihomoravský;čtvrtletně;7;7991,9;výdejní místo;1;3;4;4;4;7;Papír, Psací potřeby, Archivace, Technika;sešitek;
+82;03.10.2026;Muž;1956;Olomouc;Olomoucký;čtvrtletně;7;8769,11;výdejní místo;1;5;5;4;5;10;Papír, Archivace, Technika;-;BALÍK DORAZIL DRUHÝ DEN, SUPER.
+83;25.10.2026;Muž;1978;Ostrava;Moravskoslezský;čtvrtletně;4;4209,04;osobní odběr;0;4;4;;4;10;Psací potřeby, Archivace, Technika;pisárna cz,Office box;Žádné připomínky.
+84;31.10.2026;Neuvedeno;2004;Praha;Hlavní město Praha;měsíčně;17;15279,6;výdejní místo;0;4;4;;3;5;Papír, Psací potřeby, Archivace;;
+85;22.10.2026;Muž;1985;Praha;Hlavní město Praha;měsíčně;10;15459,5;kurýr;1;4;4;4;3;7;Papír, Psací potřeby, Technika;nic;
+86;26.10.2026;Muž;2000;Plzeň;Plzeňský;měsíčně;10;9555,0;kurýr;0;2;2;;2;6;Papír, Archivace;PapírOnline, Pisárna.cz;
+87;01.09.2026;Muž;1998;Ostrava;Moravskoslezský;měsíčně;13;6229,73;kurýr;0;4;4;4;4;7;Papír, Psací potřeby;;
+88;11.09.2026;Muž;1962;Plzeň;Plzeňský;čtvrtletně;4;2537,88;kurýr;2;3;3;4;2;2;Papír, Archivace;Žádný;S reklamací jsem měl velké problémy.
+89;28.09.2026;Muž;1990;Plzeň;Plzeňský;méně často;2;2794,5;kurýr;0;3;4;;3;7;Technika;pisárna.cz, papíronline, OfficeBox,;jsem spokojen.
+90;30.10.2026;Žena;1995;Hradec Králové;Královéhradecký;několikrát měsíčně;20;20602,0;kurýr;0;4;3;;3;8;Papír, Archivace;pisárna.cz;
+91;17.09.2026;Žena;1968;Hradec Králové;Královéhradecký;měsíčně;9;5297,67;osobní odběr;1;5;4;3;4;7;Papír, Archivace, Technika;;sortiment je dobry, nic mi nechybi.
+92;19.09.2026;Muž;1985;Praha;Hlavní město Praha;měsíčně;9;15507,27;výdejní místo;1;3;5;5;4;9;Papír, Psací potřeby, Archivace;PAPÍRONLINE;
+93;14.09.2026;Muž;2000;Hradec Králové;Královéhradecký;měsíčně;12;9369,6;kurýr;1;4;3;3;3;6;Papír, Technika;OfficeBox, papíronline;ŽÁDNÉ PŘIPOMÍNKY.
+94;27.09.2026;Žena;1985;Liberec;Liberecký;měsíčně;9;12376,62;kurýr;0;4;3;;4;9;Papír, Archivace, Technika;officebox,papironline;
+95;12.10.2026;Žena;2004;Plzeň;Plzeňský;měsíčně;11;7332,49;kurýr;2;3;3;3;3;8;Papír, Psací potřeby, Technika;papíronline, sešitek, OfficeBox;S reklamací jsem měl velké problémy.
+96;18.10.2026;Žena;1997;Olomouc;Olomoucký;čtvrtletně;7;8495,83;osobní odběr;1;4;4;3;3;6;Papír, Archivace;  Sešitek ;
+97;16.10.2026;Žena;1983;Ostrava;Moravskoslezský;čtvrtletně;7;7729,89;kurýr;0;3;5;;4;6;Papír;;
+98;04.09.2026;Muž;2008;Hradec Králové;Královéhradecký;čtvrtletně;8;5909,28;kurýr;0;4;5;;4;7;Papír;officebox,PapírOnline;
+99;06.09.2026;Neuvedeno;1976;Praha;Hlavní město Praha;měsíčně;14;12599,02;výdejní místo;1;4;3;4;3;5;Papír, Psací potřeby, Archivace;-;Sortiment je dobrý, nic mi nechybí.
+100;28.10.2026;Žena;1982;Plzeň;Plzeňský;měsíčně;14;19606,02;kurýr;1;3;3;4;3;7;Papír;nic;nakupuji pravidelne a nemam vyhrady.
+101;19.10.2026;Muž;1974;České Budějovice;Jihočeský;čtvrtletně;6;6528,18;osobní odběr;0;3;3;;3;5;Papír, Psací potřeby;Sešitek,OfficeBox;
+102;20.10.2026;Žena;1990;Praha;Hlavní město Praha;měsíčně;16;10776,48;kurýr;1;4;2;2;4;7;Papír, Archivace;kancelář24, pisárna cz;Ceny jsou vyšší než u konkurence. Podpora odpovídala několik dní.
+103;07.09.2026;Muž;1980;Plzeň;Plzeňský;čtvrtletně;8;5396,96;kurýr;0;3;4;;4;8;Papír;;Nakupuji pravidelně a nemám výhrady.
+104;30.10.2026;Žena;1998;Brno;Jihomoravský;několikrát měsíčně;21;15653,4;kurýr;2;2;4;3;3;8;Papír, Psací potřeby;;Doručení se zpozdilo o tři dny a kurýr ani nezavolal. Reklamace trvala příliš dlouho.
+105;13.10.2026;Muž;1997;Liberec;Liberecký;měsíčně;12;10351,44;kurýr;2;2;5;2;3;5;Psací potřeby;PapírOnline;Zásilku mi doručili sousedům bez upozornění.
+106;27.10.2026;Žena;1984;Praha;Hlavní město Praha;měsíčně;11;7280,35;kurýr;2;2;2;4;3;7;Papír, Archivace, Technika;KANCELÁŘ24;
+107;19.09.2026;Muž;1899;Plzeň;Plzeňský;čtvrtletně;7;11821,88;výdejní místo;1;3;3;3;3;4;Papír, Technika;PapírOnline, sešitek, pisárna.cz,;Nakupuji pravidelně a nemám výhrady.
+108;18.09.2026;Žena;1985;České Budějovice;Jihočeský;čtvrtletně;5;3010,3;výdejní místo;1;4;4;4;5;10;Papír, Psací potřeby, Archivace;Pisárna.cz;Žádné připomínky.
+109;26.10.2026;Žena;1968;Plzeň;Plzeňský;čtvrtletně;7;4511,92;kurýr;1;3;4;4;3;3;Papír;;
+110;25.09.2026;Muž;1989;Brno;Jihomoravský;čtvrtletně;7;3662,26;osobní odběr;0;5;4;;5;10;Papír, Archivace, Technika;kancelář24;Zásilku jsem dostal přesně v termínu.
+111;20.10.2026;Muž;1979;Olomouc;Olomoucký;měsíčně;11;9857,54;výdejní místo;1;5;3;4;4;9;Papír, Psací potřeby, Archivace;;
+112;28.09.2026;Žena;1981;Brno;Jihomoravský;čtvrtletně;4;3460,16;kurýr;0;4;2;3;3;5;Papír, Psací potřeby;;
+113;16.10.2026;Muž;1983;Olomouc;Olomoucký;čtvrtletně;6;7233,96;osobní odběr;0;4;5;;4;7;Papír, Psací potřeby;OfficeBox, Kancelar 24, Pisárna.cz;Nakupuji pravidelně a nemám výhrady.
+114;01.09.2026;Žena;1980;Praha;Hlavní město Praha;měsíčně;13;11332,1;kurýr;0;5;4;;4;8;Papír;PapírOnline;
+115;01.10.2026;Žena;2008;Brno;Jihomoravský;měsíčně;15;12330,15;výdejní místo;0;3;3;;2;4;Papír, Psací potřeby;PapírOnline;
+116;12.10.2026;Žena;1992;Praha;Hlavní město Praha;měsíčně;13;11947,13;výdejní místo;0;3;3;;3;5;Papír, Psací potřeby, Archivace, Technika;žádný;
+117;26.09.2026;Muž;1971;Praha;Hlavní město Praha;čtvrtletně;8;9295,44;výdejní místo;0;5;4;;4;8;Papír, Psací potřeby, Technika;SEŠITEK,   PapírOnline ;
+118;01.09.2026;Muž;1989;Plzeň;Plzeňský;měsíčně;13;10222,68;kurýr;1;3;4;2;4;5;Papír, Psací potřeby, Archivace, Technika;;
+119;14.09.2026;Muž;1976;Praha;Hlavní město Praha;měsíčně;13;11724,96;kurýr;0;3;2;;3;7;Papír, Psací potřeby, Archivace;OfficeBox;Je to docela drahé, jinde koupím levněji.
+120;19.09.2026;Muž;1979;Ostrava;Moravskoslezský;čtvrtletně;8;7870,08;kurýr;0;4;4;;4;8;Psací potřeby;;Žádné připomínky.
+121;11.10.2026;Muž;2008;Olomouc;Olomoucký;měsíčně;12;14468,76;výdejní místo;2;4;3;5;4;10;Papír, Archivace, Technika;Sešitek,   PapírOnline , Pisárna.cz;
+122;28.09.2026;Muž;2002;Hradec Králové;Královéhradecký;měsíčně;12;25952,4;kurýr;0;4;4;;4;7;Papír, Archivace;Žádný;
+123;02.10.2026;Muž;1994;Brno;Jihomoravský;čtvrtletně;8;5336,32;výdejní místo;1;4;3;5;3;5;Papír, Psací potřeby;Žádný;Podpora mi hned pomohla.
+124;12.09.2026;Muž;1994;Brno;Jihomoravský;čtvrtletně;6;4246,62;kurýr;1;3;3;3;3;6;Papír, Psací potřeby;kancelář 24,;zadne pripominky.
+125;01.09.2026;Muž;1991;Brno;Jihomoravský;čtvrtletně;8;7556,24;výdejní místo;0;3;3;;3;6;Papír, Psací potřeby;sešítek;
+126;19.10.2026;Žena;1991;Praha;Hlavní město Praha;několikrát měsíčně;22;29204,78;osobní odběr;0;3;3;;3;7;Papír, Archivace, Technika;papironline,OfficeBox,kancelář24;
+127;09.10.2026;Žena;1996;Olomouc;Olomoucký;čtvrtletně;8;7046,0;kurýr;0;5;3;;3;7;Papír, Archivace, Technika;Žádný;
+128;05.10.2026;Muž;1994;České Budějovice;Jihočeský;čtvrtletně;4;2783,16;výdejní místo;0;4;4;;4;8;Papír, Psací potřeby, Archivace;Pisárna.cz;Kvalita zboží je v pořádku.
+129;24.09.2026;Žena;2008;Ostrava;Moravskoslezský;měsíčně;16;15808,64;kurýr;0;4;3;;3;6;Psací potřeby, Archivace;sešitek;
+130;06.10.2026;Muž;1960;Plzeň;Plzeňský;čtvrtletně;6;3896,1;kurýr;0;1;5;;4;8;Papír, Archivace;Pisárna.cz, PapírOnline;Nakupuji pravidelně a nemám výhrady.
+131;12.10.2026;Muž;1967;Hradec Králové;Královéhradecký;čtvrtletně;7;6510,28;výdejní místo;0;3;5;;4;10;Papír, Psací potřeby;-;
+132;08.10.2026;Muž;1974;Olomouc;Olomoucký;čtvrtletně;5;3643,25;kurýr;1;4;5;2;4;8;Papír, Psací potřeby;pisárna.cz;
+133;16.10.2026;Muž;2021;Liberec;Liberecký;měsíčně;11;7471,31;kurýr;0;3;2;;3;6;Papír, Psací potřeby, Archivace;Sešitek , papíronline , pisárna.cz;Ceny jsou vyšší než u konkurence.
+134;01.10.2026;Žena;1997;Hradec Králové;Královéhradecký;měsíčně;14;7417,62;výdejní místo;0;4;4;;3;6;Papír, Psací potřeby, Archivace;;
+135;08.09.2026;Žena;1954;Praha;Hlavní město Praha;čtvrtletně;8;7374,88;výdejní místo;0;4;3;;4;8;Papír;pisárna.cz a OfficeBox;
+136;08.10.2026;Muž;1998;Olomouc;Olomoucký;čtvrtletně;7;4715,41;kurýr;1;3;4;2;2;6;Papír;PAPÍRONLINE, Pisárna.cz;podpora odpovidala nekolik dni.
+137;19.09.2026;Muž;1967;Olomouc;Olomoucký;méně často;3;1760,07;výdejní místo;0;5;3;;4;9;Psací potřeby;  Sešitek ;
+138;08.10.2026;Muž;1981;České Budějovice;Jihočeský;čtvrtletně;8;4352,08;výdejní místo;0;4;3;3;4;7;Papír, Archivace;;
+139;09.09.2026;Muž;1997;Brno;Jihomoravský;měsíčně;16;11639,36;kurýr;1;4;4;4;4;6;Papír, Archivace;Pisárna.cz,  PapírOnline ;Jsem spokojen.
+140;14.09.2026;Muž;1996;Olomouc;Olomoucký;čtvrtletně;7;7192,57;výdejní místo;0;5;3;;5;10;Papír;KANCELÁŘ24, OfficeBox;
+141;29.10.2026;Muž;1991;Plzeň;Plzeňský;čtvrtletně;7;4110,82;kurýr;1;4;3;3;3;5;Papír, Psací potřeby;žádný;zadne pripominky.
+141;29.10.2026;Muž;1991;Plzeň;Plzeňský;čtvrtletně;7;4110,82;kurýr;1;4;3;3;3;5;Papír, Psací potřeby;žádný;zadne pripominky.
+142;09.09.2026;Muž;1993;Brno;Jihomoravský;čtvrtletně;8;8876,88;kurýr;1;3;3;4;3;6;Archivace;Sešitek, PapírOnline, Pisárna.cz;Nakupuji pravidelně a nemám výhrady.
+143;04.10.2026;Muž;2004;Praha;Hlavní město Praha;měsíčně;14;13733,3;výdejní místo;1;3;3;2;2;4;Papír, Psací potřeby;papíronline;
+144;27.09.2026;Muž;1980;Brno;Jihomoravský;čtvrtletně;5;6133,25;výdejní místo;0;4;4;;4;9;Papír, Psací potřeby, Archivace, Technika;kancelar24,PAPÍRONLINE;
+145;19.09.2026;Žena;1997;Hradec Králové;Královéhradecký;měsíčně;12;5641,68;osobní odběr;0;5;4;3;4;9;Papír, Psací potřeby;papíronline,pisárna.cz;
+146;26.10.2026;Muž;1975;Praha;Hlavní město Praha;měsíčně;17;14155,56;kurýr;0;4;2;;3;6;Papír, Psací potřeby, Archivace;Nenakupuji jinde;
+147;19.10.2026;Muž;1988;Praha;Hlavní město Praha;měsíčně;12;15821,04;výdejní místo;0;4;5;;5;10;Papír, Psací potřeby, Technika;OfficeBox,   PapírOnline , Sešitek;
+148;31.10.2026;Muž;1984;Brno;Jihomoravský;měsíčně;9;18201,42;osobní odběr;1;4;4;4;4;7;Papír;Žádný;
+149;22.09.2026;Žena;1984;Praha;Hlavní město Praha;několikrát měsíčně;24;19256,16;kurýr;1;2;4;3;3;8;Papír, Psací potřeby;KANCELÁŘ24, Pisarna;DORUČENÍ KURÝREM JE HROZNÉ, BALÍK JSEM ČEKAL TÝDEN.
+150;28.10.2026;Žena;1990;Brno;Jihomoravský;měsíčně;11;5502,97;výdejní místo;0;5;3;;3;7;Papír, Archivace;Sešitek,   PapírOnline ;zadne pripominky.
+151;09.09.2026;Žena;1987;Hradec Králové;Královéhradecký;čtvrtletně;7;6874,42;kurýr;0;5;4;;5;10;Psací potřeby, Archivace;Nenakupuji jinde;
+152;30.10.2026;Žena;1983;Brno;Jihomoravský;měsíčně;14;21714,84;kurýr;2;4;3;4;4;10;Papír, Psací potřeby, Technika;-;S reklamací jsem měl velké problémy.
+153;02.10.2026;Žena;1955;Plzeň;Plzeňský;čtvrtletně;7;7260,96;kurýr;2;3;4;3;3;7;Papír, Psací potřeby, Archivace;Žádný;
+154;12.09.2026;Žena;2002;Praha;Hlavní město Praha;několikrát měsíčně;18;12965,76;výdejní místo;1;3;3;3;3;8;Papír;Nenakupuji jinde;
+155;27.09.2026;Neuvedeno;1995;Olomouc;Olomoucký;čtvrtletně;6;3822,66;kurýr;0;4;4;;4;7;Papír, Technika;;
+156;11.09.2026;Muž;1990;Praha;Hlavní město Praha;měsíčně;17;25650,28;výdejní místo;1;3;5;2;4;10;Papír, Psací potřeby, Archivace, Technika;Kancelar 24;
+157;09.09.2026;Žena;2002;Liberec;Liberecký;čtvrtletně;6;11821,2;výdejní místo;0;3;3;;3;6;Papír, Psací potřeby, Archivace, Technika;-;
+158;27.09.2026;Muž;2003;Brno;Jihomoravský;měsíčně;11;16733,31;kurýr;1;4;4;4;5;10;Papír, Psací potřeby, Archivace;žádný;
+159;03.10.2026;Žena;2006;Praha;Hlavní město Praha;měsíčně;16;17966,24;výdejní místo;0;4;3;;3;7;Papír;Pisárna.cz, officebox;Sortiment je dobrý, nic mi nechybí.
+160;18.10.2026;Žena;1986;Liberec;Liberecký;měsíčně;15;15881,7;kurýr;2;4;3;2;3;7;Papír;papíronline a sešitek;Operátor si nevěděl rady a poslal mě jinam. S reklamací jsem měl velké problémy.
+161;05.09.2026;Muž;1993;Plzeň;Plzeňský;měsíčně;10;8546,5;výdejní místo;1;3;5;4;3;9;Papír, Psací potřeby;;
+162;06.09.2026;Muž;1983;Ostrava;Moravskoslezský;měsíčně;9;8506,17;výdejní místo;1;5;4;3;4;9;Psací potřeby;  Sešitek ;Doručení bylo rychlé a bez problémů.
+163;25.09.2026;Muž;2004;Praha;Hlavní město Praha;měsíčně;10;9422,2;osobní odběr;0;4;2;4;3;3;Papír;Kancelář24;Je to docela drahé, jinde koupím levněji. Kvalita zboží je v pořádku.
+164;15.10.2026;Žena;1997;Liberec;Liberecký;měsíčně;12;5331,12;výdejní místo;1;4;3;3;3;4;Papír, Psací potřeby;Pisárna.cz;
+165;14.10.2026;Žena;1974;Brno;Jihomoravský;měsíčně;17;7263,08;kurýr;0;4;3;4;3;5;Archivace;nic;Žádné připomínky.
+166;22.09.2026;Žena;1976;Praha;Hlavní město Praha;měsíčně;16;19873,6;kurýr;0;4;3;;4;6;Papír, Psací potřeby, Archivace, Technika;PapírOnline;
+167;24.10.2026;Muž;2006;Hradec Králové;Královéhradecký;měsíčně;10;8159,1;kurýr;0;4;3;;4;6;Papír, Psací potřeby, Archivace;sesitek, PapírOnline;
+168;10.09.2026;Muž;1975;Praha;Hlavní město Praha;měsíčně;11;9850,17;kurýr;0;4;3;;4;8;Papír, Psací potřeby, Archivace, Technika;PISÁRNA.CZ a Kancelář24;
+169;20.09.2026;Muž;1993;Praha;Hlavní město Praha;měsíčně;9;9957,6;kurýr;0;3;3;;4;8;Psací potřeby, Archivace;;
+170;26.10.2026;Neuvedeno;2000;Ostrava;Moravskoslezský;čtvrtletně;7;5681,69;kurýr;0;5;4;;4;8;Papír, Psací potřeby, Archivace;Pisarna.cz , sesitek , PapírOnline;
+171;02.09.2026;Žena;1976;Praha;Hlavní město Praha;měsíčně;16;11634,56;kurýr;1;2;3;3;3;8;Papír, Psací potřeby;papíronline,   Pisárna.cz , OfficeBox;Doručení trvalo moc dlouho.
+172;12.10.2026;Muž;1974;Brno;Jihomoravský;čtvrtletně;8;5592,88;kurýr;0;5;4;;4;8;Psací potřeby, Archivace, Technika;Sešitek;Kvalita zboží je v pořádku.
+173;27.10.2026;Neuvedeno;2008;Plzeň;Plzeňský;měsíčně;11;10744,91;kurýr;0;3;5;;4;8;Archivace;PapírOnline, Pisarna;
+174;24.10.2026;Žena;1975;Hradec Králové;Královéhradecký;měsíčně;10;6608,5;kurýr;2;3;3;3;2;3;Psací potřeby, Technika;sesitek;S reklamací jsem měl velké problémy.
+175;08.10.2026;Žena;1992;Hradec Králové;Královéhradecký;čtvrtletně;7;6295,1;kurýr;0;3;4;;4;8;Papír, Psací potřeby;;
+176;09.09.2026;Žena;1993;Praha;Hlavní město Praha;měsíčně;17;16497,65;výdejní místo;2;3;4;3;3;6;Papír, Psací potřeby, Technika;;S REKLAMACÍ JSEM MĚL VELKÉ PROBLÉMY.
+177;10.09.2026;Muž;1991;České Budějovice;Jihočeský;méně často;3;2322,69;výdejní místo;0;4;5;;4;8;Papír;PISÁRNA.CZ;
+178;26.09.2026;Muž;1972;Praha;Hlavní město Praha;měsíčně;15;15632,7;výdejní místo;1;4;3;2;3;6;Papír, Psací potřeby, Archivace;PapírOnline;
+179;01.10.2026;Žena;1970;České Budějovice;Jihočeský;čtvrtletně;5;4334,15;výdejní místo;0;5;3;;4;7;Papír;Žádný;Žádné připomínky.
+180;20.10.2026;Muž;1982;Brno;Jihomoravský;měsíčně;10;9880,2;kurýr;1;4;3;5;4;9;Papír, Psací potřeby, Archivace;;
+181;05.10.2026;Žena;1976;Olomouc;Olomoucký;měsíčně;9;5236,38;výdejní místo;0;4;4;;3;6;Archivace;;
+182;19.09.2026;Muž;1959;Olomouc;Olomoucký;čtvrtletně;7;6686,61;kurýr;0;4;5;;4;7;Papír;;
+183;06.09.2026;Žena;1987;České Budějovice;Jihočeský;měsíčně;10;10245,8;výdejní místo;0;4;4;;4;7;Papír, Psací potřeby;Nenakupuji jinde;
+184;30.10.2026;Muž;2000;Hradec Králové;Královéhradecký;měsíčně;9;14002,11;kurýr;0;5;5;4;4;6;Papír, Archivace, Technika;Kancelář24;
+185;19.10.2026;Žena;1980;Brno;Jihomoravský;čtvrtletně;7;11021,71;výdejní místo;0;4;4;4;4;7;Papír, Psací potřeby, Archivace;sešitek;Sortiment je dobrý, nic mi nechybí.
+186;19.10.2026;Muž;1977;Plzeň;Plzeňský;měsíčně;13;5241,73;kurýr;2;2;3;4;2;5;Papír, Psací potřeby;Nenakupuji jinde;Doručení se zpozdilo o tři dny a kurýr ani nezavolal. S reklamací jsem měl velké problémy.
+187;13.10.2026;Žena;1988;Liberec;Liberecký;měsíčně;11;13645,61;výdejní místo;1;4;4;3;4;8;Papír, Psací potřeby, Archivace, Technika;Pisárna.cz;
+188;11.10.2026;Muž;1989;Praha;Hlavní město Praha;čtvrtletně;8;8430,4;osobní odběr;0;3;2;2;3;7;Papír;PapírOnline, Sešitek, Pisárna.cz;
+189;07.09.2026;Muž;1959;Olomouc;Olomoucký;čtvrtletně;4;2815,68;kurýr;0;3;4;;3;8;Papír;Pisárna.cz;
+190;13.10.2026;Žena;1990;Brno;Jihomoravský;měsíčně;13;10947,82;výdejní místo;0;4;2;4;4;6;Psací potřeby, Technika;pisárna.cz;
+191;02.10.2026;Muž;1998;Praha;Hlavní město Praha;měsíčně;16;25379,52;výdejní místo;0;4;3;;4;7;Papír, Technika;  PapírOnline ;Kvalita zboží je v pořádku.
+192;25.10.2026;Žena;2008;Ostrava;Moravskoslezský;čtvrtletně;6;4640,82;výdejní místo;1;5;5;4;5;10;Papír, Archivace, Technika;pisárna.cz;
+193;16.09.2026;Žena;1976;Ostrava;Moravskoslezský;čtvrtletně;6;4408,02;kurýr;0;4;4;;4;9;Papír, Psací potřeby, Archivace;Nenakupuji jinde;
+194;27.09.2026;Žena;1970;Plzeň;Plzeňský;méně často;3;2078,01;výdejní místo;0;3;2;;3;6;Papír;PapírOnline,Kancelář24;Za papír platím víc než jinde.
+195;13.09.2026;Žena;2002;Olomouc;Olomoucký;čtvrtletně;8;5770,64;osobní odběr;0;5;4;;4;9;Papír, Technika;Sešitek;
+196;03.09.2026;Žena;1979;Ostrava;Moravskoslezský;měsíčně;9;6830,37;výdejní místo;0;5;4;;4;8;Papír, Psací potřeby;;Kvalita zboží je v pořádku.
+197;03.09.2026;Muž;1991;Hradec Králové;Královéhradecký;měsíčně;12;7915,56;kurýr;1;4;4;4;4;7;Papír, Psací potřeby;;
+198;16.10.2026;Žena;1985;Praha;Hlavní město Praha;měsíčně;12;6694,44;výdejní místo;0;5;4;;5;10;Papír, Technika;;
+199;18.09.2026;Muž;1994;Brno;Jihomoravský;měsíčně;10;6799,7;výdejní místo;0;5;4;;3;8;Papír, Archivace;;Žádné připomínky.
+200;28.09.2026;Muž;1986;Brno;Jihomoravský;měsíčně;11;12081,08;osobní odběr;0;5;2;;3;8;Papír, Psací potřeby;žádný;
+201;14.10.2026;Muž;1975;Liberec;Liberecký;čtvrtletně;6;2716,26;výdejní místo;0;4;4;4;5;10;Papír, Psací potřeby, Archivace;nic;Kvalita zboží je v pořádku.
+202;18.10.2026;Žena;1993;Olomouc;Olomoucký;měsíčně;13;7373,99;osobní odběr;0;4;3;;4;8;Papír, Psací potřeby, Technika;PapírOnline;
+203;13.09.2026;Žena;1995;Praha;Hlavní město Praha;měsíčně;12;26129,4;kurýr;0;4;3;;4;10;Papír, Psací potřeby, Archivace;Nenakupuji jinde;
+204;28.10.2026;Žena;1999;Liberec;Liberecký;měsíčně;11;10931,8;kurýr;2;3;4;4;4;8;Psací potřeby, Technika;PapírOnline;Reklamace trvala příliš dlouho.
+205;02.09.2026;Muž;1972;Liberec;Liberecký;méně často;3;5967,33;výdejní místo;0;5;3;;4;8;Papír, Technika;Papír-online,Sešitek;
+206;10.10.2026;Muž;1997;Liberec;Liberecký;čtvrtletně;8;10342,0;kurýr;0;4;3;;4;10;Psací potřeby, Archivace, Technika;OfficeBox;
+207;06.10.2026;Žena;1978;Praha;Hlavní město Praha;měsíčně;13;19389,5;kurýr;1;4;4;3;3;4;Papír, Psací potřeby, Technika;;
+208;04.10.2026;Žena;2002;Praha;Hlavní město Praha;několikrát měsíčně;25;29745,25;výdejní místo;0;4;3;4;3;6;Papír, Archivace, Technika;Kancelář24;Nakupuji pravidelně a nemám výhrady.
+209;11.09.2026;Muž;2008;Hradec Králové;Královéhradecký;měsíčně;13;9123,14;osobní odběr;0;4;3;;4;9;Papír, Psací potřeby, Archivace;Sešitek;
+210;07.09.2026;Žena;1993;České Budějovice;Jihočeský;čtvrtletně;6;5183,22;kurýr;0;4;4;;4;10;Papír, Psací potřeby;;
+211;01.09.2026;Muž;1983;Praha;Hlavní město Praha;měsíčně;16;29832,96;kurýr;1;2;4;4;4;9;Papír;;
+212;31.10.2026;Muž;1972;Plzeň;Plzeňský;měsíčně;15;16137,75;výdejní místo;1;3;3;3;2;3;Papír;Sešitek;
+213;16.09.2026;Žena;1976;Brno;Jihomoravský;měsíčně;10;8810,1;kurýr;1;5;2;3;3;7;Papír, Technika;  PapírOnline , sešitek;Za papír platím víc než jinde.
+214;30.09.2026;Žena;1982;Brno;Jihomoravský;měsíčně;12;11140,68;kurýr;0;5;3;;3;6;Papír, Psací potřeby, Technika;nic;
+215;08.09.2026;Žena;2008;Praha;Hlavní město Praha;měsíčně;14;20805,54;výdejní místo;1;5;3;2;4;10;Papír, Archivace;Sešitek;Podpora odpovídala několik dní.
+216;15.10.2026;Muž;1980;Brno;Jihomoravský;měsíčně;14;9148,44;výdejní místo;2;4;2;3;3;7;Papír, Psací potřeby;sesitek;Je to docela drahé, jinde koupím levněji. S reklamací jsem měl velké problémy.
+217;03.10.2026;Muž;2005;Brno;Jihomoravský;měsíčně;16;28434,08;výdejní místo;0;4;3;;4;9;Psací potřeby;Sesitek;
+218;06.09.2026;Muž;1995;Hradec Králové;Královéhradecký;čtvrtletně;5;4162,45;osobní odběr;0;4;3;;3;6;Papír, Technika;  Pisárna.cz , kancelář24;Jsem spokojen.
+219;08.09.2026;Žena;1963;Plzeň;Plzeňský;měsíčně;10;8783,4;výdejní místo;0;4;5;;4;9;Papír, Psací potřeby;office-box;
+220;15.10.2026;Žena;1973;Praha;Hlavní město Praha;několikrát měsíčně;19;16971,56;výdejní místo;1;3;4;3;3;5;Papír, Psací potřeby, Archivace;Kancelář24, Pisárna.cz;Žádné připomínky.
+221;15.10.2026;Muž;2000;Brno;Jihomoravský;měsíčně;10;9908,4;výdejní místo;0;5;3;;4;8;Papír;;
+222;01.10.2026;Muž;1991;Ostrava;Moravskoslezský;měsíčně;11;9768,22;kurýr;1;4;3;4;4;10;Papír, Technika;;
+223;29.09.2026;Žena;1976;Plzeň;Plzeňský;měsíčně;9;9220,77;výdejní místo;0;3;3;;3;5;Papír;-;
+224;10.10.2026;Muž;1988;Ostrava;Moravskoslezský;čtvrtletně;7;5269,11;výdejní místo;0;5;4;;5;9;Papír;  PapírOnline ;
+225;13.10.2026;Muž;1989;Brno;Jihomoravský;čtvrtletně;8;5299,68;výdejní místo;0;5;3;;4;7;Papír;sešitek,pisárna.cz,PapírOnline;
+226;18.09.2026;Žena;2001;Brno;Jihomoravský;měsíčně;13;8845,46;kurýr;0;5;2;;4;8;Papír, Psací potřeby;PapírOnline;
+227;14.10.2026;Muž;1979;Plzeň;Plzeňský;čtvrtletně;7;4600,26;kurýr;1;1;4;2;2;3;Papír;Nenakupuji jinde;Zásilku mi doručili sousedům bez upozornění.
+228;11.09.2026;Žena;1977;Hradec Králové;Královéhradecký;měsíčně;14;7757,82;osobní odběr;0;4;4;;4;9;Papír;  PapírOnline ;
+229;10.10.2026;Žena;1996;Plzeň;Plzeňský;čtvrtletně;7;6535,83;výdejní místo;0;3;4;3;3;7;Papír, Psací potřeby;Kancelář24,PapírOnline;
+230;09.10.2026;Muž;2008;Hradec Králové;Královéhradecký;měsíčně;15;14964,0;kurýr;1;4;3;3;3;6;Papír;papíronline,pisárna.cz;
+231;12.10.2026;Muž;1963;Praha;Hlavní město Praha;čtvrtletně;8;5000,96;kurýr;1;5;5;4;5;10;Papír;nic;
+232;28.10.2026;Muž;1995;Praha;Hlavní město Praha;měsíčně;10;6715,6;výdejní místo;1;3;3;4;3;5;Papír, Psací potřeby, Archivace, Technika;PapírOnline, Sesitek;
+233;27.10.2026;Muž;1981;České Budějovice;Jihočeský;měsíčně;9;11792,52;kurýr;0;4;4;;4;9;Psací potřeby;;
+234;20.09.2026;Žena;1997;Plzeň;Plzeňský;měsíčně;15;14473,95;kurýr;2;4;4;4;4;7;Papír, Psací potřeby, Archivace;Pisárna.cz;
+235;23.10.2026;Muž;1996;Ostrava;Moravskoslezský;méně často;3;3908,55;výdejní místo;0;3;3;;3;6;Papír, Psací potřeby, Archivace, Technika;;
+236;23.10.2026;Žena;1973;Brno;Jihomoravský;měsíčně;11;7887,33;osobní odběr;1;3;5;3;4;8;Papír, Psací potřeby, Archivace;;Nakupuji pravidelně a nemám výhrady.
+237;21.10.2026;Žena;1990;Brno;Jihomoravský;měsíčně;13;5120,44;kurýr;0;4;4;4;5;9;Papír;;
+238;11.09.2026;Muž;1976;Olomouc;Olomoucký;čtvrtletně;5;2569,55;výdejní místo;0;4;4;;3;5;Papír;;Kvalita zboží je v pořádku.
+239;01.10.2026;Žena;1976;Brno;Jihomoravský;měsíčně;11;11987,36;výdejní místo;0;3;4;;3;10;Papír, Psací potřeby;;Kvalita zboží je v pořádku.
+240;08.10.2026;Žena;1993;Ostrava;Moravskoslezský;čtvrtletně;7;3416,49;kurýr;0;4;3;;3;8;Papír, Archivace;;Sortiment je dobrý, nic mi nechybí.
+241;10.09.2026;Žena;1982;Liberec;Liberecký;čtvrtletně;8;12123,76;kurýr;0;5;3;4;4;9;Papír, Archivace, Technika;office-box;sortiment je dobry, nic mi nechybi.
+242;28.10.2026;Muž;1976;Hradec Králové;Královéhradecký;čtvrtletně;5;;výdejní místo;0;4;4;4;3;6;Papír, Psací potřeby, Archivace;-;zadne pripominky.
+243;17.09.2026;Muž;1970;Hradec Králové;Královéhradecký;měsíčně;10;11971,7;kurýr;0;5;4;;4;9;Papír, Psací potřeby, Technika;;Nakupuji pravidelně a nemám výhrady.
+244;17.10.2026;Muž;1989;Ostrava;Moravskoslezský;měsíčně;10;10785,9;kurýr;0;4;3;;4;9;Papír, Archivace;žádný;
+245;30.09.2026;Žena;1986;Praha;Hlavní město Praha;měsíčně;12;17468,76;kurýr;0;3;3;;3;7;Papír, Archivace, Technika;nic;
+246;27.10.2026;Žena;1998;Praha;Hlavní město Praha;měsíčně;12;11665,8;výdejní místo;0;5;2;;3;5;Papír, Psací potřeby, Archivace, Technika;papironline;Je to docela drahé, jinde koupím levněji.
+247;02.10.2026;Žena;1976;Ostrava;Moravskoslezský;měsíčně;9;8829,81;kurýr;2;4;4;4;4;8;Papír, Technika;papíronline,Pisárna.cz;
+248;05.10.2026;Žena;1984;Praha;Hlavní město Praha;měsíčně;12;6153,0;výdejní místo;0;4;2;;3;7;Papír, Archivace, Technika;OfficeBox,  PapírOnline ,sesitek;Za papír platím víc než jinde.
+249;22.10.2026;Muž;2003;Praha;Hlavní město Praha;několikrát měsíčně;20;13058,0;kurýr;0;4;4;;4;7;Papír;;zadne pripominky.
+250;31.10.2026;Muž;1990;Praha;Hlavní město Praha;měsíčně;12;14703,96;kurýr;1;3;3;2;3;8;Papír, Psací potřeby, Archivace, Technika;Pisárna.cz;
+251;29.09.2026;Žena;1987;Hradec Králové;Královéhradecký;měsíčně;10;9248,4;výdejní místo;0;4;3;;3;4;Papír;-;
+252;09.10.2026;Muž;1993;Praha;Hlavní město Praha;měsíčně;10;8980,4;výdejní místo;0;5;3;;5;8;Papír, Archivace;nic;
+253;17.09.2026;Žena;1995;Praha;Hlavní město Praha;měsíčně;13;9332,44;výdejní místo;2;4;3;4;3;7;Papír, Psací potřeby;nic;
+254;13.10.2026;Muž;2007;Hradec Králové;Královéhradecký;čtvrtletně;6;6567,48;výdejní místo;0;3;3;;4;7;Papír, Psací potřeby;Pisarna, PapírOnline, sesitek;
+255;27.09.2026;Muž;1984;Plzeň;Plzeňský;měsíčně;9;8909,37;kurýr;0;4;2;;3;6;Papír, Psací potřeby;kancelář24,papíronline,  OfficeBox ;Je to docela drahé, jinde koupím levněji. Kvalita zboží je v pořádku.
+256;01.10.2026;Muž;1991;Liberec;Liberecký;měsíčně;13;10565,62;kurýr;1;2;3;3;3;4;Papír, Psací potřeby, Archivace;Sešitek;
+257;23.09.2026;Neuvedeno;1974;Brno;Jihomoravský;měsíčně;11;22277,42;výdejní místo;0;5;3;2;4;9;Papír, Technika;Sešitek, papironline;
+258;25.10.2026;Muž;1987;Hradec Králové;Královéhradecký;měsíčně;10;8552,4;výdejní místo;0;4;3;;4;9;Papír, Psací potřeby;kancelář24, OfficeBox, PAPÍRONLINE;
+259;18.10.2026;Muž;1975;Hradec Králové;Královéhradecký;čtvrtletně;4;3128,2;kurýr;0;5;3;;4;10;Papír, Archivace;;Doručení bylo rychlé a bez problémů.
+260;06.09.2026;Muž;2001;Plzeň;Plzeňský;měsíčně;10;12931,5;kurýr;2;3;4;2;3;4;Papír;;
+261;27.09.2026;Muž;1981;Hradec Králové;Královéhradecký;čtvrtletně;8;5598,24;kurýr;0;5;4;;4;7;Papír;Žádný;
+262;20.09.2026;Muž;1976;Ostrava;Moravskoslezský;čtvrtletně;5;3598,35;kurýr;0;5;4;3;4;10;Papír, Archivace;;Nakupuji pravidelně a nemám výhrady.
+263;09.10.2026;Žena;1976;Ostrava;Moravskoslezský;měsíčně;11;10698,6;osobní odběr;0;4;4;;5;10;Psací potřeby, Archivace;Nenakupuji jinde;Jsem spokojen.
+264;02.09.2026;Žena;1989;Liberec;Liberecký;měsíčně;9;14235,03;kurýr;0;3;2;;2;4;Papír, Psací potřeby;PapírOnline,Pisárna.cz,Kancelář24;
+265;29.10.2026;Žena;1997;Olomouc;Olomoucký;měsíčně;12;8121,72;výdejní místo;0;5;4;;4;9;Papír, Psací potřeby;PapírOnline;Kvalita zboží je v pořádku.
+266;12.10.2026;Muž;1964;Praha;Hlavní město Praha;měsíčně;11;6281,88;osobní odběr;0;5;3;4;4;8;Papír, Psací potřeby;;jsem spokojen.
+267;09.09.2026;Žena;1988;Ostrava;Moravskoslezský;čtvrtletně;5;6099,9;kurýr;0;5;3;;4;8;Papír, Psací potřeby;Sešitek;
+268;23.10.2026;Muž;2001;Praha;Hlavní město Praha;měsíčně;15;14755,05;kurýr;1;3;4;2;3;6;Papír;;Operátor si nevěděl rady a poslal mě jinam. Sortiment je dobrý, nic mi nechybí.
+269;09.09.2026;Žena;1988;České Budějovice;Jihočeský;méně často;3;3450,9;kurýr;0;4;2;;3;8;Papír, Technika;;Je to docela drahé, jinde koupím levněji. Kvalita zboží je v pořádku.
+270;08.10.2026;Neuvedeno;1981;Ostrava;Moravskoslezský;čtvrtletně;6;6000,96;osobní odběr;0;4;4;;4;8;Papír, Psací potřeby, Technika;;Nakupuji pravidelně a nemám výhrady.
+271;15.10.2026;Žena;1995;Praha;Hlavní město Praha;několikrát měsíčně;18;26980,56;výdejní místo;1;4;2;4;3;7;Psací potřeby, Archivace;-;
+272;11.09.2026;Žena;1980;Hradec Králové;Královéhradecký;čtvrtletně;4;3813,72;výdejní místo;0;5;2;;4;8;Psací potřeby;Sešitek;
+273;02.10.2026;Muž;1974;Hradec Králové;Královéhradecký;čtvrtletně;5;2671,65;kurýr;0;5;3;;5;10;Papír, Psací potřeby;;Žádné připomínky.
+274;29.10.2026;Žena;1986;Liberec;Liberecký;čtvrtletně;7;6019,65;kurýr;0;4;3;;3;5;Papír, Psací potřeby;;Nakupuji pravidelně a nemám výhrady.
+275;01.09.2026;Žena;1972;Ostrava;Moravskoslezský;měsíčně;9;13653,99;výdejní místo;0;5;4;;5;10;Papír, Psací potřeby, Technika;nic;
+276;04.10.2026;Žena;1987;Plzeň;Plzeňský;měsíčně;11;17254,16;kurýr;1;2;5;4;4;9;Papír, Psací potřeby;officebox;Kurýr byl nepříjemný a zásilku doručil pozdě. Ceny jsou příznivé.
+277;21.09.2026;Žena;1991;Praha;Hlavní město Praha;měsíčně;14;20776,56;výdejní místo;2;2;4;3;3;7;Papír, Psací potřeby, Technika;papironline, Kancelář24, OfficeBox;Doručení trvalo moc dlouho. Sortiment je dobrý, nic mi nechybí.
+278;01.10.2026;Muž;1965;Praha;Hlavní město Praha;měsíčně;9;11579,22;kurýr;0;4;3;;4;10;Psací potřeby;Nenakupuji jinde;
+279;03.10.2026;Muž;1977;Brno;Jihomoravský;měsíčně;10;7127,7;osobní odběr;1;3;3;5;2;4;Papír;;
+280;08.10.2026;Muž;1984;Brno;Jihomoravský;měsíčně;9;15870,51;výdejní místo;1;4;4;3;4;9;Papír, Psací potřeby, Archivace;Papír-online;
+281;11.09.2026;Žena;2008;Liberec;Liberecký;měsíčně;10;5486,6;kurýr;0;4;4;;4;9;Papír;;Jsem spokojen.
+282;19.10.2026;Žena;2003;Praha;Hlavní město Praha;několikrát měsíčně;19;17402,48;kurýr;1;4;2;3;3;5;Papír, Technika;pisárna.cz, kancelar24;Ceny jsou vyšší než u konkurence.
+283;01.09.2026;Muž;2007;Praha;Hlavní město Praha;měsíčně;15;13210,95;výdejní místo;0;4;3;;4;10;Psací potřeby;pisárna.cz,PapírOnline,Sešitek;Sortiment je dobrý, nic mi nechybí.
+284;02.10.2026;Muž;1986;Olomouc;Olomoucký;měsíčně;10;10935,8;kurýr;0;5;4;;5;10;Papír, Psací potřeby, Archivace;žádný;
+285;12.09.2026;Muž;1986;Hradec Králové;Královéhradecký;čtvrtletně;6;7119,9;osobní odběr;0;5;4;;4;7;Psací potřeby, Archivace;Nenakupuji jinde;Balík dorazil druhý den, super.
+286;07.09.2026;Muž;1980;České Budějovice;Jihočeský;měsíčně;11;27822,63;osobní odběr;1;4;5;4;4;8;Papír, Psací potřeby;officebox;
+287;28.10.2026;Žena;1972;Liberec;Liberecký;měsíčně;10;16402,4;kurýr;0;3;4;;3;5;Papír;Nenakupuji jinde;Sortiment je dobrý, nic mi nechybí.
+288;28.10.2026;Žena;2005;Hradec Králové;Královéhradecký;měsíčně;12;9397,56;výdejní místo;1;4;4;4;4;8;Papír;;Žádné připomínky.
+289;25.10.2026;Muž;2003;Ostrava;Moravskoslezský;měsíčně;11;8034,73;osobní odběr;1;5;4;5;4;8;Papír, Psací potřeby;;
+290;10.09.2026;Žena;1997;Liberec;Liberecký;měsíčně;14;7712,32;kurýr;2;3;4;4;3;7;Papír;PapírOnline;S reklamací jsem měl velké problémy.
+291;01.10.2026;Žena;1979;Brno;Jihomoravský;měsíčně;13;;osobní odběr;1;5;3;2;4;6;Papír, Archivace;  PapírOnline , Pisárna.cz, Sešitek;Operátor si nevěděl rady a poslal mě jinam. Sortiment je dobrý, nic mi nechybí.
+292;29.09.2026;Muž;1982;Brno;Jihomoravský;měsíčně;10;5461,0;výdejní místo;0;3;3;;3;5;Papír, Archivace;officebox,pisárna.cz,  Sešitek ;kvalita zbozi je v poradku.
+293;29.10.2026;Žena;1999;Hradec Králové;Královéhradecký;měsíčně;17;8220,18;kurýr;0;4;4;;4;7;Papír, Psací potřeby;PapírOnline;
+294;22.09.2026;Muž;1994;Ostrava;Moravskoslezský;čtvrtletně;8;6528,48;osobní odběr;0;5;3;;4;7;Papír, Archivace;;
+295;31.10.2026;Žena;;Liberec;Liberecký;měsíčně;11;10890,77;výdejní místo;1;3;4;4;3;6;Papír;Nenakupuji jinde;
+296;06.10.2026;Muž;;Ostrava;Moravskoslezský;čtvrtletně;7;5373,69;kurýr;0;5;4;;4;9;Papír, Archivace;-;Doručení bylo rychlé a bez problémů.
+297;11.09.2026;Žena;1972;Praha;Hlavní město Praha;měsíčně;16;21600,48;výdejní místo;0;4;3;;4;9;Papír, Psací potřeby;kancelář 24;
+298;10.09.2026;Muž;1996;Praha;Hlavní město Praha;měsíčně;11;9657,45;výdejní místo;1;5;5;5;5;9;Papír;;
+299;22.09.2026;Žena;1987;Ostrava;Moravskoslezský;čtvrtletně;6;8178,72;výdejní místo;0;5;5;;5;10;Papír, Psací potřeby;PapírOnline;Za tu cenu je to výborné.
+300;18.10.2026;Žena;1998;Olomouc;Olomoucký;čtvrtletně;8;7492,56;kurýr;0;3;4;;3;6;Papír, Archivace;;Jsem spokojen.
+301;01.10.2026;Muž;1970;Liberec;Liberecký;čtvrtletně;5;4521,05;kurýr;0;5;5;;5;9;Papír;-;
+302;14.10.2026;Muž;1972;Brno;Jihomoravský;měsíčně;10;7803,6;kurýr;0;2;4;;3;8;Papír, Psací potřeby;;Doručení kurýrem je hrozné, balík jsem čekal týden.
+303;18.10.2026;Muž;1979;Praha;Hlavní město Praha;měsíčně;10;21202,8;výdejní místo;0;3;3;;3;4;Psací potřeby;Žádný;
+304;07.09.2026;Žena;1973;Ostrava;Moravskoslezský;měsíčně;9;6670,44;kurýr;0;5;4;;5;10;Papír, Psací potřeby;;
+305;01.09.2026;Žena;1967;Praha;Hlavní město Praha;čtvrtletně;8;5023,76;výdejní místo;0;3;4;;4;6;Papír, Psací potřeby, Archivace;papironline;Kvalita zboží je v pořádku.
+306;05.09.2026;Žena;1966;Brno;Jihomoravský;čtvrtletně;4;5213,32;kurýr;1;3;4;3;3;7;Papír, Archivace;Sešitek;
+307;18.10.2026;Žena;1963;Plzeň;Plzeňský;měsíčně;10;7671,1;kurýr;0;2;4;;3;5;Papír, Psací potřeby, Archivace;sesitek;Doručení kurýrem je hrozné, balík jsem čekal týden.
+308;07.09.2026;Žena;1994;Brno;Jihomoravský;měsíčně;10;20954,9;kurýr;0;4;3;;3;6;Papír, Psací potřeby, Technika;PapírOnline, OFFICEBOX;Nakupuji pravidelně a nemám výhrady.
+309;28.09.2026;Muž;1996;Ostrava;Moravskoslezský;čtvrtletně;4;2799,08;osobní odběr;0;5;3;;3;6;Papír, Psací potřeby;Sešitek,   Pisárna.cz ;Sortiment je dobrý, nic mi nechybí.
+310;09.10.2026;Žena;1969;Praha;Hlavní město Praha;měsíčně;17;11386,94;kurýr;0;3;2;3;3;6;Archivace;Kancelář24, PapírOnline, pisárna.cz;
+311;27.09.2026;Žena;1991;Praha;Hlavní město Praha;měsíčně;14;7876,54;osobní odběr;1;4;2;3;3;7;Papír, Psací potřeby, Archivace, Technika;pisarna.cz, Kancelář24;Ceny jsou vyšší než u konkurence.
+312;23.10.2026;Žena;2008;České Budějovice;Jihočeský;měsíčně;9;3278,61;kurýr;0;4;5;;5;10;Papír;-;
+313;14.10.2026;Žena;1991;Ostrava;Moravskoslezský;měsíčně;12;12494,88;kurýr;1;4;4;3;4;10;Papír, Archivace;PapírOnline;
+314;07.10.2026;Muž;;Hradec Králové;Královéhradecký;měsíčně;12;24432,48;kurýr;1;3;4;4;4;7;Papír, Psací potřeby, Archivace, Technika;Žádný;Nakupuji pravidelně a nemám výhrady.
+315;04.09.2026;Žena;1991;České Budějovice;Jihočeský;měsíčně;13;11548,29;kurýr;0;4;3;;3;4;Papír, Psací potřeby, Archivace;Žádný;
+316;29.10.2026;Žena;1975;Praha;Hlavní město Praha;čtvrtletně;6;5732,4;výdejní místo;0;3;3;;4;10;Psací potřeby, Archivace;nic;
+317;17.10.2026;Muž;1981;Brno;Jihomoravský;měsíčně;15;10597,5;osobní odběr;4;3;4;2;3;6;Papír;papíronline;
+318;13.10.2026;Muž;2002;Ostrava;Moravskoslezský;měsíčně;14;15126,16;výdejní místo;0;5;4;;4;8;Papír, Psací potřeby;;
+319;05.09.2026;Žena;1979;Praha;Hlavní město Praha;měsíčně;13;8591,7;osobní odběr;0;5;4;;5;10;Psací potřeby;Pisárna.cz,OfficeBox;
+320;21.09.2026;Žena;1985;Praha;Hlavní město Praha;měsíčně;12;9824,16;kurýr;0;5;1;;3;7;Papír, Psací potřeby, Technika;PapírOnline, pisárna.cz, kancelář24;Jsem spokojen.
+321;04.09.2026;Muž;1992;České Budějovice;Jihočeský;čtvrtletně;6;4657,86;kurýr;0;4;4;;4;7;Papír;;
+322;28.09.2026;Žena;2004;České Budějovice;Jihočeský;měsíčně;12;13535,4;výdejní místo;0;5;4;;3;7;Papír, Psací potřeby, Archivace, Technika;;
+323;26.09.2026;Žena;1964;Brno;Jihomoravský;čtvrtletně;6;8238,48;osobní odběr;0;4;3;;3;8;Psací potřeby, Technika;Sesitek, papíronline;
+324;21.10.2026;Žena;1997;Olomouc;Olomoucký;měsíčně;13;17464,33;kurýr;1;3;4;4;4;7;Papír, Psací potřeby, Technika;papironline;
+325;10.10.2026;Neuvedeno;2008;Ostrava;Moravskoslezský;měsíčně;11;18488,69;kurýr;0;4;3;;2;4;Papír, Psací potřeby;OfficeBox, papíronline;
+326;20.10.2026;Muž;1974;Liberec;Liberecký;čtvrtletně;6;5824,92;kurýr;0;4;4;;3;5;Papír, Psací potřeby;;
+327;21.10.2026;Žena;1991;Brno;Jihomoravský;čtvrtletně;8;15022,72;výdejní místo;0;5;5;;5;10;Papír, Archivace;officebox, Sešitek;
+328;16.10.2026;Žena;1970;Ostrava;Moravskoslezský;čtvrtletně;7;11017,58;kurýr;0;4;3;;3;8;Papír, Psací potřeby, Technika;SEŠITEK;sortiment je dobry, nic mi nechybi.
+329;23.09.2026;Muž;1986;Hradec Králové;Královéhradecký;čtvrtletně;6;6422,22;kurýr;0;5;4;;4;9;Papír, Psací potřeby, Technika;;
+330;08.10.2026;Žena;1985;České Budějovice;Jihočeský;čtvrtletně;8;11372,56;výdejní místo;2;4;3;3;4;9;Papír, Psací potřeby, Archivace;papíronline;
+331;12.09.2026;Žena;1977;Brno;Jihomoravský;měsíčně;13;18808,27;kurýr;1;4;2;3;2;5;Papír, Psací potřeby, Archivace, Technika;Kancelář24, Sesitek;
+332;12.10.2026;Muž;1984;Hradec Králové;Královéhradecký;měsíčně;15;27271,8;kurýr;0;4;4;;4;7;Papír, Technika;sešitek;
+333;24.10.2026;Muž;1984;Brno;Jihomoravský;měsíčně;14;5871,88;výdejní místo;2;4;1;5;3;7;Papír, Psací potřeby;;Reklamace trvala příliš dlouho.
+334;11.09.2026;Žena;1971;Olomouc;Olomoucký;čtvrtletně;8;5297,04;výdejní místo;0;4;4;;4;10;Papír, Psací potřeby;sesitek, PAPÍRONLINE, Pisárna.cz;NAKUPUJI PRAVIDELNĚ A NEMÁM VÝHRADY.
+334;11.09.2026;Žena;1971;Olomouc;Olomoucký;čtvrtletně;8;5297,04;výdejní místo;0;4;4;;4;10;Papír, Psací potřeby;sesitek, PAPÍRONLINE, Pisárna.cz;NAKUPUJI PRAVIDELNĚ A NEMÁM VÝHRADY.
+335;01.09.2026;Muž;1997;Olomouc;Olomoucký;měsíčně;11;6021,18;osobní odběr;0;5;2;;3;7;Papír, Psací potřeby, Archivace;PISÁRNA.CZ;
+336;09.09.2026;Žena;1978;Brno;Jihomoravský;měsíčně;9;9835,92;výdejní místo;0;5;3;;4;9;Papír, Psací potřeby;;
+337;25.10.2026;Muž;1981;České Budějovice;Jihočeský;měsíčně;14;14261,38;kurýr;1;4;3;4;3;6;Papír;nic;
+338;19.09.2026;Žena;2006;Ostrava;Moravskoslezský;měsíčně;11;5221,48;výdejní místo;1;5;4;3;4;7;Papír, Psací potřeby, Archivace;;
+339;24.10.2026;Žena;1971;Hradec Králové;Královéhradecký;měsíčně;9;6831,54;výdejní místo;0;5;4;;5;10;Papír, Psací potřeby, Archivace;;
+340;07.09.2026;Muž;1975;Hradec Králové;Královéhradecký;čtvrtletně;8;8622,88;kurýr;0;4;4;;3;10;Psací potřeby;PapírOnline;
+341;14.10.2026;Muž;;Hradec Králové;Královéhradecký;čtvrtletně;5;5064,4;kurýr;0;5;2;3;3;5;Papír, Archivace;Nenakupuji jinde;Za papír platím víc než jinde.
+342;13.10.2026;Muž;1991;Hradec Králové;Královéhradecký;čtvrtletně;4;3782,96;kurýr;0;4;4;;3;5;Papír;Nenakupuji jinde;
+343;10.10.2026;Muž;1999;Praha;Hlavní město Praha;měsíčně;15;13131,0;osobní odběr;0;5;2;;3;5;Papír;papironline;
+344;02.10.2026;Žena;1946;Olomouc;Olomoucký;čtvrtletně;7;4648,98;kurýr;0;4;5;;4;8;Papír, Technika;Nenakupuji jinde;
+345;08.10.2026;Žena;1998;Liberec;Liberecký;měsíčně;10;10474,5;výdejní místo;1;3;3;5;4;10;Papír, Psací potřeby, Archivace, Technika;;Jsem spokojen.
+346;07.10.2026;Muž;;Ostrava;Moravskoslezský;čtvrtletně;8;4220,64;kurýr;1;4;5;4;4;9;Papír, Archivace;Pisárna.cz,PapírOnline;Nakupuji pravidelně a nemám výhrady.
+347;14.10.2026;Žena;1978;Ostrava;Moravskoslezský;měsíčně;11;12521,19;kurýr;1;4;5;5;4;10;Papír, Psací potřeby, Archivace;papíronline;
+348;27.09.2026;Muž;1991;Praha;Hlavní město Praha;měsíčně;15;17159,85;výdejní místo;1;4;4;5;4;8;Papír, Archivace;pisárna cz;Operátorka byla velmi ochotná.
+349;08.10.2026;Muž;1980;Praha;Hlavní město Praha;měsíčně;9;14015,97;osobní odběr;0;4;2;;4;8;Psací potřeby;sešitek,office-box;
+350;26.09.2026;Muž;2002;Liberec;Liberecký;čtvrtletně;6;7342,44;osobní odběr;1;5;3;2;3;9;Technika;-;Operátor si nevěděl rady a poslal mě jinam.
+351;07.10.2026;Žena;2007;Praha;Hlavní město Praha;několikrát měsíčně;19;9943,08;kurýr;0;5;3;;5;10;Papír;Nenakupuji jinde;Žádné připomínky.
+352;26.09.2026;Muž;1992;Liberec;Liberecký;měsíčně;9;5443,74;kurýr;1;4;4;2;3;5;Papír, Psací potřeby, Archivace;Žádný;
+353;14.10.2026;Muž;1976;Praha;Hlavní město Praha;měsíčně;14;6689,48;kurýr;0;3;5;;3;8;Papír, Psací potřeby;;
+354;31.10.2026;Muž;1985;Brno;Jihomoravský;měsíčně;11;6604,29;kurýr;0;2;3;;3;6;Papír, Technika;Pisárna.cz;
+355;29.09.2026;Žena;1969;Praha;Hlavní město Praha;čtvrtletně;7;5099,08;výdejní místo;1;4;3;3;3;5;Papír, Archivace;Sešitek;
+356;02.10.2026;Muž;1988;Olomouc;Olomoucký;čtvrtletně;6;7322,76;kurýr;0;5;3;;4;9;Papír;;
+357;27.10.2026;Muž;1983;Brno;Jihomoravský;měsíčně;14;17278,24;kurýr;2;3;4;2;2;3;Papír, Psací potřeby;nic;Operátor si nevěděl rady a poslal mě jinam. S reklamací jsem měl velké problémy.
+358;03.10.2026;Žena;1997;Ostrava;Moravskoslezský;několikrát měsíčně;19;7790,57;kurýr;1;5;3;4;4;9;Papír, Psací potřeby;  PapírOnline ,pisárna.cz;Jsem spokojen.
+359;05.10.2026;Žena;2004;Brno;Jihomoravský;měsíčně;15;16546,5;kurýr;1;3;3;4;4;10;Papír, Technika;  OfficeBox ,;
+360;02.09.2026;Žena;2001;Ostrava;Moravskoslezský;měsíčně;12;7278,6;výdejní místo;3;5;4;4;4;8;Psací potřeby, Archivace;;S reklamací jsem měl velké problémy.
+361;31.10.2026;Muž;1995;Olomouc;Olomoucký;měsíčně;9;8366,31;osobní odběr;1;5;3;4;4;9;Papír, Psací potřeby, Archivace;Žádný;Kvalita zboží je v pořádku.
+362;12.10.2026;Žena;1959;Praha;Hlavní město Praha;měsíčně;10;11452,5;výdejní místo;2;4;5;2;4;7;Papír, Archivace, Technika;;
+363;23.10.2026;Muž;2002;Liberec;Liberecký;měsíčně;10;7973,3;výdejní místo;0;3;3;;2;5;Archivace;Pisarna.cz,SEŠITEK,  OfficeBox ;
+364;06.10.2026;Muž;1996;Liberec;Liberecký;čtvrtletně;4;5573,52;kurýr;0;5;2;;4;9;Papír, Psací potřeby, Technika;officebox;
+365;07.10.2026;Muž;1967;Hradec Králové;Královéhradecký;čtvrtletně;7;4343,01;kurýr;0;4;3;;4;9;Papír, Psací potřeby, Technika;papironline;Kvalita zboží je v pořádku.
+366;05.09.2026;Žena;1994;Brno;Jihomoravský;měsíčně;11;12084,6;výdejní místo;0;4;2;;3;6;Papír, Archivace;;
+367;29.09.2026;Muž;1977;České Budějovice;Jihočeský;čtvrtletně;7;10631,67;kurýr;0;4;4;;4;9;Papír, Psací potřeby;OfficeBox;Jsem spokojen.
+368;25.10.2026;Žena;2008;Praha;Hlavní město Praha;několikrát měsíčně;19;14695,36;kurýr;0;3;3;;3;7;Papír, Technika;Pisárna.cz;ŽÁDNÉ PŘIPOMÍNKY.
+369;10.09.2026;Muž;1998;Hradec Králové;Královéhradecký;měsíčně;12;8692,32;výdejní místo;0;5;3;;5;9;Papír, Archivace;pisarna.cz;Balík dorazil druhý den, super.
+370;18.09.2026;Žena;1978;Praha;Hlavní město Praha;měsíčně;17;12489,73;výdejní místo;1;5;2;4;4;9;Papír;Pisarna.cz,office-box;Ceny jsou vyšší než u konkurence.
+371;09.10.2026;Muž;2007;Brno;Jihomoravský;měsíčně;17;16566,5;výdejní místo;0;5;4;;4;10;Papír, Archivace, Technika;;Jsem spokojen.
+372;13.10.2026;Žena;1983;Praha;Hlavní město Praha;několikrát měsíčně;20;22835,0;kurýr;1;3;2;4;3;5;Papír, Psací potřeby, Technika;PapírOnline;
+373;24.10.2026;Žena;1985;České Budějovice;Jihočeský;čtvrtletně;8;7398,08;kurýr;0;3;5;;4;5;Psací potřeby;OfficeBox;Sortiment je dobrý, nic mi nechybí.
+374;07.10.2026;Muž;1992;Ostrava;Moravskoslezský;měsíčně;12;4665,48;výdejní místo;0;4;5;;4;9;Papír, Technika;Kancelář24, sešítek;
+375;02.09.2026;Žena;1989;Hradec Králové;Královéhradecký;měsíčně;12;18806,16;kurýr;0;5;2;;3;8;Papír, Psací potřeby, Technika;Pisárna.cz;
+376;31.10.2026;Muž;1976;Praha;Hlavní město Praha;čtvrtletně;8;12363,12;výdejní místo;1;5;3;3;4;7;Papír, Psací potřeby, Archivace, Technika;;Kvalita zboží je v pořádku.
+377;24.10.2026;Muž;1986;Hradec Králové;Královéhradecký;měsíčně;9;8107,38;kurýr;0;4;3;;3;9;Papír;PapírOnline;Nakupuji pravidelně a nemám výhrady.
+378;22.10.2026;Žena;1972;Brno;Jihomoravský;několikrát měsíčně;19;23034,27;kurýr;1;3;4;4;4;7;Papír;-;
+379;14.10.2026;Muž;1975;Praha;Hlavní město Praha;měsíčně;10;7018,2;kurýr;0;3;3;;3;8;Psací potřeby;papir online;Žádné připomínky.
+380;24.10.2026;Muž;1965;Olomouc;Olomoucký;čtvrtletně;4;4657,92;výdejní místo;0;4;4;;4;10;Technika;;
+381;31.10.2026;Žena;1991;Praha;Hlavní město Praha;měsíčně;12;8961,84;výdejní místo;0;4;2;;2;6;Papír, Archivace, Technika;  PapírOnline ;nakupuji pravidelne a nemam vyhrady.
+382;12.09.2026;Muž;1983;Ostrava;Moravskoslezský;čtvrtletně;5;5124,05;kurýr;0;5;3;;4;8;Papír;žádný;
+383;21.09.2026;Žena;1999;Ostrava;Moravskoslezský;měsíčně;12;6294,24;kurýr;0;3;2;4;3;9;Papír, Psací potřeby;papíronline, Sešitek, office-box;
+384;15.10.2026;Muž;1977;Praha;Hlavní město Praha;měsíčně;9;8573,31;kurýr;1;4;4;3;3;6;Papír, Psací potřeby, Archivace;;
+385;25.09.2026;Žena;1994;Ostrava;Moravskoslezský;čtvrtletně;7;6568,38;kurýr;0;5;4;;4;10;Papír, Archivace;Sešitek, papironline, PISÁRNA.CZ;
+386;26.10.2026;Žena;1977;Brno;Jihomoravský;měsíčně;11;8800,55;kurýr;0;4;4;;4;9;Papír, Psací potřeby, Archivace;;
+387;03.09.2026;Muž;1989;Praha;Hlavní město Praha;měsíčně;12;13472,28;výdejní místo;0;4;3;;3;6;Papír, Technika;Kancelář24;
+388;31.10.2026;Žena;1987;Hradec Králové;Královéhradecký;čtvrtletně;8;6832,48;výdejní místo;1;3;4;5;4;9;Technika;žádný;
+389;12.09.2026;Neuvedeno;1982;Plzeň;Plzeňský;měsíčně;17;23178,48;kurýr;1;4;3;4;4;8;Papír, Psací potřeby, Archivace, Technika;  PapírOnline ;Nakupuji pravidelně a nemám výhrady.
+390;18.10.2026;Muž;1995;Praha;Hlavní město Praha;čtvrtletně;7;9581,95;výdejní místo;0;4;3;;4;10;Papír;PAPÍRONLINE, SEŠITEK;
+391;16.10.2026;Žena;1994;Liberec;Liberecký;čtvrtletně;8;7314,72;kurýr;2;3;3;2;2;3;Technika;;
+392;12.09.2026;Muž;1993;Brno;Jihomoravský;měsíčně;12;26142,72;výdejní místo;0;5;3;;4;9;Papír, Psací potřeby;;Jsem spokojen.
+393;25.09.2026;Žena;1992;Plzeň;Plzeňský;měsíčně;12;11171,64;kurýr;1;3;3;3;3;3;Papír;-;
+394;02.10.2026;Muž;1977;Brno;Jihomoravský;měsíčně;9;7701,21;výdejní místo;0;3;3;;3;8;Papír, Archivace;;Nakupuji pravidelně a nemám výhrady.
+395;05.10.2026;Muž;1990;Plzeň;Plzeňský;čtvrtletně;8;13308,72;kurýr;0;4;3;3;3;6;Papír;PapírOnline;
+396;04.09.2026;Muž;1993;Olomouc;Olomoucký;měsíčně;9;6938,19;výdejní místo;0;5;4;;5;10;Papír;PapírOnline;
+397;28.10.2026;Žena;1974;Brno;Jihomoravský;měsíčně;9;7852,5;kurýr;0;4;4;;4;8;Papír, Psací potřeby, Archivace;;Žádné připomínky.
+398;07.10.2026;Žena;1976;České Budějovice;Jihočeský;měsíčně;9;5504,22;kurýr;0;5;4;;4;9;Papír;žádný;Zásilku jsem dostal přesně v termínu.
+399;28.10.2026;Muž;1987;Plzeň;Plzeňský;měsíčně;12;10368,0;kurýr;1;2;3;3;2;4;Papír, Technika;nic;Doručení kurýrem je hrozné, balík jsem čekal týden.
+400;04.09.2026;Žena;1953;Plzeň;Plzeňský;čtvrtletně;7;8971,48;kurýr;0;5;4;;4;10;Papír, Psací potřeby, Technika;;
+401;25.09.2026;Muž;1999;Praha;Hlavní město Praha;několikrát měsíčně;23;12303,39;kurýr;0;4;3;;3;8;Papír, Archivace;kancelar24, pisarna.cz, PapírOnline;Kvalita zboží je v pořádku.
+402;25.09.2026;Muž;1964;Praha;Hlavní město Praha;čtvrtletně;8;9170,64;výdejní místo;1;5;2;3;3;5;Papír, Psací potřeby, Technika;papíronline;Za papír platím víc než jinde.
+403;16.09.2026;Muž;1982;Brno;Jihomoravský;čtvrtletně;5;2932,65;kurýr;1;4;4;3;4;6;Papír;nic;
+404;08.10.2026;Muž;1972;Praha;Hlavní město Praha;měsíčně;11;20383,77;osobní odběr;0;4;2;;3;8;Papír, Archivace;Sešitek;Za papír platím víc než jinde. Kvalita zboží je v pořádku.
+405;16.10.2026;Muž;;Praha;Hlavní město Praha;měsíčně;14;14965,44;kurýr;2;3;4;3;2;5;Papír, Psací potřeby;-;S REKLAMACÍ JSEM MĚL VELKÉ PROBLÉMY.
+406;17.10.2026;Žena;1970;Olomouc;Olomoucký;méně často;3;4461,84;výdejní místo;0;4;4;;4;8;Papír, Psací potřeby, Technika;;Jsem spokojen.
+407;08.10.2026;Muž;1998;Brno;Jihomoravský;měsíčně;14;12738,88;kurýr;0;3;2;;3;7;Archivace, Technika;Sešitek,  Kancelář24 ,PapírOnline;je to docela drahe, jinde koupim levneji.
+408;03.09.2026;Žena;1975;Liberec;Liberecký;měsíčně;15;7707,6;kurýr;1;3;3;4;4;5;Papír, Archivace;Žádný;
+409;09.10.2026;Muž;1982;Praha;Hlavní město Praha;čtvrtletně;8;7438,4;výdejní místo;0;5;3;;4;8;Papír, Psací potřeby;KANCELÁŘ24, Pisárna.cz, officebox,;
+410;06.09.2026;Muž;1974;Liberec;Liberecký;měsíčně;9;30523,86;kurýr;0;3;4;;4;9;Papír, Psací potřeby;papíronline, OfficeBox;
+411;30.09.2026;Žena;1991;Praha;Hlavní město Praha;několikrát měsíčně;19;18605,75;kurýr;3;4;4;3;3;5;Papír, Psací potřeby, Archivace;PapírOnline;
+412;08.09.2026;Žena;1980;České Budějovice;Jihočeský;měsíčně;9;11243,88;kurýr;0;4;5;3;4;6;Papír;;Žádné připomínky.
+413;02.09.2026;Muž;1995;Hradec Králové;Královéhradecký;čtvrtletně;7;4721,01;kurýr;0;4;4;;4;8;Papír, Archivace;OfficeBox;Nakupuji pravidelně a nemám výhrady.
+414;10.09.2026;Muž;1990;Olomouc;Olomoucký;čtvrtletně;7;5402,11;osobní odběr;0;5;3;;3;6;Papír, Psací potřeby, Archivace;Žádný;
+415;24.10.2026;Žena;1988;Brno;Jihomoravský;měsíčně;13;16333,85;kurýr;2;3;3;3;3;6;Papír, Psací potřeby, Archivace, Technika;papironline;
+416;01.09.2026;Žena;1993;Praha;Hlavní město Praha;čtvrtletně;8;12277,36;kurýr;1;4;5;4;4;10;Papír;papíronline, Sešitek, OfficeBox;
+417;22.09.2026;Muž;1992;Liberec;Liberecký;měsíčně;9;12426,39;kurýr;0;3;5;;3;7;Papír, Technika;PapírOnline, Sešitek;Žádné připomínky.
+418;26.09.2026;Muž;2001;Plzeň;Plzeňský;měsíčně;13;7556,25;osobní odběr;1;3;4;2;3;6;Papír, Psací potřeby, Technika;Žádný;Podpora odpovídala několik dní.
+419;13.09.2026;Žena;1987;Praha;Hlavní město Praha;několikrát měsíčně;19;10373,43;kurýr;1;4;4;4;4;9;Papír;PapírOnline a Sešitek a PISÁRNA.CZ;
+420;24.09.2026;Žena;1966;Plzeň;Plzeňský;čtvrtletně;5;2735,45;kurýr;1;3;3;5;3;7;Papír;papíronline, Pisárna.cz;
+421;01.09.2026;Muž;1948;Praha;Hlavní město Praha;čtvrtletně;6;5822,58;výdejní místo;1;3;5;3;4;10;Papír, Psací potřeby;nic;Za tu cenu je to výborné.
+422;04.09.2026;Muž;1996;Ostrava;Moravskoslezský;čtvrtletně;7;5066,11;výdejní místo;1;4;4;3;4;9;Papír, Psací potřeby, Archivace;;
+423;02.09.2026;Muž;1995;Plzeň;Plzeňský;měsíčně;9;9245,97;kurýr;0;4;4;;4;10;Papír;žádný;Žádné připomínky.
+424;19.10.2026;Muž;1981;České Budějovice;Jihočeský;čtvrtletně;8;3756,4;kurýr;2;3;3;2;3;7;Papír;pisarna.cz;Operátor si nevěděl rady a poslal mě jinam. Reklamace trvala příliš dlouho.
+425;16.09.2026;Muž;1979;Brno;Jihomoravský;čtvrtletně;4;2467,36;výdejní místo;0;5;2;4;4;8;Papír, Archivace;-;Je to docela drahé, jinde koupím levněji.
+426;16.10.2026;Muž;2002;Praha;Hlavní město Praha;měsíčně;14;14938,42;kurýr;1;4;3;3;3;6;Papír, Psací potřeby;Sešitek;Jsem spokojen.
+427;08.09.2026;Žena;2008;Brno;Jihomoravský;měsíčně;16;13197,12;výdejní místo;1;5;5;3;5;9;Papír, Psací potřeby;;
+428;03.10.2026;Žena;1982;Praha;Hlavní město Praha;měsíčně;15;13138,95;kurýr;0;5;3;;5;9;Papír, Psací potřeby;-;
+429;09.10.2026;Žena;1968;Hradec Králové;Královéhradecký;měsíčně;9;16222,86;výdejní místo;0;5;3;;4;8;Papír, Archivace, Technika;PapírOnline;Zásilku jsem dostal přesně v termínu.
+430;06.09.2026;Muž;1967;Hradec Králové;Královéhradecký;čtvrtletně;8;5739,12;kurýr;1;4;3;4;3;8;Papír;žádný;Nakupuji pravidelně a nemám výhrady.
+431;03.10.2026;Žena;1985;Plzeň;Plzeňský;čtvrtletně;8;9148,08;osobní odběr;0;3;4;;3;5;Papír, Psací potřeby, Archivace;Sešitek;Kvalita zboží je v pořádku.
+432;26.10.2026;Muž;1967;Praha;Hlavní město Praha;měsíčně;13;15791,23;výdejní místo;0;4;2;;3;5;Papír, Archivace, Technika;Sešitek;Za papír platím víc než jinde.
+433;17.10.2026;Žena;1987;Praha;Hlavní město Praha;měsíčně;11;9550,2;kurýr;0;3;4;4;3;7;Papír, Psací potřeby, Archivace;sešitek, PapírOnline, Kancelář24;
+434;18.09.2026;Muž;2003;Hradec Králové;Královéhradecký;měsíčně;13;8402,55;osobní odběr;1;4;3;3;4;7;Papír;papironline, Sešitek;
+435;27.09.2026;Žena;1987;Praha;Hlavní město Praha;měsíčně;11;5826,26;kurýr;2;4;4;2;3;9;Papír, Psací potřeby, Archivace, Technika;nic;S reklamací jsem měl velké problémy.
+436;30.09.2026;Žena;1972;Praha;Hlavní město Praha;měsíčně;13;8596,51;výdejní místo;1;4;2;4;3;8;Papír, Psací potřeby, Technika;Sešitek;
+437;21.10.2026;Žena;1983;Liberec;Liberecký;měsíčně;17;13272,58;kurýr;1;3;4;4;4;9;Psací potřeby;nic;Jsem spokojen.
+438;10.10.2026;Žena;1992;Brno;Jihomoravský;měsíčně;12;7880,16;osobní odběr;0;5;3;;4;8;Papír;-;Balík dorazil druhý den, super.
+439;20.10.2026;Žena;1984;Brno;Jihomoravský;měsíčně;10;7016,2;výdejní místo;1;3;4;3;4;8;Papír;kancelar24;
+440;24.09.2026;Žena;1981;Brno;Jihomoravský;čtvrtletně;8;7150,4;výdejní místo;0;5;4;;5;10;Papír, Psací potřeby, Archivace;;
+441;07.10.2026;Muž;1983;Olomouc;Olomoucký;měsíčně;9;12788,64;osobní odběr;2;4;4;4;3;6;Papír;žádný;Reklamace trvala příliš dlouho.
+442;25.09.2026;Žena;1981;Ostrava;Moravskoslezský;měsíčně;9;8823,33;osobní odběr;0;5;4;;4;8;Papír;;
+443;21.10.2026;Muž;1980;České Budějovice;Jihočeský;měsíčně;15;13710,6;výdejní místo;0;3;5;;4;7;Papír, Psací potřeby;;
+444;07.10.2026;Žena;1971;Ostrava;Moravskoslezský;měsíčně;9;5449,14;výdejní místo;0;4;3;;4;10;Psací potřeby, Technika;OfficeBox;
+445;27.10.2026;Žena;1983;Brno;Jihomoravský;méně často;3;2554,56;výdejní místo;0;4;4;;4;7;Papír, Psací potřeby;Nenakupuji jinde;
+446;09.09.2026;Muž;1987;Praha;Hlavní město Praha;měsíčně;16;18627,04;kurýr;2;3;1;4;2;4;Papír, Technika;kancelář 24, Sešitek,   PapírOnline ;Za papír platím víc než jinde. S reklamací jsem měl velké problémy.
+447;06.10.2026;Žena;1980;Liberec;Liberecký;měsíčně;12;8278,32;kurýr;0;4;4;;4;10;Papír, Psací potřeby, Archivace;;
+448;01.10.2026;Žena;1977;Praha;Hlavní město Praha;měsíčně;13;15588,82;výdejní místo;0;4;2;3;4;8;Papír, Psací potřeby;PapírOnline,;
+449;13.10.2026;Žena;2008;Plzeň;Plzeňský;měsíčně;15;10978,8;kurýr;1;4;3;4;4;7;Papír;  Sešitek , PapírOnline;nakupuji pravidelne a nemam vyhrady.
+450;25.09.2026;Muž;1970;Plzeň;Plzeňský;čtvrtletně;4;4728,72;kurýr;0;4;2;;4;9;Papír, Psací potřeby, Archivace, Technika;sešitek;
+451;01.09.2026;Muž;1963;Hradec Králové;Královéhradecký;čtvrtletně;5;14965,8;osobní odběr;1;3;3;5;3;5;Papír;PapírOnline;
+452;20.09.2026;Žena;1985;Praha;Hlavní město Praha;několikrát měsíčně;18;19366,74;kurýr;0;4;2;;3;6;Papír, Psací potřeby, Archivace, Technika;Pisárna.cz, PapírOnline;Za papír platím víc než jinde.
+453;25.09.2026;Žena;1977;Praha;Hlavní město Praha;měsíčně;16;18974,4;kurýr;1;2;3;4;3;6;Papír, Psací potřeby, Technika;PapírOnline,Kancelář24,Sešitek;
+454;12.09.2026;Žena;1995;Olomouc;Olomoucký;čtvrtletně;6;4213,68;kurýr;0;5;2;;4;7;Papír, Archivace;PapírOnline;Ceny jsou vyšší než u konkurence.
+455;18.10.2026;Žena;1976;Brno;Jihomoravský;měsíčně;12;15464,76;osobní odběr;0;4;4;;4;9;Papír, Psací potřeby, Technika;;
+456;23.09.2026;Žena;1996;Praha;Hlavní město Praha;několikrát měsíčně;18;12977,64;kurýr;1;4;3;4;3;6;Papír, Technika;PapírOnline,   Pisárna.cz ;
+457;11.09.2026;Muž;1983;Hradec Králové;Královéhradecký;měsíčně;11;11078,32;kurýr;0;4;3;;4;8;Papír, Archivace;;
+458;02.10.2026;Žena;1978;Liberec;Liberecký;měsíčně;12;5672,64;výdejní místo;0;4;4;;4;8;Papír, Archivace;PapírOnline;
+459;12.10.2026;Muž;1995;Praha;Hlavní město Praha;čtvrtletně;8;15088,0;výdejní místo;0;3;2;;2;4;Papír;Kancelář24, officebox,   PapírOnline ;Ceny jsou vyšší než u konkurence.
+460;02.10.2026;Žena;2019;Praha;Hlavní město Praha;několikrát měsíčně;21;28207,2;výdejní místo;0;4;3;3;4;7;Psací potřeby, Technika;Kancelar 24;
+461;07.09.2026;Muž;1990;České Budějovice;Jihočeský;méně často;3;1809,99;kurýr;0;4;4;;4;10;Papír, Psací potřeby, Technika;;Jsem spokojen.
+462;23.09.2026;Muž;1992;Plzeň;Plzeňský;čtvrtletně;5;7678,9;kurýr;2;3;4;2;4;10;Papír, Technika;Pisárna.cz;
+463;17.09.2026;Žena;1989;Hradec Králové;Královéhradecký;měsíčně;14;13440,7;kurýr;0;5;4;;4;8;Psací potřeby, Archivace;;
+464;09.09.2026;Muž;1999;Ostrava;Moravskoslezský;čtvrtletně;5;5178,05;kurýr;0;5;3;;4;9;Psací potřeby;papíronline , Kancelář24;Jsem spokojen.
+465;21.09.2026;Muž;1971;Praha;Hlavní město Praha;měsíčně;14;17175,9;kurýr;2;5;4;3;4;8;Papír, Technika;Pisárna.cz, papironline;Reklamace trvala příliš dlouho.
+466;19.10.2026;Muž;1989;Praha;Hlavní město Praha;čtvrtletně;6;5838,6;kurýr;0;3;3;5;4;7;Papír;žádný;
+467;10.10.2026;Žena;1979;Brno;Jihomoravský;měsíčně;14;18113,34;osobní odběr;0;5;4;;5;10;Papír, Archivace;-;
+468;05.09.2026;Žena;2006;Olomouc;Olomoucký;měsíčně;13;8590,4;kurýr;1;4;2;2;2;8;Papír;papir online, PISÁRNA.CZ, OfficeBox;Je to docela drahé, jinde koupím levněji. Operátor si nevěděl rady a poslal mě jinam.
+469;30.09.2026;Muž;1993;Praha;Hlavní město Praha;měsíčně;10;7003,4;kurýr;1;4;2;4;3;6;Papír, Archivace, Technika;Pisárna.cz;Za papír platím víc než jinde.
+470;18.10.2026;Žena;1964;Brno;Jihomoravský;měsíčně;11;17992,26;výdejní místo;0;4;4;;4;6;Papír, Psací potřeby;Nenakupuji jinde;Nakupuji pravidelně a nemám výhrady.
+471;07.10.2026;Muž;1996;Brno;Jihomoravský;měsíčně;14;12968,76;kurýr;2;3;3;4;3;6;Papír, Psací potřeby;Sešitek;Jsem spokojen.
+472;28.09.2026;Muž;1981;Olomouc;Olomoucký;čtvrtletně;6;7639,86;osobní odběr;0;5;3;;4;8;Papír, Psací potřeby, Technika;;
+473;19.10.2026;Žena;1958;Praha;Hlavní město Praha;měsíčně;10;11087,3;výdejní místo;0;4;3;;3;9;Papír, Psací potřeby, Archivace;;
+474;22.09.2026;Muž;1985;České Budějovice;Jihočeský;čtvrtletně;5;6081,85;výdejní místo;1;3;3;5;4;8;Papír;Pisárna.cz;
+475;21.10.2026;Muž;1966;Brno;Jihomoravský;měsíčně;13;7819,76;kurýr;1;3;4;5;4;7;Papír;sesitek;
+476;30.10.2026;Žena;1997;České Budějovice;Jihočeský;měsíčně;13;13258,96;kurýr;0;3;5;;4;7;Papír, Psací potřeby, Archivace;sešitek, Pisárna.cz;
+477;21.10.2026;Žena;1991;České Budějovice;Jihočeský;měsíčně;9;8451,36;osobní odběr;1;4;4;5;4;7;Papír;;
+478;29.10.2026;Žena;1986;Hradec Králové;Královéhradecký;měsíčně;14;9202,2;kurýr;1;3;4;2;4;9;Papír, Psací potřeby;;Podpora odpovídala několik dní.
+479;01.10.2026;Žena;1992;Praha;Hlavní město Praha;měsíčně;17;20873,28;výdejní místo;1;3;2;2;2;2;Archivace, Technika;Kancelář24,   Sešitek ;
+480;09.09.2026;Muž;1981;České Budějovice;Jihočeský;čtvrtletně;6;6989,88;kurýr;0;5;5;;5;9;Papír, Psací potřeby, Archivace, Technika;;
+481;26.10.2026;Muž;2008;Praha;Hlavní město Praha;měsíčně;12;11847,36;výdejní místo;2;4;3;3;3;6;Papír, Technika;Sešitek, PapírOnline;S reklamací jsem měl velké problémy.
+482;19.10.2026;Žena;1999;Brno;Jihomoravský;měsíčně;14;16382,1;osobní odběr;0;4;2;;3;8;Papír, Psací potřeby, Archivace;papironline,pisárna.cz,Sešitek;Za papír platím víc než jinde.
+483;02.09.2026;Muž;1968;Praha;Hlavní město Praha;méně často;3;2706,3;kurýr;0;3;3;;3;7;Archivace, Technika;kancelář24;
+484;27.09.2026;Žena;1984;Ostrava;Moravskoslezský;čtvrtletně;5;2963,2;výdejní místo;0;3;5;;3;6;Papír, Psací potřeby;;
+485;05.10.2026;Žena;1979;Praha;Hlavní město Praha;několikrát měsíčně;18;11046,24;kurýr;1;3;3;4;4;8;Papír;sešitek,KANCELÁŘ24,Pisárna.cz;
+486;27.10.2026;Žena;1963;Hradec Králové;Královéhradecký;čtvrtletně;7;8380,12;kurýr;0;3;3;;3;7;Papír;pisárna.cz;
+487;25.09.2026;Žena;2008;Praha;Hlavní město Praha;měsíčně;14;13447,56;kurýr;0;4;2;;3;7;Papír, Archivace;  Pisárna.cz ;Je to docela drahé, jinde koupím levněji.
+488;16.10.2026;Muž;2008;Ostrava;Moravskoslezský;měsíčně;12;5247,72;kurýr;0;4;3;;4;10;Papír, Psací potřeby, Archivace;-;Nakupuji pravidelně a nemám výhrady.
+489;22.09.2026;Muž;1962;České Budějovice;Jihočeský;čtvrtletně;7;8882,3;výdejní místo;0;4;5;;4;10;Papír, Archivace;;Žádné připomínky.
+490;30.09.2026;Žena;2003;Praha;Hlavní město Praha;několikrát měsíčně;22;27660,6;kurýr;1;2;3;5;4;8;Papír, Psací potřeby, Archivace, Technika;pisárna.cz,Kancelář24;Doručili mi poškozenou krabici. Podpora mi hned pomohla.
+491;26.10.2026;Muž;1984;Plzeň;Plzeňský;čtvrtletně;7;13002,15;kurýr;0;3;3;3;4;7;Papír;Sešitek,;
+492;30.09.2026;Muž;2006;Ostrava;Moravskoslezský;měsíčně;9;7130,34;výdejní místo;0;5;5;;5;10;Psací potřeby;nic;Doručení bylo rychlé a bez problémů.
+493;15.09.2026;Muž;2008;Liberec;Liberecký;měsíčně;10;14973,4;výdejní místo;0;5;3;4;4;9;Papír, Psací potřeby, Archivace;Žádný;Kvalita zboží je v pořádku.
+494;08.10.2026;Muž;1986;Olomouc;Olomoucký;měsíčně;11;5849,25;kurýr;1;4;4;3;4;8;Papír;officebox;
+495;23.09.2026;Neuvedeno;1979;České Budějovice;Jihočeský;měsíčně;10;13286,0;osobní odběr;0;5;3;;4;7;Psací potřeby, Archivace;officebox,Kancelar 24;Doručení bylo rychlé a bez problémů.
+496;10.09.2026;Žena;1996;České Budějovice;Jihočeský;čtvrtletně;6;6733,92;osobní odběr;0;5;2;;4;8;Papír, Psací potřeby;  PapírOnline , Pisárna.cz;Je to docela drahé, jinde koupím levněji.
+497;10.09.2026;Muž;2008;Plzeň;Plzeňský;měsíčně;14;10563,42;kurýr;0;4;4;;4;8;Papír, Psací potřeby, Archivace;Pisárna.cz, Sesitek, PapírOnline;Nakupuji pravidelně a nemám výhrady.
+498;06.09.2026;Muž;1981;Brno;Jihomoravský;měsíčně;16;22173,28;kurýr;0;3;3;;4;8;Papír, Archivace;papironline;
+499;23.10.2026;Muž;1961;Praha;Hlavní město Praha;čtvrtletně;7;4056,64;výdejní místo;0;4;4;;4;8;Psací potřeby, Archivace;Nenakupuji jinde;
+500;20.10.2026;Žena;2008;Praha;Hlavní město Praha;měsíčně;12;11126,64;kurýr;0;4;2;;3;8;Papír, Psací potřeby, Technika;PapírOnline,sešitek,kancelář24;Je to docela drahé, jinde koupím levněji.
+501;28.10.2026;Žena;1975;České Budějovice;Jihočeský;měsíčně;13;13275,21;kurýr;0;4;3;;3;5;Papír, Psací potřeby, Archivace;  OfficeBox ;
+502;14.10.2026;Muž;;Brno;Jihomoravský;měsíčně;11;11807,51;kurýr;1;3;4;3;3;4;Psací potřeby;;
+503;30.09.2026;Muž;2008;Hradec Králové;Královéhradecký;měsíčně;14;16137,94;kurýr;1;4;4;4;4;9;Papír;PAPÍRONLINE;
+504;18.10.2026;Žena;1972;Brno;Jihomoravský;měsíčně;11;14647,49;výdejní místo;0;4;3;4;4;8;Papír, Psací potřeby;;kvalita zbozi je v poradku.
+505;21.09.2026;Muž;1983;Praha;Hlavní město Praha;měsíčně;14;9316,02;kurýr;1;4;3;5;4;7;Papír, Psací potřeby, Technika;žádný;
+506;15.10.2026;Muž;1987;Brno;Jihomoravský;měsíčně;15;17860,95;výdejní místo;0;4;3;;4;7;Psací potřeby, Archivace;žádný;
+507;25.09.2026;Žena;1969;Brno;Jihomoravský;čtvrtletně;5;4007,65;výdejní místo;0;5;4;;4;7;Papír, Archivace;;
+508;25.10.2026;Žena;1985;Praha;Hlavní město Praha;měsíčně;16;24468,96;výdejní místo;0;4;3;;3;8;Papír, Psací potřeby, Archivace;PapírOnline;
+509;01.10.2026;Žena;1969;Brno;Jihomoravský;měsíčně;10;11369,5;osobní odběr;0;4;5;;5;10;Papír, Psací potřeby, Archivace, Technika;Sesitek;
+510;24.10.2026;Muž;1951;České Budějovice;Jihočeský;čtvrtletně;4;6053,32;výdejní místo;1;4;4;2;3;6;Papír, Archivace;Žádný;Podpora odpovídala několik dní.
+511;06.10.2026;Žena;1982;Brno;Jihomoravský;měsíčně;12;27648,48;osobní odběr;1;4;3;4;4;6;Papír;kancelar24 a Sešitek a   Pisárna.cz ;
+512;16.09.2026;Muž;1980;Ostrava;Moravskoslezský;měsíčně;11;15827,57;kurýr;1;3;3;3;3;6;Papír, Archivace, Technika;sešitek;Sortiment je dobrý, nic mi nechybí.
+513;12.10.2026;Muž;1993;Hradec Králové;Královéhradecký;měsíčně;12;5240,64;osobní odběr;2;5;3;3;3;7;Papír, Psací potřeby, Archivace;;
+514;01.10.2026;Neuvedeno;1965;Praha;Hlavní město Praha;měsíčně;10;7417,6;kurýr;0;4;4;;4;10;Papír, Psací potřeby;papíronline, Pisárna.cz;
+515;04.10.2026;Muž;2001;Ostrava;Moravskoslezský;čtvrtletně;8;6726,16;kurýr;0;4;3;;3;7;Papír;PapírOnline;
+516;26.10.2026;Žena;1992;Hradec Králové;Královéhradecký;čtvrtletně;6;5946,78;kurýr;0;5;3;;3;5;Papír, Psací potřeby;kancelar24;
+517;23.09.2026;Žena;1986;Ostrava;Moravskoslezský;měsíčně;12;10538,88;osobní odběr;0;5;4;;4;6;Papír, Archivace, Technika;;
+518;30.09.2026;Muž;1987;Plzeň;Plzeňský;měsíčně;14;12742,52;kurýr;1;3;3;3;3;6;Papír, Psací potřeby;Pisárna.cz,papíronline;
+519;01.10.2026;Žena;1994;Ostrava;Moravskoslezský;měsíčně;11;12033,67;výdejní místo;0;5;3;;4;9;Psací potřeby, Archivace;Sešitek;
+520;22.10.2026;Žena;1974;Praha;Hlavní město Praha;měsíčně;16;13036,16;výdejní místo;0;3;3;;4;7;Papír, Technika;;Nakupuji pravidelně a nemám výhrady.
+521;17.10.2026;Žena;1989;Olomouc;Olomoucký;měsíčně;11;10875,7;osobní odběr;0;4;3;;3;7;Papír;sešítek,officebox;
+522;30.09.2026;Žena;2008;Hradec Králové;Královéhradecký;měsíčně;15;10485,0;výdejní místo;2;4;3;4;4;7;Papír, Psací potřeby;pisárna.cz, sešitek, papironline;
+523;26.09.2026;Žena;1970;Hradec Králové;Královéhradecký;čtvrtletně;7;10062,85;výdejní místo;0;3;3;;3;9;Papír, Psací potřeby, Archivace;;Nakupuji pravidelně a nemám výhrady.
+524;08.09.2026;Žena;1963;Plzeň;Plzeňský;čtvrtletně;5;5200,05;kurýr;0;3;5;;3;5;Papír;-;Nakupuji pravidelně a nemám výhrady.
+525;16.09.2026;Žena;1992;Brno;Jihomoravský;čtvrtletně;8;5094,48;výdejní místo;0;3;4;;3;5;Papír, Psací potřeby, Archivace, Technika;-;
+526;12.10.2026;Muž;1967;Olomouc;Olomoucký;méně často;3;2109,99;kurýr;0;4;3;;4;9;Papír;;Jsem spokojen.
+527;24.09.2026;Žena;1992;Hradec Králové;Královéhradecký;čtvrtletně;6;10735,26;výdejní místo;0;4;3;;3;5;Papír, Technika;OfficeBox;Jsem spokojen.
+528;30.09.2026;Muž;1998;Hradec Králové;Královéhradecký;měsíčně;14;16275,84;kurýr;0;4;4;;3;5;Papír, Archivace, Technika;kancelář 24;
+529;01.10.2026;Žena;1997;Brno;Jihomoravský;několikrát měsíčně;19;22537,99;výdejní místo;1;4;3;4;3;6;Papír, Technika;;
+530;10.10.2026;Muž;1964;Hradec Králové;Královéhradecký;čtvrtletně;6;5493,84;kurýr;0;4;5;;4;10;Papír, Psací potřeby;;
+531;26.10.2026;Žena;1967;Liberec;Liberecký;měsíčně;10;8682,7;kurýr;0;4;3;;3;6;Papír, Archivace;SEŠITEK;
+532;09.10.2026;Muž;1976;České Budějovice;Jihočeský;měsíčně;9;4069,98;výdejní místo;0;4;4;;4;7;Archivace, Technika;pisárna.cz;
+533;01.10.2026;Muž;1998;Praha;Hlavní město Praha;několikrát měsíčně;23;31171,67;výdejní místo;1;4;2;3;4;6;Papír;PAPÍRONLINE;Ceny jsou vyšší než u konkurence.
+534;05.09.2026;Žena;1975;Hradec Králové;Královéhradecký;čtvrtletně;8;7620,16;výdejní místo;1;4;4;3;4;9;Papír, Archivace, Technika;PapírOnline;
+535;28.09.2026;Muž;1999;Liberec;Liberecký;měsíčně;13;17976,27;osobní odběr;1;4;4;3;4;8;Psací potřeby;;
+536;13.09.2026;Žena;1977;Praha;Hlavní město Praha;čtvrtletně;6;10269,36;výdejní místo;1;4;4;3;4;7;Papír, Technika;officebox;
+537;13.09.2026;Muž;1992;Ostrava;Moravskoslezský;čtvrtletně;8;7284,08;osobní odběr;0;5;4;;5;10;Papír, Psací potřeby, Archivace;;
+538;07.10.2026;Muž;1992;Praha;Hlavní město Praha;čtvrtletně;7;8632,54;výdejní místo;2;4;4;4;4;6;Papír, Archivace, Technika;Sešitek;S reklamací jsem měl velké problémy.
+539;19.10.2026;Žena;1992;Liberec;Liberecký;měsíčně;10;12975,3;kurýr;0;3;4;;3;8;Papír, Psací potřeby, Archivace, Technika;PapírOnline;
+540;25.09.2026;Žena;2008;Plzeň;Plzeňský;čtvrtletně;8;5336,32;kurýr;0;4;3;3;4;7;Papír, Archivace;kancelář24,   PapírOnline ;Žádné připomínky.
+541;25.09.2026;Žena;2008;Plzeň;Plzeňský;měsíčně;10;10455,4;výdejní místo;0;2;4;;4;10;Papír, Psací potřeby, Archivace;officebox;Doručili mi poškozenou krabici. Kvalita zboží je v pořádku.
+542;17.09.2026;Muž;1987;České Budějovice;Jihočeský;měsíčně;9;4184,1;výdejní místo;0;3;5;;3;5;Papír, Technika;nic;
+543;12.10.2026;Žena;1999;Liberec;Liberecký;měsíčně;15;15508,65;kurýr;0;3;5;;4;7;Papír, Psací potřeby, Archivace;;
+544;31.10.2026;Žena;1974;Praha;Hlavní město Praha;měsíčně;10;9706,6;výdejní místo;0;5;4;;4;9;Papír, Archivace, Technika;;Jsem spokojen.
+545;29.10.2026;Muž;1970;Liberec;Liberecký;čtvrtletně;7;7755,09;výdejní místo;0;4;3;4;3;6;Papír;;Kvalita zboží je v pořádku.
+546;07.09.2026;Žena;2005;Ostrava;Moravskoslezský;měsíčně;16;8301,28;kurýr;0;5;3;;4;9;Papír, Psací potřeby, Archivace;Pisárna.cz;
+547;19.10.2026;Neuvedeno;2005;Praha;Hlavní město Praha;měsíčně;13;8799,7;výdejní místo;0;5;3;4;4;7;Papír;;
+548;09.10.2026;Muž;1987;Brno;Jihomoravský;měsíčně;9;7308,09;kurýr;0;4;3;;3;6;Papír, Psací potřeby;PapírOnline;
+549;02.09.2026;Muž;1960;Ostrava;Moravskoslezský;čtvrtletně;7;6982,29;výdejní místo;0;3;3;;3;7;Papír, Psací potřeby;;
+550;10.10.2026;Žena;1995;České Budějovice;Jihočeský;měsíčně;11;6517,28;kurýr;0;3;4;;4;6;Papír, Psací potřeby, Technika;  OfficeBox ;
+551;14.09.2026;Žena;1979;Hradec Králové;Královéhradecký;čtvrtletně;8;4353,2;osobní odběr;0;5;3;;4;8;Psací potřeby;Kancelář24;
+552;31.10.2026;Žena;2007;Praha;Hlavní město Praha;měsíčně;13;23717,33;výdejní místo;3;3;3;4;3;5;Papír, Psací potřeby, Technika;Nenakupuji jinde;Reklamace trvala příliš dlouho.
+553;23.09.2026;Muž;1997;Ostrava;Moravskoslezský;měsíčně;10;10429,4;kurýr;0;5;4;;4;8;Papír, Psací potřeby;nic;
+554;21.09.2026;Žena;1979;České Budějovice;Jihočeský;měsíčně;13;8037,38;výdejní místo;1;5;5;4;5;10;Papír, Psací potřeby;;
+555;25.10.2026;Žena;1988;Plzeň;Plzeňský;měsíčně;17;12534,44;kurýr;2;2;3;5;3;6;Papír;;
+556;11.10.2026;Muž;1979;České Budějovice;Jihočeský;čtvrtletně;8;7170,8;kurýr;0;5;2;;3;6;Papír, Technika;pisárna.cz, OFFICEBOX, papironline;doruceni bylo rychle a bez problemu. je to docela drahe, jinde koupim levneji.
+557;19.09.2026;Žena;1984;Plzeň;Plzeňský;měsíčně;11;11006,05;osobní odběr;0;4;4;4;3;4;Papír, Psací potřeby;Nenakupuji jinde;
+558;29.10.2026;Žena;1985;Praha;Hlavní město Praha;měsíčně;14;10002,58;kurýr;1;3;4;3;4;7;Papír;Nenakupuji jinde;Nakupuji pravidelně a nemám výhrady.
+559;23.09.2026;Žena;1986;Ostrava;Moravskoslezský;měsíčně;12;7611,96;kurýr;1;4;4;5;4;7;Psací potřeby, Technika;nic;
+560;03.09.2026;Žena;1967;Ostrava;Moravskoslezský;měsíčně;10;11683,5;kurýr;0;5;5;;5;10;Papír, Archivace;Sešitek;
+561;21.10.2026;Žena;1986;Hradec Králové;Královéhradecký;měsíčně;11;25344,77;výdejní místo;0;4;2;4;3;5;Papír;pisárna.cz;Ceny jsou vyšší než u konkurence. Kvalita zboží je v pořádku.
+562;29.09.2026;Žena;1974;Brno;Jihomoravský;měsíčně;15;19317,6;osobní odběr;0;5;3;;3;5;Papír, Psací potřeby;  Pisárna.cz ;
+563;21.10.2026;Muž;1989;Praha;Hlavní město Praha;měsíčně;12;12963,96;výdejní místo;1;5;3;3;4;6;Papír, Psací potřeby, Archivace;  PapírOnline ;Žádné připomínky.
+564;27.09.2026;Muž;1984;Liberec;Liberecký;měsíčně;10;6119,9;osobní odběr;0;4;4;;4;8;Papír;;
+565;19.10.2026;Žena;1999;Brno;Jihomoravský;měsíčně;17;;výdejní místo;1;4;4;4;3;5;Technika;nic;
+566;22.09.2026;Muž;2008;Ostrava;Moravskoslezský;měsíčně;9;4870,53;osobní odběr;0;4;5;;5;10;Papír, Archivace;Pisárna.cz, Sešitek;
+567;04.10.2026;Žena;1991;Hradec Králové;Královéhradecký;měsíčně;13;16049,02;výdejní místo;0;4;3;;3;7;Papír, Psací potřeby, Archivace, Technika;Kancelář24;
+568;13.09.2026;Muž;1984;Olomouc;Olomoucký;čtvrtletně;5;4358,55;kurýr;1;3;4;3;2;2;Papír, Psací potřeby;;
+569;15.10.2026;Žena;1992;Olomouc;Olomoucký;měsíčně;11;7013,93;osobní odběr;1;5;4;4;5;10;Psací potřeby, Technika;Kancelář24;
+570;17.09.2026;Muž;1978;Hradec Králové;Královéhradecký;měsíčně;11;17128,32;kurýr;0;3;5;;3;8;Papír, Archivace, Technika;PapírOnline a pisárna.cz;
+571;27.09.2026;Muž;1996;Olomouc;Olomoucký;měsíčně;12;9832,56;kurýr;0;4;3;;3;6;Papír;;Jsem spokojen.
+572;12.09.2026;Neuvedeno;2004;Hradec Králové;Královéhradecký;čtvrtletně;7;4545,1;výdejní místo;0;3;3;;3;7;Papír, Psací potřeby, Technika;;
+573;11.10.2026;Muž;2005;Plzeň;Plzeňský;měsíčně;11;9211,4;kurýr;1;2;3;3;3;5;Papír, Psací potřeby, Archivace;Nenakupuji jinde;
+574;22.10.2026;Žena;1977;Plzeň;Plzeňský;měsíčně;11;21761,19;kurýr;1;2;3;4;3;7;Papír, Psací potřeby;papíronline, Sešitek, Pisárna.cz;KURÝR BYL NEPŘÍJEMNÝ A ZÁSILKU DORUČIL POZDĚ.
+575;02.10.2026;Žena;1996;Brno;Jihomoravský;měsíčně;14;14662,62;osobní odběr;0;4;4;;4;5;Papír, Psací potřeby, Archivace;žádný;
+576;13.09.2026;Žena;1986;Praha;Hlavní město Praha;měsíčně;13;14039,74;kurýr;0;3;4;;4;9;Papír, Psací potřeby, Technika;Žádný;
+577;29.09.2026;Žena;2004;Ostrava;Moravskoslezský;měsíčně;13;5211,18;výdejní místo;0;4;5;;5;8;Papír, Psací potřeby;Sešitek, officebox, papíronline;
+578;03.10.2026;Žena;1997;Praha;Hlavní město Praha;měsíčně;13;22427,6;kurýr;1;4;4;4;4;7;Papír;sešitek;
+579;08.09.2026;Muž;1986;Praha;Hlavní město Praha;čtvrtletně;7;4735,71;výdejní místo;1;5;3;3;3;6;Papír;žádný;
+580;15.10.2026;Žena;1972;Olomouc;Olomoucký;měsíčně;13;12292,8;osobní odběr;1;3;5;4;4;9;Papír;;Kvalita zboží je v pořádku.
+581;11.10.2026;Žena;2000;Olomouc;Olomoucký;měsíčně;17;12355,77;kurýr;0;3;5;;4;7;Papír, Psací potřeby, Archivace;PapírOnline;Kvalita zboží je v pořádku.
+582;06.09.2026;Muž;2005;Praha;Hlavní město Praha;několikrát měsíčně;20;19457,2;kurýr;0;4;4;;4;9;Papír, Archivace, Technika;Pisárna.cz;Nakupuji pravidelně a nemám výhrady.
+583;22.09.2026;Muž;1986;Praha;Hlavní město Praha;měsíčně;17;18443,81;kurýr;0;4;4;;4;8;Papír, Psací potřeby, Technika;  Pisárna.cz ;NAKUPUJI PRAVIDELNĚ A NEMÁM VÝHRADY.
+584;12.09.2026;Žena;1984;Plzeň;Plzeňský;měsíčně;9;4648,5;kurýr;3;3;4;4;4;10;Psací potřeby;;Kvalita zboží je v pořádku.
+585;07.09.2026;Žena;1992;Brno;Jihomoravský;měsíčně;9;7716,87;osobní odběr;0;5;2;;4;6;Papír;PapírOnline,Kancelář24;
+586;03.10.2026;Muž;1970;Plzeň;Plzeňský;čtvrtletně;7;4872,56;kurýr;0;4;5;;4;10;Papír;PapírOnline;Nakupuji pravidelně a nemám výhrady.
+587;07.10.2026;Muž;2008;Praha;Hlavní město Praha;několikrát měsíčně;18;11095,56;výdejní místo;2;4;1;3;3;6;Papír;;Ceny jsou vyšší než u konkurence.
+588;27.09.2026;Žena;1997;České Budějovice;Jihočeský;měsíčně;15;10753,35;výdejní místo;1;4;4;4;3;7;Papír;;
+589;10.10.2026;Muž;1986;Praha;Hlavní město Praha;měsíčně;11;17037,79;kurýr;1;3;4;3;3;6;Papír, Psací potřeby, Archivace, Technika;Sešitek;
+590;02.09.2026;Žena;1997;Brno;Jihomoravský;měsíčně;13;12731,68;výdejní místo;0;4;2;;3;6;Papír, Psací potřeby;;
+591;05.10.2026;Muž;1982;Ostrava;Moravskoslezský;měsíčně;13;8939,19;výdejní místo;0;5;3;;4;8;Papír;pisárna.cz,sešitek;NAKUPUJI PRAVIDELNĚ A NEMÁM VÝHRADY.
+592;28.09.2026;Muž;1986;Plzeň;Plzeňský;méně často;3;3886,56;výdejní místo;0;4;4;;4;8;Papír, Technika;Žádný;
+593;18.10.2026;Žena;1989;Hradec Králové;Královéhradecký;čtvrtletně;7;11421,48;osobní odběr;0;4;4;3;4;10;Papír, Technika;Kancelář24;
+594;09.09.2026;Muž;1955;Praha;Hlavní město Praha;čtvrtletně;8;6122,24;výdejní místo;0;5;4;;5;10;Papír;papíronline;Jsem spokojen.
+595;22.10.2026;Žena;1999;Praha;Hlavní město Praha;měsíčně;10;5654,9;výdejní místo;0;5;2;;3;6;Papír, Psací potřeby, Archivace;Pisárna.cz, papíronline;Je to docela drahé, jinde koupím levněji.
+596;07.09.2026;Žena;1989;Praha;Hlavní město Praha;měsíčně;12;22156,32;výdejní místo;0;3;5;;3;7;Papír, Psací potřeby, Archivace, Technika;sešitek,   PapírOnline ;Sortiment je dobrý, nic mi nechybí.
+597;22.10.2026;Žena;1980;Liberec;Liberecký;měsíčně;14;10342,64;kurýr;1;4;4;4;4;9;Psací potřeby;;Kvalita zboží je v pořádku.
+598;16.09.2026;Žena;1996;Brno;Jihomoravský;měsíčně;10;12133,0;kurýr;0;4;2;;3;6;Papír;PapírOnline;
+599;16.10.2026;Žena;1984;Hradec Králové;Královéhradecký;měsíčně;16;11139,52;kurýr;2;5;4;3;4;10;Papír, Psací potřeby;kancelar24;
+600;27.10.2026;Muž;1975;Praha;Hlavní město Praha;čtvrtletně;6;7797,3;výdejní místo;0;5;1;;3;7;Papír, Psací potřeby, Archivace;;za papir platim vic nez jinde.
+601;21.09.2026;Muž;1983;Ostrava;Moravskoslezský;čtvrtletně;4;4575,12;výdejní místo;0;5;4;;4;7;Papír, Psací potřeby, Technika;-;
+602;27.09.2026;Muž;1976;Liberec;Liberecký;čtvrtletně;7;4372,55;kurýr;0;4;2;;3;7;Psací potřeby, Archivace;nic;Ceny jsou vyšší než u konkurence.
+603;09.09.2026;Muž;1991;Ostrava;Moravskoslezský;čtvrtletně;8;10690,08;osobní odběr;0;5;4;;5;8;Psací potřeby, Archivace;pisárna.cz;Kvalita zboží je v pořádku.
+604;08.10.2026;Žena;1989;Brno;Jihomoravský;měsíčně;15;10626,75;výdejní místo;0;5;4;;4;7;Papír, Psací potřeby;;
+605;28.09.2026;Muž;1961;České Budějovice;Jihočeský;čtvrtletně;6;6072,24;výdejní místo;0;3;5;3;3;8;Papír, Psací potřeby;officebox;
+606;09.10.2026;Muž;1980;Ostrava;Moravskoslezský;čtvrtletně;7;5512,22;kurýr;0;4;4;;4;8;Papír, Archivace;Pisárna.cz;
+607;21.09.2026;Žena;1973;Hradec Králové;Královéhradecký;měsíčně;11;12230,68;kurýr;0;4;3;5;4;8;Papír, Archivace;pisárna.cz;Žádné připomínky.
+608;20.10.2026;Žena;1995;Praha;Hlavní město Praha;měsíčně;11;12764,84;výdejní místo;0;4;2;;3;6;Papír, Archivace;Papír-online;Je to docela drahé, jinde koupím levněji.
+609;23.10.2026;Žena;1989;Plzeň;Plzeňský;měsíčně;9;5560,29;kurýr;0;4;3;3;4;7;Papír, Psací potřeby, Archivace;papironline;
+610;16.09.2026;Muž;1971;Plzeň;Plzeňský;měsíčně;10;15072,0;kurýr;1;3;5;4;4;7;Papír, Psací potřeby, Archivace, Technika;papíronline,sesitek;
+611;22.10.2026;Muž;1985;Hradec Králové;Královéhradecký;čtvrtletně;8;7083,12;kurýr;0;3;4;;3;9;Papír, Psací potřeby, Archivace;Sešitek,Pisárna.cz;Jsem spokojen.
+612;20.09.2026;Žena;2002;Praha;Hlavní město Praha;několikrát měsíčně;27;28572,21;kurýr;1;3;4;4;3;6;Papír;;
+613;09.09.2026;Muž;1998;České Budějovice;Jihočeský;měsíčně;15;16034,7;osobní odběr;0;5;4;;5;10;Papír;žádný;Zásilku jsem dostal přesně v termínu.
+614;22.10.2026;Muž;1987;Olomouc;Olomoucký;měsíčně;9;7263,45;výdejní místo;0;4;3;;3;5;Papír, Psací potřeby, Archivace;;
+615;27.09.2026;Žena;1966;České Budějovice;Jihočeský;čtvrtletně;8;7338,8;výdejní místo;0;4;4;;5;9;Psací potřeby, Archivace;pisarna.cz;
+616;13.10.2026;Muž;1979;Plzeň;Plzeňský;čtvrtletně;7;9084,39;výdejní místo;0;4;3;;3;6;Papír, Technika;;
+617;08.10.2026;Žena;1996;Ostrava;Moravskoslezský;měsíčně;9;4292,46;výdejní místo;0;4;2;;3;7;Psací potřeby, Technika;Sešitek;Za papír platím víc než jinde.
+618;10.10.2026;Žena;1986;České Budějovice;Jihočeský;čtvrtletně;8;6075,6;kurýr;0;3;4;;4;6;Papír;Sešitek, pisarna.cz;
+619;15.10.2026;Žena;1985;Brno;Jihomoravský;měsíčně;14;28047,04;osobní odběr;1;4;3;4;4;7;Papír, Psací potřeby, Technika;  PapírOnline ;
+620;05.10.2026;Muž;2008;Praha;Hlavní město Praha;měsíčně;14;10951,92;výdejní místo;0;4;3;3;3;8;Papír, Psací potřeby;  Sešitek ;
+621;05.09.2026;Muž;1986;Liberec;Liberecký;měsíčně;13;22379,5;osobní odběr;0;3;4;;4;7;Papír;;Žádné připomínky.
+622;14.10.2026;Muž;1990;České Budějovice;Jihočeský;čtvrtletně;6;8249,1;kurýr;1;4;3;2;3;8;Psací potřeby;KANCELÁŘ24;
+623;18.10.2026;Žena;1988;České Budějovice;Jihočeský;méně často;2;2522,74;výdejní místo;0;3;4;;4;8;Papír, Archivace, Technika;Pisárna.cz;
+624;18.10.2026;Žena;1998;Ostrava;Moravskoslezský;měsíčně;11;12161,16;výdejní místo;0;3;5;;4;6;Papír;Žádný;
+625;31.10.2026;Žena;1981;Liberec;Liberecký;čtvrtletně;6;5335,44;výdejní místo;0;4;4;;3;7;Papír, Psací potřeby, Archivace;papironline, sešitek;
+626;19.10.2026;Žena;1991;Olomouc;Olomoucký;měsíčně;10;9308,6;osobní odběr;0;5;5;;4;6;Papír, Psací potřeby, Archivace;PapírOnline, sešitek;Zásilku jsem dostal přesně v termínu. Kvalita zboží je v pořádku.
+627;14.10.2026;Muž;1996;Brno;Jihomoravský;čtvrtletně;8;13588,56;výdejní místo;0;4;1;;3;6;Psací potřeby, Technika;officebox , sešitek;Ceny jsou vyšší než u konkurence.
+628;31.10.2026;Žena;;Liberec;Liberecký;měsíčně;13;7747,74;kurýr;0;3;4;;3;7;Papír, Psací potřeby;;Jsem spokojen.
+629;03.09.2026;Muž;1991;Hradec Králové;Královéhradecký;měsíčně;12;18762,0;výdejní místo;0;3;4;;4;9;Papír, Psací potřeby, Archivace, Technika;Sešitek, Office box, Pisárna.cz;
+630;26.10.2026;Žena;2004;Brno;Jihomoravský;měsíčně;15;11756,1;výdejní místo;0;4;3;;4;8;Psací potřeby;Sešitek;
+631;18.09.2026;Muž;1970;Brno;Jihomoravský;čtvrtletně;5;10266,9;výdejní místo;0;4;5;;4;10;Papír, Psací potřeby, Technika;-;Kvalita zboží je v pořádku.
+632;16.09.2026;Žena;1968;Plzeň;Plzeňský;měsíčně;9;15329,34;výdejní místo;0;3;3;;3;5;Archivace, Technika;;
+633;16.09.2026;Žena;1998;České Budějovice;Jihočeský;čtvrtletně;6;6273,42;kurýr;0;4;4;4;5;10;Papír, Psací potřeby, Archivace;žádný;
+634;20.10.2026;Žena;1992;Plzeň;Plzeňský;měsíčně;9;10854,45;kurýr;1;3;3;4;4;7;Papír, Psací potřeby, Technika;papíronline, sešitek;
+635;27.09.2026;Muž;1988;Hradec Králové;Královéhradecký;měsíčně;10;7726,1;osobní odběr;0;4;2;5;4;8;Papír, Technika;sešitek;Je to docela drahé, jinde koupím levněji.
+636;18.09.2026;Muž;1991;Hradec Králové;Královéhradecký;měsíčně;10;12496,0;výdejní místo;0;4;3;5;3;5;Papír;Nenakupuji jinde;Nakupuji pravidelně a nemám výhrady.
+637;25.10.2026;Žena;2004;Olomouc;Olomoucký;měsíčně;13;12011,87;výdejní místo;0;4;3;;4;7;Papír, Archivace;pisarna.cz, PapírOnline;Žádné připomínky.
+638;03.09.2026;Žena;2000;Olomouc;Olomoucký;měsíčně;9;9802,08;výdejní místo;0;5;4;;4;7;Papír, Psací potřeby, Archivace, Technika;žádný;
+639;09.09.2026;Žena;1958;Praha;Hlavní město Praha;čtvrtletně;7;14187,81;osobní odběr;0;4;3;;3;4;Papír, Archivace, Technika;Kancelář24,  Sešitek ;
+640;13.10.2026;Muž;1994;Brno;Jihomoravský;měsíčně;9;8751,06;výdejní místo;1;3;4;4;4;8;Papír;;
