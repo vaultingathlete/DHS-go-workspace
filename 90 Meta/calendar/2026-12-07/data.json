@@ -1,0 +1,138 @@
+{
+  "date": "2026-12-07",
+  "sources": [
+    "20 Courses/Where we are - Courses.md",
+    "30 Writing/Where we are - Writing.md",
+    "40 Research/Where we are - Research.md",
+    "80 Career/Where we are - Career.md",
+    "10 Semesters/S3 - ZS 2026-27.md",
+    "10 Semesters/MU S1 - ZS 2026-27.md",
+    "80 Career/Pipeline.yaml"
+  ],
+  "schedule": {
+    "verified_through": "2026-12-18",
+    "verified_through_label": "18. 12.",
+    "verified": true,
+    "reason": "",
+    "blocks": [
+      {
+        "school": "PEF",
+        "time": "11.00–12.50",
+        "course": "EBC-AZD",
+        "room": "Q08",
+        "teacher": "J. Třináctý",
+        "start": 660,
+        "line": "- **11.00–12.50** EBC-AZD — seminář, Q08 (J. Třináctý)"
+      },
+      {
+        "school": "PEF",
+        "time": "13.00–14.50",
+        "course": "EBA-OA",
+        "room": "Q26",
+        "teacher": "M. Bednář",
+        "start": 780,
+        "line": "- **13.00–14.50** EBA-OA — seminář, Q26 (M. Bednář)"
+      },
+      {
+        "school": "PEF",
+        "time": "15.00–16.50",
+        "course": "EBC-MA",
+        "room": "Q44",
+        "teacher": "R. Náplava",
+        "start": 900,
+        "line": "- **15.00–16.50** EBC-MA — seminář, Q44 (R. Náplava)"
+      },
+      {
+        "school": "PEF",
+        "time": "17.00–18.50",
+        "course": "EBC-AZD",
+        "room": "Q01",
+        "teacher": "J. Turčínek",
+        "start": 1020,
+        "line": "- **17.00–18.50** EBC-AZD — přednáška, Q01 (J. Turčínek)"
+      }
+    ],
+    "status": "standard"
+  },
+  "overdue": [],
+  "waiting": [
+    {
+      "area": "courses",
+      "line": "- **EBC-AZD** — opravný termín v UIS a odpověď Třináctého, jestli je jeden, nebo dva."
+    },
+    {
+      "area": "courses",
+      "line": "- **EBC-ST** — potvrzení rozsahu: oficiální rozpis 30 b končí intervalovými odhady a testování hypotéz v něm není."
+    },
+    {
+      "area": "courses",
+      "line": "- **EBC-ST** — rozpor termínu: UIS 18. 11. vs dálkaři 20. 11. Plán jede podle UIS, ověřit u Blaškové."
+    },
+    {
+      "area": "courses",
+      "line": "- **MUNI** — ostatní zkouškové termíny (PHK0001, SUSK_01, SUSK_04, TIM_BK_003) zatím v IS nevypsané."
+    }
+  ],
+  "followups": [],
+  "health": [
+    "- ⚠️ **IS MENDELU** — session 23 dní stará · obnov session",
+    "- ⚠️ **OWA MENDELU** — soubor 20 dní starý · obnov přístup",
+    "- ✅ 11/13 v pořádku"
+  ],
+  "today_tomorrow": [
+    {
+      "date": "2026-12-07",
+      "course": "EBC-FU",
+      "line": "- **7.–13. 12.** EBC-FU — Zápočtový e-test — dobrovolný termín, počítá se do 3 pokusů"
+    }
+  ],
+  "week": [
+    {
+      "date": "2026-12-14",
+      "course": "EBC-DS",
+      "line": "- **14.–20. 12.** EBC-DS — **Zápočtová písemka** — 40 min, 2 příklady"
+    },
+    {
+      "date": "2026-12-14",
+      "course": "EBC-FU",
+      "line": "- **14.–20. 12.** EBC-FU — Zápočtový e-test — **řádný termín**"
+    },
+    {
+      "date": "2026-12-14",
+      "course": "EBA-OA",
+      "line": "- **14.–20. 12.** EBA-OA — Závěrečný test — 50 otázek, 40 min"
+    },
+    {
+      "date": "2026-12-14",
+      "course": "EBC-MA",
+      "line": "- **14.–20. 12.** EBC-MA — **2. zápočtová písemka** — v semináři"
+    },
+    {
+      "date": "2026-12-14",
+      "course": "EBC-AZD",
+      "line": "- **14.–20. 12.** EBC-AZD — **Projekt** — 20 b, min. 10, odevzdání"
+    }
+  ],
+  "next_steps": [
+    {
+      "area": "courses",
+      "label": "Kurzy",
+      "text": "Do úterý **17. 11. rešerše TIM_BK_003** — draft hotov ([[Rešerše - imerze a VR]]), doladit a vyexportovat PDF. Pak **18. 11. 08:20 ST**; první blok k jistotě = normální rozdělení + intervalové odhady (16 b); minimum 20 minut denně je záložní varianta."
+    },
+    {
+      "area": "writing",
+      "label": "Texty",
+      "text": "Do 17. 11. doladit rešerši a vyexportovat PDF. Pak recenze — Crary je už zvolený, text do 2. 1. 2027. (stav k 16. 11., 21 dní)"
+    },
+    {
+      "area": "research",
+      "label": "Výzkum",
+      "text": "Nothing this semester. A topic idea goes into [[Topics]] as a single line — that is the whole job for now. The first real work is S5. (stav k 14. 11., 23 dní)"
+    },
+    {
+      "area": "career",
+      "label": "Kariéra",
+      "text": "Po zkouškovém (leden 2027): vybrat 3–5 firem z [[Targets]], jednu oslovit a založit první záznam v `Pipeline.yaml`. Do té doby jen shortlist bez závazku."
+    }
+  ]
+}
