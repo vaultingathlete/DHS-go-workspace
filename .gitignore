@@ -40,3 +40,9 @@ Thumbs.db
 
 # Python bytecode z 90 Meta/tools/
 __pycache__/
+
+# Credential vault Hermese — žije ve stejné složce jako klon, nikdy necommitovat
+.vault.lock
+vault.json.enc
+vault.key
+*.vault.lock
